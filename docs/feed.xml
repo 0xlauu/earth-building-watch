@@ -1,4 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>生土观察</title><link>https://0xlauu.github.io/earth-building-watch/</link><description>全球生土建筑与材料资讯，每天一份，中文写给做生土材料的人。</description><language>zh-CN</language><item><title>论文：墨西卡利盐渍土压土砖需掺配并慎用石灰水泥</title><link>https://doi.org/10.30564/jbms.v8i4.117258</link><guid isPermaLink="false">6fad2c5b7669</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><category>研究论文</category><description>作者在下加州自治大学土工实验室，对墨西卡利谷地四个取样点做了含水率、比重、级配、阿太堡限度、标准击实、亚甲蓝、线性收缩和pH等九项试验，并补做了水浸提取液的盐分和钠性化验。这是CRATerre四阶段流程的第一阶段，只做表征，尚未压砖或测抗压。
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>生土观察</title><link>https://0xlauu.github.io/earth-building-watch/</link><description>全球生土建筑与材料资讯，每天一份，中文写给做生土材料的人。</description><language>zh-CN</language><item><title>论文：尼日尔生土抹面掺2.5%石膏和稻壳灰强度最高</title><link>https://doi.org/10.21474/ijar01/24561</link><guid isPermaLink="false">24292b679b87</guid><pubDate>Sun, 29 Nov 2026 08:00:00 +0800</pubDate><category>研究论文</category><description>尼日尔矿业地质学校（EMIG）地球科学与环境研究室的Saley Mahamadou等人，在尼亚美校园取表土，做成九组4×4×16厘米棱柱体，比较石膏、稻壳灰和生稻壳对生土墙抹面砂浆容重和抗压的影响。石膏为埃及PLATERIE EL DJABAS建筑石膏，初凝4到6分钟，须拌完马上入模。稻壳取自尼亚美尼日尔河右岸稻田，灰在炭炉金属盘中烧成，未测温度和二氧化硅形态。
+
+每组干料1502克，加水296克（占干料19.7%）。成型后24小时脱模，室内晾48小时，再40°C烘96小时，合计养护7天，第14天按NF EN 196-1测抗压，每组六个半棱柱。对照容重1587 kg/m³。5%石膏加稻壳灰（各约2.5%）容重1603 kg/m³，平均破坏荷载19.50 kN。单掺稻壳灰的增益与对照区间重叠，不能视为显著高于对照。容重与抗压相关系数仅0.26，无显著相关。
+
+作者写明：强度是小试件在40°C烘干后测得，不能直接代表潮湿环境中的抹面强度。石膏可溶于水，在测耐水之前只用于室内或避雨处。未测基层粘结、收缩和开裂。10%石膏加稻壳灰强度反降25%，需重新制样确认。黏土未做X射线衍射，灰的成分也未测定。生稻壳在本试验掺量下降强度，作者不推荐，更低掺量仍待试。 对你：可先试2.5%石膏加2.5%稻壳灰，或单掺5%石膏；先做室内样板，并补做耐水和粘结试验。</description></item><item><title>论文：墨西卡利盐渍土压土砖需掺配并慎用石灰水泥</title><link>https://doi.org/10.30564/jbms.v8i4.117258</link><guid isPermaLink="false">6fad2c5b7669</guid><pubDate>Sat, 28 Nov 2026 08:00:00 +0800</pubDate><category>研究论文</category><description>作者在下加州自治大学土工实验室，对墨西卡利谷地四个取样点做了含水率、比重、级配、阿太堡限度、标准击实、亚甲蓝、线性收缩和pH等九项试验，并补做了水浸提取液的盐分和钠性化验。这是CRATerre四阶段流程的第一阶段，只做表征，尚未压砖或测抗压。
 
 S1、S3偏砂、塑性低、收缩小（线性收缩3%和0%），可作颗粒骨架；S2、S4细粒多，收缩8%–10%。四种土塑性指数都达不到12%–22%的门槛，砂粒含量也多数低于25%–80%的区间。S2交换性钠21.4%，在四者中盐分和钠都最高。
 
@@ -182,8 +186,4 @@ F1和F2的破坏荷载分别为37.3和28.1千牛，表格另列37.5和28.3千牛
 
 全文指出：干砌互锁压土砖墙靠块面摩擦和互锁键受力，不能按连续体材料随便缩尺。作者用因次分析给出规则：模型与原型须匹配块面摩擦系数、键强度与摩擦抗力之比、竖向荷载与块强度之比。用同种土可自动匹配摩擦；模型自重不足用外加配重补，且在工作应力范围内摩擦近似常数，配重不破坏摩擦相似。尺寸效应用实测修正系数，经五步标定；模型块可用 3D 打印模具压制。
 
-文中四分之一缩尺算例基于已发表足尺数据：需加约 37 kg 配重，侧向试验力约为原型的十六分之一，土颗粒过 1 mm 筛，模具平整度目标 0.1 mm。文章是方法框架，尚未做新的物理验证试验。 对你：没有大型反力架也能做 ICEB 墙试验。可按文中步骤用 3D 打印模具压小块，再加配重。</description></item><item><title>论文：喀麦隆 RC 纤维增强压土砖抗压达 14.87 MPa</title><link>https://doi.org/10.4236/msce.2026.1411001</link><guid isPermaLink="false">71f0562fccc9</guid><pubDate>Fri, 06 Nov 2026 08:00:00 +0800</pubDate><category>研究论文</category><description>Journal of Materials Science and Chemical Engineering 2026 年 11 月 5 日发表开放获取论文。作者 Sombga、Bidoung、Meva’a 来自喀麦隆雅温得国立高等工程学校和本地材料促进局。他们用雅温得附近三处红土（Mbankomo、Nsimalen、Messamendongo）做压土砖，水泥掺量 4%、6%、8%，并掺入当地植物纤维 Rhecktophyllum camerunense，掺量按干土质量 0%、0.5%、1%、1.5%。
-
-结果显示：纤维会降低表观密度，但相对无纤维对照显著提高抗压和抗折；在 81 组与同红土、同水泥、同龄期对照的比较里，Dunnett 检验均 p &lt; 0.001。最优配比是 Messamendongo 红土 + 水泥 8% + 纤维 1%，养护 28 天，抗压强度 14.87±0.12 MPa（n=5），对照为 6.09±0.18 MPa。纤维超过 1% 会出现结团堵塞，力学下降；纤维亲水，还会提高初期吸水率。
-
-原文把纤维切到约 20–30 mm，成型含水率约 15%。文章是实验室小试件结果，没有给出墙体或耐久性现场数据。 对你：本地植物纤维加少量水泥，压土砖强度可明显抬高。可对照试你的纤维种类和掺量上限。</description></item></channel></rss>
+文中四分之一缩尺算例基于已发表足尺数据：需加约 37 kg 配重，侧向试验力约为原型的十六分之一，土颗粒过 1 mm 筛，模具平整度目标 0.1 mm。文章是方法框架，尚未做新的物理验证试验。 对你：没有大型反力架也能做 ICEB 墙试验。可按文中步骤用 3D 打印模具压小块，再加配重。</description></item></channel></rss>
