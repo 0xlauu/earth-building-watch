@@ -1,34 +1,23 @@
 {
- "date": "2026-11-29",
- "lead": "尼日尔试验：生土抹面用2.5%石膏加2.5%稻壳灰，14天抗压达12.19 MPa，只建议室内或避雨处用。阿根廷压土砖研究称，选对水泥品种可少用稳定剂。",
+ "date": "2026-11-30",
+ "lead": "澳洲维多利亚州Korobeit一座业主自建夯土宅挂牌，指导价175万至185万澳元。夯土取自附近Myrniong采石场，用于起居空间，房屋有3米层高和6.6千瓦光伏。",
  "actions": [
-  "把尼日尔抹面配比交给刘泥匠对照，先做室内样板并补测耐水和粘结。"
+  "把Korobeit宅的本地夯土来源和挂牌价交给刘泥匠对照。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-11-29.html",
- "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W48.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-11-30.html",
+ "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W49.html",
  "counts": {
-  "pick": 1,
+  "pick": 0,
   "brief": 1,
-  "drop": 4,
+  "drop": 3,
   "merged": 0
  },
- "picks": [
-  {
-   "title": "论文：尼日尔生土抹面掺2.5%石膏和稻壳灰强度最高",
-   "category": "研究论文",
-   "score": 72,
-   "for_you": "可先试2.5%石膏加2.5%稻壳灰，或单掺5%石膏；先做室内样板，并补做耐水和粘结试验。",
-   "body_zh": "尼日尔矿业地质学校（EMIG）地球科学与环境研究室的Saley Mahamadou等人，在尼亚美校园取表土，做成九组4×4×16厘米棱柱体，比较石膏、稻壳灰和生稻壳对生土墙抹面砂浆容重和抗压的影响。石膏为埃及PLATERIE EL DJABAS建筑石膏，初凝4到6分钟，须拌完马上入模。稻壳取自尼亚美尼日尔河右岸稻田，灰在炭炉金属盘中烧成，未测温度和二氧化硅形态。\n\n每组干料1502克，加水296克（占干料19.7%）。成型后24小时脱模，室内晾48小时，再40°C烘96小时，合计养护7天，第14天按NF EN 196-1测抗压，每组六个半棱柱。对照容重1587 kg/m³。5%石膏加稻壳灰（各约2.5%）容重1603 kg/m³，平均破坏荷载19.50 kN。单掺稻壳灰的增益与对照区间重叠，不能视为显著高于对照。容重与抗压相关系数仅0.26，无显著相关。\n\n作者写明：强度是小试件在40°C烘干后测得，不能直接代表潮湿环境中的抹面强度。石膏可溶于水，在测耐水之前只用于室内或避雨处。未测基层粘结、收缩和开裂。10%石膏加稻壳灰强度反降25%，需重新制样确认。黏土未做X射线衍射，灰的成分也未测定。生稻壳在本试验掺量下降强度，作者不推荐，更低掺量仍待试。",
-   "source_read": "full",
-   "url": "https://doi.org/10.21474/ijar01/24561",
-   "source": "International Journal of Advanced Research"
-  }
- ],
+ "picks": [],
  "briefs": [
   {
-   "title": "论文：阿根廷压土砖可按水泥品种减少稳定剂用量",
-   "url": "https://doi.org/10.7764/rdlc.25.3.492"
+   "title": "澳洲Korobeit业主自建夯土宅挂牌，指导价175万至185万澳元",
+   "url": "https://www.realestate.com.au/news/185m-africaninspired-rammed-earth-korobeit-home-hits-market/"
   }
  ]
 }

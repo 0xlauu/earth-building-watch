@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-30",
+  "editor": "Grok Bot",
+  "edited_at": "2026-11-30T09:21:15+08:00",
+  "lead": "澳洲维多利亚州Korobeit一座业主自建夯土宅挂牌，指导价175万至185万澳元。夯土取自附近Myrniong采石场，用于起居空间，房屋有3米层高和6.6千瓦光伏。",
+  "actions": [
+    "把Korobeit宅的本地夯土来源和挂牌价交给刘泥匠对照。"
+  ],
+  "items": [
+    {
+      "id": "276905a45029",
+      "decision": "brief",
+      "category": "project",
+      "scores": {
+        "sig": 5,
+        "nov": 5,
+        "cred": 7,
+        "reson": 8,
+        "act": 5
+      },
+      "score": 61,
+      "title_zh": "澳洲Korobeit业主自建夯土宅挂牌，指导价175万至185万澳元",
+      "summary_zh": "维多利亚州Korobeit的333 Morrisons Lane夯土宅11月30日挂牌，业主自建，指导价175万至185万澳元。起居空间夯土取自附近Myrniong采石场。",
+      "for_you": "可对照用本地采石场土做室内夯土墙，以及175万至185万澳元挂牌价作市场参考。",
+      "url_override": "https://www.realestate.com.au/news/185m-africaninspired-rammed-earth-korobeit-home-hits-market/",
+      "source_read": "full",
+      "body_zh": "维多利亚州Korobeit的333 Morrisons Lane住宅，11月30日由Jellis Craig Ballarat的经纪人Phil Hayward挂牌，私下出售，指导价175万至185万澳元。地块7.65公顷，紧邻Lerderderg州立公园。业主三十年前买下时只有一座棚屋和几棵果树，因可兼顾乡村环境和往墨尔本、巴拉瑞特通勤而选址，房屋由业主自行设计和建造。\n\n宅内起居空间的夯土取自附近Myrniong采石场。房屋为当代开敞平面，有特色夯土墙、3米层高、悉尼蓝桉天然木地板，以及按被动式太阳能朝向的落地双层玻璃窗和2米宽挑檐，主起居室有推拉叠门。另配6.6千瓦并网光伏。室外有东、北、西三向平台，以及通往15米太阳能加热、盐氯消毒泳道的柚木砂岩铺地廊架。",
+      "key_facts": [
+        {
+          "k": "地点",
+          "v": "333 Morrisons Lane, Korobeit"
+        },
+        {
+          "k": "地块",
+          "v": "7.65公顷，紧邻Lerderderg州立公园"
+        },
+        {
+          "k": "挂牌价",
+          "v": "175万至185万澳元，私下出售"
+        },
+        {
+          "k": "夯土来源",
+          "v": "附近Myrniong采石场"
+        },
+        {
+          "k": "层高与光伏",
+          "v": "3米层高，6.6千瓦并网光伏"
+        },
+        {
+          "k": "经纪人",
+          "v": "Jellis Craig Ballarat的Phil Hayward"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "We bought the land with only a shed and a couple of fruit trees on it.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "8a45a53edc62",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "短剧《她在贫瘠处盛开》第94集剧情介绍，与生土建筑和材料无关。同系列条目已在2026-11-29以7f55aac33d5a丢弃。"
+    },
+    {
+      "id": "607b4f912327",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "手机新浪网稿，标题为甘肃农家小院与绿植，Google新闻链接无法解析到原文，标题和摘要均未涉及生土建筑或材料，事实无法确认。"
+    },
+    {
+      "id": "0cdc7363f628",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "与2026-11-28简讯（7dbd74069cc4）为同一场盖朗德生土展《用土建造，谁能想到？》，本稿为Kernews 11月29日报道，未能打开Kernews原文，标题所示展览与日期均已报道，无依据确认新事实。"
+    }
+  ]
+}
