@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-02",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-02T09:13:17+08:00",
+  "lead": "贝宁新论文用20%电石渣石灰做压实土砖耐水试验，浸水失重可降到5%以下，但仍不能正式定为CL2。马拉喀什出版双语修缮指南，反对用水泥封土墙。法国盖朗德城堡博物馆生土展已开到2027年9月。",
+  "actions": [
+    "论文全文开放获取，可对照XP P13-901看20%剂量超出标准上限的含义。",
+    "抹面和修缮对客时，可说明水泥封土墙会困住湿气、加重损坏。",
+    "盖朗德展至2027年9月19日，Maison Neuve与Fabrique Terre可作考察点。"
+  ],
+  "items": [
+    {
+      "id": "7b29a95b0220",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 7,
+        "nov": 7,
+        "cred": 6,
+        "reson": 9,
+        "act": 6
+      },
+      "score": 69,
+      "title_zh": "论文：贝宁电石渣石灰压实土砖耐水试验",
+      "summary_zh": "阿波美高校等团队用四种贝宁红土做成40×20×10厘米压实土砖，掺20%气焊电石渣石灰，部分再加1%棕仁饼纤维，按XP P13-901做28天整砖浸水、磨损和毛细试验。未稳定砖浸水失重19.7%–24.7%，加石灰后降至3.7%–4.8%。1%纤维没有提高耐久。",
+      "for_you": "电石渣石灰在耐磨和抗毛细上可接近10%水泥，浸水仍差一截；石英质土还要把关毛细，不能直接宣称符合标准。",
+      "url_override": "https://doi.org/10.30574/wjarr.2026.32.2.3009",
+      "source_read": "full",
+      "body_zh": "贝宁阿波美国立高等土木工程学校的Agossou、Passoli等人，2026年11月30日在World Journal of Advanced Research and Reviews发表开放获取论文。他们用Zogbodomey、Dassa-Zoumè、Glazoué、N’Dali四种红土做16组配方，检验气焊电石渣石灰（电石渣）能否替代常用的10%水泥。\n\n石灰取自阿波美-卡拉维气焊作坊，本批XRD含氢氧化钙85.4%，未热处理、未粉磨。因各批次有效钙约35%–60%，剂量定为干土质量的20%，已超过XP P13-901总胶结料10%的上限。砖在手动杠杆压机上以4兆帕一次压制，在当地25–35℃、相对湿度60%–80%下覆膜后自然养护，28天烘至恒重再测。浸水为竖向浸入10厘米、持续10分钟。20%石灰使浸水失重降79%–85%，耐磨系数约降95%；除Zogbodomey外，毛细系数也降73%–77%，与水泥接近。该土石英占56%、未检出高岭石，加石灰后毛细系数仍约18，与未稳定砖无显著差异。\n\n1%棕仁饼纤维（0.5–5毫米）平均使耐磨系数升高15%（p=0.052），耐久没有收益。相对耐久指数把石灰砖标在同土水泥对照的59%–73%（Zogbodomey仅40%–45%）。因未做接触试验和干湿循环，且剂量超出标准范围，不能正式宣称属于CL2（有抹面的外墙和内墙砌体）。全文PDF见https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2026-3009.pdf。",
+      "key_facts": [
+        {
+          "k": "砖尺寸",
+          "v": "40×20×10厘米，4兆帕一次压制"
+        },
+        {
+          "k": "石灰剂量",
+          "v": "干土质量20%电石渣石灰"
+        },
+        {
+          "k": "浸水失重",
+          "v": "未稳定19.7%–24.7%；石灰后3.7%–4.8%"
+        },
+        {
+          "k": "水泥对照",
+          "v": "10%水泥；石灰浸水仍差2.2–3.3倍"
+        },
+        {
+          "k": "参照标准",
+          "v": "XP P13-901；20%已超出总胶结料上限"
+        },
+        {
+          "k": "纤维",
+          "v": "1%棕仁饼，耐磨+15%，p=0.052"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "The unstabilised bricks failed all three tests (mass loss of 19.7 to 24.7%).",
+          "lang": "en"
+        },
+        {
+          "text": "1% palm kernel cake fibres improve none of the durability indicators",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "c666201868c3",
+      "decision": "pick",
+      "category": "heritage",
+      "scores": {
+        "sig": 7,
+        "nov": 6,
+        "cred": 8,
+        "reson": 8,
+        "act": 7
+      },
+      "score": 72,
+      "title_zh": "马拉喀什出版双语指南：土墙不要用水泥封",
+      "summary_zh": "Turāth出版120页法语与达里雅语手册《Je restaure ma maison en matériaux locaux》，面向老城住户。由VNG International资助、市政府支持，属AVERDHA计划（2024–2027）。指南反对用水泥封土墙或锯切夯土墙。",
+      "for_you": "这是对客时很清楚的一条：水泥封在土墙或夯土墙上会困住湿气，可能加重损坏，应改用相容材料。",
+      "url_override": "https://leseco.ma/maroc/urbanisme-un-guide-pratique-pour-rehabiliter-la-science-du-bati-ancien.html",
+      "source_read": "full",
+      "body_zh": "LesEco.ma 2026年12月1日报道，协会Turāth出版面向马拉喀什老城住户的修缮手册，标题为《Je restaure ma maison en matériaux locaux》，120页，法语与达里雅语对照。作者是遗产建筑师、协会主席Soad Belkeziz（同日访谈标题拼为Belkziz）。经费来自荷兰城市联合会国际合作机构VNG International，并获马拉喀什市政府支持，隶属震后技术援助计划AVERDHA，实施期2024年至2027年，覆盖马拉喀什与迈豪兹省。\n\n协会认为，2023年9月8日迈豪兹地震后，住户常用波特兰水泥包裹土墙，或锯切夯土墙。水泥层过密，墙体排不出湿气，会从内部劣化；锯墙则会加重脆弱。Belkeziz说，保护土房不是拒绝改进，而是选用与土相容的材料，让土能够呼吸。手册帮助住户辨认材料和早期损坏迹象，但不替代匠人技艺或专家诊断。\n\n报道也写出现场限制：合适做法需要时间、选型、有时还要先行试验和专业人员，而材料和合格匠人并不好找。有住户认可本地材料，却因缺钱或找不到匠人而做不了。协会呼吁理顺材料供应链、培训匠人、资助住户，并把手册配合培训、工地示范和住户技术支持来推广。",
+      "key_facts": [
+        {
+          "k": "手册",
+          "v": "120页，法语与达里雅语对照"
+        },
+        {
+          "k": "主编",
+          "v": "Soad Belkeziz，协会Turāth主席"
+        },
+        {
+          "k": "资助与支持",
+          "v": "VNG International；马拉喀什市政府"
+        },
+        {
+          "k": "计划周期",
+          "v": "AVERDHA，2024–2027，马拉喀什与迈豪兹省"
+        },
+        {
+          "k": "主要警示",
+          "v": "波特兰水泥封土墙、锯切夯土墙会加重损坏"
+        },
+        {
+          "k": "地震",
+          "v": "2023年9月8日迈豪兹地震"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "La terre doit pouvoir respirer.",
+          "lang": "fr"
+        },
+        {
+          "text": "Le ciment forme une couche trop étanche.",
+          "lang": "fr"
+        }
+      ],
+      "merged_ids": [
+        "b2e0598551cd"
+      ]
+    },
+    {
+      "id": "b2e0598551cd",
+      "decision": "merged",
+      "merged_into": "c666201868c3"
+    },
+    {
+      "id": "fcd6dc65097c",
+      "decision": "pick",
+      "category": "event",
+      "scores": {
+        "sig": 6,
+        "nov": 6,
+        "cred": 7,
+        "reson": 8,
+        "act": 8
+      },
+      "score": 72,
+      "title_zh": "盖朗德城堡博物馆生土展开放至2027年9月",
+      "summary_zh": "法国盖朗德城堡博物馆Porte Saint-Michel办生土临展，展期2026年11月28日至2027年9月19日，含在门票内。展陈介绍当地夯泥和抹灰夹心，以及生态街区Maison Neuve把挖方土做成土坯隔墙、夯泥墙和抹面，并设Fabrique Terre就近加工。",
+      "for_you": "这是可计划参观的长期展览，还能看到挖方土做成土坯、夯泥和抹面的街区实践。",
+      "url_override": "https://cotedamour-infos.fr/la-terre-une-ressource-davenir-au-coeur-du-patrimoine-guerandais/",
+      "source_read": "full",
+      "body_zh": "Côte d'Amour Infos报道，盖朗德城堡博物馆Porte Saint-Michel正在办生土临展，展期2026年11月28日至2027年9月19日，含在门票内，信息见portesaintmichel.fr。展陈介绍盖朗德半岛和布里埃尔各地土料的颜色、质地和用途，并设置可触摸样品。报道写，法国旧建筑中生土至少占15%；在当地，传统主要是夯泥和抹灰夹心。\n\n展还介绍2007年启动的生态街区Maison Neuve：规划约32公顷，远期近800套住宅。场地挖方土被用作土坯隔墙、夯泥墙、抹灰夹心和抹面，并建Fabrique Terre就近贮存、干燥、加工和预制土材料，同时利用当地稻草和布里埃尔茅屋维修留下的芦苇。展陈装置由生土砌筑合作社SCOP L’Aronde和生土匠人Alison Hilton制作；闭展后土模块可由L’Aronde转用于建造、宣传或后续展览。",
+      "key_facts": [
+        {
+          "k": "地点",
+          "v": "Porte Saint-Michel，盖朗德城堡博物馆"
+        },
+        {
+          "k": "展期",
+          "v": "2026年11月28日至2027年9月19日"
+        },
+        {
+          "k": "门票",
+          "v": "含在博物馆门票内"
+        },
+        {
+          "k": "地方工艺",
+          "v": "夯泥（bauge）、抹灰夹心（torchis）"
+        },
+        {
+          "k": "Maison Neuve",
+          "v": "约32公顷，远期近800套；用挖方土做墙和抹面"
+        },
+        {
+          "k": "合作方",
+          "v": "SCOP L’Aronde、Alison Hilton"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "La terre fait partie intégrante du patrimoine bâti de la presqu’île guérandaise.",
+          "lang": "fr"
+        },
+        {
+          "text": "Du 28 novembre 2026 au 19 septembre 2027",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "id": "a74849787553",
+      "decision": "pick",
+      "category": "project",
+      "scores": {
+        "sig": 6,
+        "nov": 5,
+        "cred": 7,
+        "reson": 9,
+        "act": 5
+      },
+      "score": 66,
+      "title_zh": "墨西哥瓜达卢佩谷夯土酒店Mira Earth Studios",
+      "summary_zh": "Juniette Bermúdez Studio在墨西哥瓜达卢佩谷完成夯土酒店Mira Earth Studios，2025年建成，1200平方米，含10套客房、泳池和餐厅。墙体用基础挖土夯筑，厚50厘米。多家媒体12月1日刊登，原文未给配比或强度。",
+      "for_you": "这是用场地挖方土夯50厘米墙的酒店案例，可给客户看效果；但报道没有配比和强度，不能当工法依据。",
+      "url_override": "https://www.adfwebmagazine.jp/en/architect/mira-earth-studios-juniette-bermudez-mexico/",
+      "source_read": "full",
+      "body_zh": "建筑师Juniette Bermúdez在墨西哥下加利福尼亚酒庄产区Valle de Guadalupe设计精品酒店Mira Earth Studios，2025年建成。e-architect列出建筑面积1200平方米，含10套可独立使用的客房、泳池和餐厅，开发商为Kendall Family，结构设计为SPI Ingeniería等。ADF Web Magazine、ArchDaily和e-architect均在2026年12月1日刊出项目。\n\n报道写，墙体用基础开挖得到的土夯筑，厚50厘米，以此减少外运和弃土。夯土的颜色和分层纹理与场地花岗岩呼应；热质被用来辅助房间在温差较大的季节被动调温，并减少对机械冷暖的依赖，厚度也用于客房之间隔声。绿化屋面种植当地植被，必需灌溉时使用项目自身中水。客房经折叠玻璃门通向带浴缸和火塘的私人露台。\n\n原文没有给出夯土配比、是否掺稳定剂、抗压强度或施工队伍名称，不宜把这篇报道当作工法说明。",
+      "key_facts": [
+        {
+          "k": "地点",
+          "v": "墨西哥下加利福尼亚Valle de Guadalupe"
+        },
+        {
+          "k": "建成",
+          "v": "2025年；2026年12月1日多家媒体刊登"
+        },
+        {
+          "k": "规模",
+          "v": "1200平方米；10套客房、泳池、餐厅"
+        },
+        {
+          "k": "夯土墙",
+          "v": "用基础挖土夯筑，厚50厘米"
+        },
+        {
+          "k": "建筑师",
+          "v": "Juniette Bermúdez Studio"
+        },
+        {
+          "k": "未提供",
+          "v": "配比、稳定剂和抗压强度"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Soil extracted during foundation excavation was repurposed",
+          "lang": "en"
+        },
+        {
+          "text": "The thermal mass of the walls contributes to the passive regulation",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "649cb476a27b",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "瑞士KEBAG Enova垃圾发电厂，立面是混凝土嵌侏罗石灰岩，与生土无关"
+    },
+    {
+      "id": "8fbdb8009f14",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "比利时Aalst的WALSTROOM改造用可拆CLT和大麻块，不是生土"
+    },
+    {
+      "id": "39631e2b5bd4",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "意大利Agriturismo laWanda为石材覆面和Mapei砂浆，不是生土"
+    },
+    {
+      "id": "669d130d53ad",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "OFIS的Housing on the Marshes用混凝土、玻璃和木材，与沼泽地基有关，不是夯土"
+    },
+    {
+      "id": "3a204283bc56",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "网易“冬暖夏凉，现在很少见了”类软文标题，未见可核实的新事实"
+    },
+    {
+      "id": "f6bb36c5b23b",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "网易“丈母娘家土坯房请客”点击诱饵，无实质信息"
+    },
+    {
+      "id": "c164c4113f00",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "凌家滩遗址博物馆外立面是偏红色仿夯土板材，生土只是装饰性仿材质"
+    },
+    {
+      "id": "db757e6955c6",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "伊朗内达拉格客栈以石砌拱顶和Kapar桁架为主，抹泥只是配角，无生土材料信息"
+    },
+    {
+      "id": "36429a869c94",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "越南Lo Lo Chai游客量与仿夯土话题，2026-10-24和2026-11-06已报"
+    },
+    {
+      "id": "589f7dd0e347",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "莱昂传统手艺圆桌泛谈铁艺、木工和土坯，土坯只是列举，无实质工艺或市场信息"
+    },
+    {
+      "id": "7f24370d9eeb",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Fala Atelier的variations in a box用瓷砖、抹灰保温和清水混凝土，不是生土"
+    }
+  ]
+}
