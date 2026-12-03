@@ -1,61 +1,70 @@
 {
- "date": "2026-12-02",
- "lead": "贝宁新论文用20%电石渣石灰做压实土砖耐水试验，浸水失重可降到5%以下，但仍不能正式定为CL2。马拉喀什出版双语修缮指南，反对用水泥封土墙。法国盖朗德城堡博物馆生土展已开到2027年9月。",
+ "date": "2026-12-03",
+ "lead": "日本浅沼组用七地挖方土做土坯和夯土试件：细土宜坯、粗土宜夯，海藻与淀粉胶结可降碳。克罗地亚综述提醒，墙体强度高并不能直接证明整栋房屋更抗震。德国Gima将在BAU 2027展出工业空心生土砖。",
  "actions": [
-  "论文全文开放获取，可对照XP P13-901看20%剂量超出标准上限的含义。",
-  "抹面和修缮对客时，可说明水泥封土墙会困住湿气、加重损坏。",
-  "盖朗德展至2027年9月19日，Maison Neuve与Fabrique Terre可作考察点。"
+  "2027年1月11–15日慕尼黑BAU，A3厅401号可看Gima工业空心生土砖。",
+  "做夯土抗震评估时，不要直接把墙体试验套到整栋房屋。",
+  "RIBA年度住宅奖12月23日揭晓，可看Channel 4的Grand Designs。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-02.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-03.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W49.html",
  "counts": {
   "pick": 4,
-  "brief": 0,
-  "drop": 11,
-  "merged": 1
+  "brief": 2,
+  "drop": 3,
+  "merged": 0
  },
  "picks": [
   {
-   "title": "马拉喀什出版双语指南：土墙不要用水泥封",
-   "category": "遗产保护",
-   "score": 72,
-   "for_you": "这是对客时很清楚的一条：水泥封在土墙或夯土墙上会困住湿气，可能加重损坏，应改用相容材料。",
-   "body_zh": "LesEco.ma 2026年12月1日报道，协会Turāth出版面向马拉喀什老城住户的修缮手册，标题为《Je restaure ma maison en matériaux locaux》，120页，法语与达里雅语对照。作者是遗产建筑师、协会主席Soad Belkeziz（同日访谈标题拼为Belkziz）。经费来自荷兰城市联合会国际合作机构VNG International，并获马拉喀什市政府支持，隶属震后技术援助计划AVERDHA，实施期2024年至2027年，覆盖马拉喀什与迈豪兹省。\n\n协会认为，2023年9月8日迈豪兹地震后，住户常用波特兰水泥包裹土墙，或锯切夯土墙。水泥层过密，墙体排不出湿气，会从内部劣化；锯墙则会加重脆弱。Belkeziz说，保护土房不是拒绝改进，而是选用与土相容的材料，让土能够呼吸。手册帮助住户辨认材料和早期损坏迹象，但不替代匠人技艺或专家诊断。\n\n报道也写出现场限制：合适做法需要时间、选型、有时还要先行试验和专业人员，而材料和合格匠人并不好找。有住户认可本地材料，却因缺钱或找不到匠人而做不了。协会呼吁理顺材料供应链、培训匠人、资助住户，并把手册配合培训、工地示范和住户技术支持来推广。",
+   "title": "德国Gima将在BAU 2027展出工业空心生土砖",
+   "category": "产品与企业",
+   "score": 74,
+   "for_you": "可去现场看工业空心生土砖和已有承重墙案例；不要和同展位的烧结黏土产品混为一谈。",
+   "body_zh": "法国媒体Construction BTP 2026年12月2日报道，德国Erlus、Gima和Moeding将在2027年1月11日至15日的慕尼黑BAU建筑展，首次共用一个880平方米展位，位置是A3厅401号。报道把三家都归为“押注黏土”，但只有Gima这一块明确写了生土（terre crue）。Erlus展出与平瓦Level RS一体的光伏屋面，以及白色Cool Roof瓦，斯图加特应用技术大学的研究称其反射率为68.4%。Moeding则展示伦敦金丝雀码头、纽约520 Fifth Avenue等定制陶瓷幕墙。这些都是烧结产品。\n\nGima的核心展品是一座用高大空心生土砖做成的纪念性装置。报道写，这些砖为工业生产，采用薄浆砌筑，并已用在斯图加特的Weissenhof.Forum项目中。该项目由Barkow Leibinger设计，承重生土墙是建筑概念的重要部分。Gima同时还展出回收烧结砖面砖、挂在通风龙骨上的Surface饰面瓦，以及透水植草铺地和290×71×71毫米的加长铺地砖。\n\n原文没有给出空心生土砖的配比、是否掺稳定剂、抗压强度或价格，不能把它当工法说明。要看产品和节点，得到2027年1月的展会现场，或另查Weissenhof.Forum的技术资料。",
    "source_read": "full",
-   "url": "https://leseco.ma/maroc/urbanisme-un-guide-pratique-pour-rehabiliter-la-science-du-bati-ancien.html",
-   "source": "LesEco.ma"
+   "url": "https://www.constructionbtp.com/batiment/article/2026/12/02/156906/bau-2027-tuile-photovoltaique-brique-terre-crue-trois-fabricants-misent-sur-argile",
+   "source": "Construction BTP"
   },
   {
-   "title": "盖朗德城堡博物馆生土展开放至2027年9月",
+   "title": "论文：日本挖方土做墙，细土宜坯粗土宜夯",
+   "category": "研究论文",
+   "score": 73,
+   "for_you": "选工法先看级配：细土偏土坯，粗土偏夯筑。氧化镁和石灰能增强度，但会抬高碳排放。",
+   "body_zh": "浅沼组技术研究所的福原穗乃香、山崎淳司，与日本设计的木内刚、矢内孝，在《IOP Conference Series: Earth and Environmental Science》1679卷发表会议论文，开放获取，许可为CC BY 4.0。Crossref登记的发表日期是2026年11月1日。土样来自浅沼组等地的挖方：网走、濑户、文京、东广岛、南知多、枚方、寄居。按日本土壤图，网走和文京为火山灰质黑土，濑户、寄居和东广岛为未熟土，枚方和南知多为棕壤。细粒（小于75微米）以网走75.5%最高、寄居6.2%最低。除这两处外，多数原土级配落在土坯和夯土常用范围内。\n\n试验把土过2毫米筛。土坯模拟是含水略高于液限，注入40×40×160毫米试模；夯土模拟是手捏可成型的含水，分三层夯打。试件在20℃、相对湿度60%养护至恒重。无胶结时，只有网走土坯和东广岛夯土超过DIN 18945强度等级2的最低单值2.0牛/平方毫米，作者认为实际使用很可能需要胶结。火山灰质黑土的估算固碳较高（网走49.5、文京57.9克二氧化碳，按30厘米土层），净排放也更低。胶结方面，相对土质量掺10%氧化镁、10%石灰、10%卤水、1%海藻胶或0.5%淀粉；纤维为3%稻草、10%锯末或5%竹纤维。氧化镁和石灰能减收缩、提强度，但排放上升；海藻胶和淀粉可降排放并保持一定抗压。纤维会降强度、改善保温并降排放。\n\n这是材料试件，不是足尺墙体。过2毫米筛后，原土中的砾石已被去掉。碳排放算的是A1–A3阶段，固碳来自日本全国土壤工具，不是现场实测。",
+   "source_read": "full",
+   "url": "https://doi.org/10.1088/1755-1315/1679/1/012055",
+   "source": "IOP Conference Series: Earth and Environmental Science"
+  },
+  {
+   "title": "Tuckey无稳定夯土宅入围RIBA年度住宅奖",
    "category": "活动与赛事",
    "score": 72,
-   "for_you": "这是可计划参观的长期展览，还能看到挖方土做成土坯、夯泥和抹面的街区实践。",
-   "body_zh": "Côte d'Amour Infos报道，盖朗德城堡博物馆Porte Saint-Michel正在办生土临展，展期2026年11月28日至2027年9月19日，含在门票内，信息见portesaintmichel.fr。展陈介绍盖朗德半岛和布里埃尔各地土料的颜色、质地和用途，并设置可触摸样品。报道写，法国旧建筑中生土至少占15%；在当地，传统主要是夯泥和抹灰夹心。\n\n展还介绍2007年启动的生态街区Maison Neuve：规划约32公顷，远期近800套住宅。场地挖方土被用作土坯隔墙、夯泥墙、抹灰夹心和抹面，并建Fabrique Terre就近贮存、干燥、加工和预制土材料，同时利用当地稻草和布里埃尔茅屋维修留下的芦苇。展陈装置由生土砌筑合作社SCOP L’Aronde和生土匠人Alison Hilton制作；闭展后土模块可由L’Aronde转用于建造、宣传或后续展览。",
+   "for_you": "无水泥夯土进入英国顶级住宅奖终评，适合做对客案例；最终结果要等12月23日。",
+   "body_zh": "英国皇家建筑师协会（RIBA）宣布，Tuckey Design Studio在威尔特郡的Rammed Earth House，与David Kohn Architects在伦敦的屋顶公寓House on a Hill，成为2026年RIBA年度住宅奖（House of the Year）首批入围项目。该奖共五强，其余项目将在12月9日和16日公布，获奖结果于12月23日在Channel 4节目《Grand Designs: House of the Year》中揭晓。下一集节目是12月9日晚上8点。Wallpaper* 12月2日也报道了同一消息。\n\nRIBA写，这座乡间住宅的土取自场地内旧砖厂，完全不用水泥，并称这类循环建造做法在英国仍少见。Wallpaper* 补充，该宅还获得2026年Wallpaper* Design Awards的“材料运用”奖，并使用拆除回收骨料；建筑师形容房屋会迎接风化、季节变化和老化。同日入围的House on a Hill是陶瓷饰面的屋顶加建，与生土无关。\n\n这座夯土宅本站已在11月17日、27日和28日分别报道过Dezeen可持续建筑奖、Manser Medal年度住宅奖和英国木材奖金奖。墙体用场地黏土和拆除骨料、不加稳定剂等做法，此前已经写过。这次新信息是进入RIBA年度住宅奖终评，并将上全国电视。",
    "source_read": "full",
-   "url": "https://cotedamour-infos.fr/la-terre-une-ressource-davenir-au-coeur-du-patrimoine-guerandais/",
-   "source": "Côte d'Amour Infos"
+   "url": "https://www.riba.org/news/a-cement-free-home-built-from-rammed-earth-and-a-sprawling-rooftop-apartment-shortlisted-for-riba-house-of-the-year-2026/",
+   "source": "Wallpaper*"
   },
   {
-   "title": "论文：贝宁电石渣石灰压实土砖耐水试验",
+   "title": "论文：夯土抗震综述，墙强高不等于房屋更安全",
    "category": "研究论文",
-   "score": 69,
-   "for_you": "电石渣石灰在耐磨和抗毛细上可接近10%水泥，浸水仍差一截；石英质土还要把关毛细，不能直接宣称符合标准。",
-   "body_zh": "贝宁阿波美国立高等土木工程学校的Agossou、Passoli等人，2026年11月30日在World Journal of Advanced Research and Reviews发表开放获取论文。他们用Zogbodomey、Dassa-Zoumè、Glazoué、N’Dali四种红土做16组配方，检验气焊电石渣石灰（电石渣）能否替代常用的10%水泥。\n\n石灰取自阿波美-卡拉维气焊作坊，本批XRD含氢氧化钙85.4%，未热处理、未粉磨。因各批次有效钙约35%–60%，剂量定为干土质量的20%，已超过XP P13-901总胶结料10%的上限。砖在手动杠杆压机上以4兆帕一次压制，在当地25–35℃、相对湿度60%–80%下覆膜后自然养护，28天烘至恒重再测。浸水为竖向浸入10厘米、持续10分钟。20%石灰使浸水失重降79%–85%，耐磨系数约降95%；除Zogbodomey外，毛细系数也降73%–77%，与水泥接近。该土石英占56%、未检出高岭石，加石灰后毛细系数仍约18，与未稳定砖无显著差异。\n\n1%棕仁饼纤维（0.5–5毫米）平均使耐磨系数升高15%（p=0.052），耐久没有收益。相对耐久指数把石灰砖标在同土水泥对照的59%–73%（Zogbodomey仅40%–45%）。因未做接触试验和干湿循环，且剂量超出标准范围，不能正式宣称属于CL2（有抹面的外墙和内墙砌体）。全文PDF见https://wjarr.com/sites/default/files/fulltext_pdf/WJARR-2026-3009.pdf。",
+   "score": 71,
+   "for_you": "做夯土房屋抗震判断时，不要只看墙体或材料试验，还要核开口、楼板、连接和既有损伤。",
+   "body_zh": "克罗地亚奥西耶克约西普·尤拉伊·施特罗斯迈尔大学土木与建筑学院的Petra Olić Miloš和Ivan Kraus，2026年12月2日在《Buildings》16卷23期发表综述，文章编号4834，许可为CC BY 4.0，全文开放获取。这是一篇批判性叙述综述，没有新的试验或数值数据。文献用谷歌学术和作者已掌握的文献迭代补充，不是预先设定检索式的系统综述，作者写明可能存在选择和可获得性偏差。范围以既有无筋夯土住宅为主，土坯等其他生土做法只在可对照时纳入，并与夯土证据分开讨论。\n\n综述把材料、墙体或构件、整栋房屋和建筑存量四个层次分开，并区分试验、震后观察、数值和专家判断。作者提出五条比较标准：构造体系是否对应；几何、尺度、加载、边界和初始状态是否相容；反应指标和损伤定义是否一致；验证证据是否覆盖所预测的反应范围；跨层次外推的假定是否写清。核心判断是：墙体抗力更高，并不能单独证明整栋房屋的易损性更低；用材料试验或初始模态去标定，也不能单独验证非线性的房屋损伤预测。\n\n对实践，作者建议按评估目的选方法，如筛查排序、结构反应、损伤概率或预期损失，并核对应的证据。把构件结果用到房屋，还要检查材料与初始状态、开口与竖向荷载、连接与楼板约束、加载历史，以及损伤标准是否一致。修复后峰值抗力回升，并不等于刚度恢复，也不等于房屋易损性下降。研究优先事项是：在有代表性的组装和房屋上，把局部机制和房屋级损伤标准接通。经费来自欧盟NextGenerationEU的斯拉沃尼亚与巴拉尼亚遗产可持续修复项目，以及克罗地亚科学基金会的博士培养资助。",
    "source_read": "full",
-   "url": "https://doi.org/10.30574/wjarr.2026.32.2.3009",
-   "source": "World Journal of Advanced Research and Reviews"
-  },
-  {
-   "title": "墨西哥瓜达卢佩谷夯土酒店Mira Earth Studios",
-   "category": "项目案例",
-   "score": 66,
-   "for_you": "这是用场地挖方土夯50厘米墙的酒店案例，可给客户看效果；但报道没有配比和强度，不能当工法依据。",
-   "body_zh": "建筑师Juniette Bermúdez在墨西哥下加利福尼亚酒庄产区Valle de Guadalupe设计精品酒店Mira Earth Studios，2025年建成。e-architect列出建筑面积1200平方米，含10套可独立使用的客房、泳池和餐厅，开发商为Kendall Family，结构设计为SPI Ingeniería等。ADF Web Magazine、ArchDaily和e-architect均在2026年12月1日刊出项目。\n\n报道写，墙体用基础开挖得到的土夯筑，厚50厘米，以此减少外运和弃土。夯土的颜色和分层纹理与场地花岗岩呼应；热质被用来辅助房间在温差较大的季节被动调温，并减少对机械冷暖的依赖，厚度也用于客房之间隔声。绿化屋面种植当地植被，必需灌溉时使用项目自身中水。客房经折叠玻璃门通向带浴缸和火塘的私人露台。\n\n原文没有给出夯土配比、是否掺稳定剂、抗压强度或施工队伍名称，不宜把这篇报道当作工法说明。",
-   "source_read": "full",
-   "url": "https://www.adfwebmagazine.jp/en/architect/mira-earth-studios-juniette-bermudez-mexico/",
-   "source": "ADF Web Magazine"
+   "url": "https://www.mdpi.com/2075-5309/16/23/4834",
+   "source": "Buildings"
   }
  ],
- "briefs": []
+ "briefs": [
+  {
+   "title": "翁多州官员提议评估压土砖用于保障房",
+   "url": "https://www.thecable.ng/ondo-ssa-proposes-stakeholders-engagement-on-affordable-housing-technology/"
+  },
+  {
+   "title": "论文：尼日利亚互锁压土砖墙体造价可降三成",
+   "url": "https://www.irejournals.com/formatedpaper/1725185.pdf"
+  }
+ ]
 }
