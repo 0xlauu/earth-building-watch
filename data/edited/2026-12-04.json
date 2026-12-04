@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-04",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-04T09:11:33+08:00",
+  "lead": "法国文化部12月3日把生土营造技艺列入国家非物质文化遗产名录，夯土、土坯、草泥垛和生土抹面都在其中。塞内加尔一篇压土砖论文显示，两种红土加7%水泥、养护28天，抗压仍不到1兆帕。",
+  "actions": [
+    "可读法国生土营造联盟的《良好实践指南》，不要在生土墙上做水泥抹面。",
+    "压土砖不要默认加水泥就能达标：该文7%水泥、28天仍低于所引2兆帕。"
+  ],
+  "items": [
+    {
+      "id": "0898555dc132",
+      "decision": "pick",
+      "category": "heritage",
+      "scores": {
+        "sig": 8,
+        "nov": 7,
+        "cred": 9,
+        "reson": 7,
+        "act": 6
+      },
+      "score": 76,
+      "title_zh": "法国把生土营造技艺列入国家非遗名录",
+      "summary_zh": "12月3日，法国文化部举行国家非物质文化遗产名录纳入仪式，生土营造技艺是2026年新纳入的7项之一。文化部介绍了夯土、草泥垛和土坯。生土营造联盟称，委员会4月14日已赞成纳入；法国约有600至1000家相关中小企业，并提醒不要在生土墙上做水泥抹面。",
+      "for_you": "这是国家对生土工法的官方认定，可作政策对照。联盟提醒：不要在生土墙上做水泥抹面。",
+      "url_override": "https://www.culture.gouv.fr/actualites/fromage-fouets-navigation-sept-pratiques-au-patrimoine-culturel-immateriel",
+      "source_read": "full",
+      "body_zh": "12月3日，法国文化部长Catherine Pégard在文化部举行国家非物质文化遗产名录纳入仪式，向各实践共同体颁发纳入证书。文化部新闻稿写，2026年新纳入7项，其中一项是「生土营造技艺」。文化部介绍，夯土是把微湿的土放入模板，逐层夯实成墙；草泥垛和土坯则是不经焙烧的做法。\n\n生土营造联盟写，国家非遗委员会在2026年4月14日已对纳入给出赞成意见，12月3日由联盟代表团领取这一认定。卷宗由联盟成员共同准备，包括地区协会、全国协会AsTerre和Maisons paysannes de France，以及CAPEB等行业组织，依据从业者经验和他们写到2018年的《良好实践指南》。联盟称，这些技艺覆盖本土和海外领地，包括夯土、草泥垛、夹泥墙、土坯和生土砖、生土抹面、轻质土，以及用泥土砌筑石墙。法国目前约有600至1000家中小企业从事与生土营造相关的职业；在部分地区，生土建筑可占到当地建筑的八成。\n\n联盟在清单中提醒，不要在生土建筑上做水泥抹面，也不要使用与材料不相容的合成保温。保障计划包括传播、培训和机构合作。联盟还写，进入国家名录是今后可能向联合国教科文组织申报的前置步骤。",
+      "key_facts": [
+        {
+          "k": "仪式日期",
+          "v": "2026-12-03，法国文化部"
+        },
+        {
+          "k": "委员会意见",
+          "v": "2026-04-14赞成纳入"
+        },
+        {
+          "k": "同时纳入",
+          "v": "2026年共7项，此项为生土营造技艺"
+        },
+        {
+          "k": "覆盖工法",
+          "v": "夯土、草泥垛、夹泥墙、土坯、抹面、轻质土等"
+        },
+        {
+          "k": "从业规模",
+          "v": "法国约600–1000家相关中小企业"
+        },
+        {
+          "k": "注意事项",
+          "v": "勿在生土墙上做水泥抹面或不相容合成保温"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "il ne s'agit pas d'un patrimoine figé, les savoir-faire étant appelés à évoluer",
+          "lang": "fr"
+        },
+        {
+          "text": "appelle à la vigilance face à des pratiques inadaptées",
+          "lang": "fr"
+        }
+      ],
+      "merged_ids": [
+        "6dacdcf6995e"
+      ]
+    },
+    {
+      "id": "9b04701ef379",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 5,
+        "cred": 6,
+        "reson": 9,
+        "act": 5
+      },
+      "score": 59,
+      "title_zh": "论文：塞内加尔两种红土压土砖，7%水泥仍不足1兆帕",
+      "summary_zh": "Wade等12月2日发开放获取论文。两地红土压土砖加0%至7%水泥，28天、7%时抗压为0.984和0.852兆帕。作者写这低于所引2兆帕建议，可能只够单层或非承重墙。",
+      "url_override": "https://doi.org/10.12691/ajcea-14-6-3",
+      "source_read": "full"
+    },
+    {
+      "id": "6dacdcf6995e",
+      "decision": "merged",
+      "merged_into": "0898555dc132"
+    },
+    {
+      "id": "3465dcc79bf8",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "与2026-12-03精选相同：Tuckey威尔特郡夯土宅入围RIBA年度住宅奖首批名单"
+    },
+    {
+      "id": "5358f986abd3",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "生土只是背景，无实质信息。正文讲萍乡武功山闲置农房改民宿，仅开头提到斑驳夯土墙"
+    },
+    {
+      "id": "c0f5665cb1b7",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "名古屋大学Common Nexus为钢筋混凝土绿化屋顶，与生土无关"
+    },
+    {
+      "id": "634c6a747781",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "生土只是背景，无实质信息。主体是越南骆骆寨民宿文旅人物故事"
+    },
+    {
+      "id": "b0009e0b8705",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "与634c6a747781为同一篇骆骆寨民宿文旅稿的西文版，生土只是背景"
+    }
+  ]
+}
