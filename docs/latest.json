@@ -1,35 +1,71 @@
 {
- "date": "2026-12-04",
- "lead": "法国文化部12月3日把生土营造技艺列入国家非物质文化遗产名录，夯土、土坯、草泥垛和生土抹面都在其中。塞内加尔一篇压土砖论文显示，两种红土加7%水泥、养护28天，抗压仍不到1兆帕。",
+ "date": "2026-12-05",
+ "lead": "圣戈班旗下Point.P把木骨土混凝土预制墙推向更高建筑：已有法国CSTB试验性技术评定和FDES，目标是最高28米的集合住宅和办公楼。慕尼黑计划用黏土砖建约120套合作住宅。加拿大Kanesatake的9套夯土住宅已开始申请。",
  "actions": [
-  "可读法国生土营造联盟的《良好实践指南》，不要在生土墙上做水泥抹面。",
-  "压土砖不要默认加水泥就能达标：该文7%水泥、28天仍低于所引2兆帕。"
+  "对照Point.P的Terlian预制墙：已有ATEx和FDES，面向最高28米集合住宅。",
+  "Kanehsatà:ke夯土项目请SIREWall做过配比和试件培训，可对照工法。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-04.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-05.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W49.html",
  "counts": {
-  "pick": 1,
-  "brief": 1,
-  "drop": 5,
+  "pick": 3,
+  "brief": 5,
+  "drop": 8,
   "merged": 1
  },
  "picks": [
   {
-   "title": "法国把生土营造技艺列入国家非遗名录",
-   "category": "遗产保护",
+   "title": "Point.P推出木骨土混凝土预制墙并要上28米集合住宅",
+   "category": "产品与企业",
    "score": 76,
-   "for_you": "这是国家对生土工法的官方认定，可作政策对照。联盟提醒：不要在生土墙上做水泥抹面。",
-   "body_zh": "12月3日，法国文化部长Catherine Pégard在文化部举行国家非物质文化遗产名录纳入仪式，向各实践共同体颁发纳入证书。文化部新闻稿写，2026年新纳入7项，其中一项是「生土营造技艺」。文化部介绍，夯土是把微湿的土放入模板，逐层夯实成墙；草泥垛和土坯则是不经焙烧的做法。\n\n生土营造联盟写，国家非遗委员会在2026年4月14日已对纳入给出赞成意见，12月3日由联盟代表团领取这一认定。卷宗由联盟成员共同准备，包括地区协会、全国协会AsTerre和Maisons paysannes de France，以及CAPEB等行业组织，依据从业者经验和他们写到2018年的《良好实践指南》。联盟称，这些技艺覆盖本土和海外领地，包括夯土、草泥垛、夹泥墙、土坯和生土砖、生土抹面、轻质土，以及用泥土砌筑石墙。法国目前约有600至1000家中小企业从事与生土营造相关的职业；在部分地区，生土建筑可占到当地建筑的八成。\n\n联盟在清单中提醒，不要在生土建筑上做水泥抹面，也不要使用与材料不相容的合成保温。保障计划包括传播、培训和机构合作。联盟还写，进入国家名录是今后可能向联合国教科文组织申报的前置步骤。",
+   "for_you": "大建材商把挖方土做成可售预制墙，并走了法国认证。可对照他们的产品线和过审路径。",
+   "body_zh": "法国Saint-Gobain旗下建材商Point.P宣布，推出预制墙系统Terlian Mur Préfa Bois，并要把它用到更高、更大的项目上。Zepros Négoce 12月3日报道，这套系统把挖方土做成的土混凝土填进木骨架，在工厂预制后送到工地，可做承重墙和木骨外墙，新建和改建都能用。它已获得法国CSTB的试验性技术评定（ATEx）「赞成」意见，并有环境与卫生声明FDES。\n\nPoint.P说，室内用的Terlian土砖（Carreaux）已从2025年开始销售。预制墙此前已在约10栋独立住宅、一栋小型集合住宅和一栋模块化建筑上试用，工地在格勒诺布尔、尼斯、巴斯克地区和法兰西岛一带。现在要把使用范围扩大到最高28米的集合住宅，以及办公类建筑。\n\n报道写，这套墙体由97%的回收、生物源或地源材料组成，碳排约每平方米2.6公斤二氧化碳，传统混凝土墙约60公斤。Point.P称，预制墙送到现场即可安装，一栋房子做到挡风挡雨大约5天，而更常见的预制做法往往要2到8周。挖方土的热惰性被用来减轻夏季过热，并帮助应对法国RE2020对2031年碳排放门槛的要求。",
    "source_read": "full",
-   "url": "https://www.culture.gouv.fr/actualites/fromage-fouets-navigation-sept-pratiques-au-patrimoine-culturel-immateriel",
-   "source": "Ouest-France"
+   "url": "https://negoce.zepros.fr/actu-enseignes/construction-terre-pointp-accelere-passage-echelle-terlian-mur-prefa-bois",
+   "source": "Zepros Négoce"
+  },
+  {
+   "title": "慕尼黑Freiham计划用黏土砖建约120套合作住宅",
+   "category": "项目案例",
+   "score": 69,
+   "for_you": "Gima、Conclay的黏土砖出现在慕尼黑大型社会住房方案里，是土砖进入多层住宅的信号。",
+   "body_zh": "德国《南德意志报》12月4日报道，施塔恩贝格建筑师Thomas von Dall’Armi为慕尼黑Freiham规划一座黏土砖住宅。SZ写，一家合作社计划在此用黏土建约100套住房；建筑师认为黏土是未来方向，但砖不能淋湿。稿件配图说明写，他的工作室里堆着Gima和Conclay的黏土砖。\n\n同一项目，慕尼黑《TZ》11月8日报道更具体：地点在Freiham北区，约120套，面积40到110平方米，最高七层，平面呈U形。合作社是Bauimpuls，项目名Terra Viva。约四分之一套享受收入导向补贴，租金最高每平方米8欧元；约三分之一套走慕尼黑模式，每平方米13.50欧元；约四分之一套是概念性出租住房，最高每平方米15欧元，面向护理、警察等人员短缺职业。约3500平方米用地由城市以80年地上权出租。\n\nDall’Armi说，黏土砖在有遮护的空间里要干两到三周，他这座楼计划不用常规供暖以节省能源。他还提到自己已在施塔恩贝格做过黏土项目，夏季黏土砖蓄热，室内更凉快。SZ正文有付费墙，套数、租金和层数等数字以《TZ》能读到的报道为准。",
+   "source_read": "full",
+   "url": "https://www.sueddeutsche.de/muenchen/freiham-starnberg-lehm-genossenschaft-nachhaltiges-bauen-architekt-li.3584956",
+   "source": "SZ.de"
+  },
+  {
+   "title": "Kanesatake九套夯土住宅开放申请，预计2027年入住",
+   "category": "项目案例",
+   "score": 66,
+   "for_you": "这是社区夯土住宅试点。官网记录SIREWall做过配比和液压夯试件培训，可对照工法，但原文没写死采用哪一套体系。",
+   "body_zh": "加拿大魁北克莫霍克社区Kanehsatà:ke（新闻稿也写Kanesatake）的理事会宣布，首个住宅新建项目开始接受申请。The Eastern Door 12月3日报道，这是9套夯土三联排住宅，面向有孩子的家庭，预计明年夏天可入住。项目比2025年宣布的2026年夏完工计划大约推迟了一年。\n\n理事会官网写，三栋三联排共9套，提供两室和四室，预计2026年秋开工、2027年春竣工，并配套污水处理和电力。官网还写，2025年10月30日，SIREWall曾做入门培训，上午讲配比理论，下午用手压机做试件和色样。设计可行性研究由Tawaw Architects参与。\n\nEastern Door写，每套带花园和车位；理事会称资金超过140万美元，但截稿前未能核实准确金额。租金按收入或市场价格，视家庭经济情况而定。现任看守理事会成员Brant Etienne说，社区现在约有598套住宅，大概还需要200到300套才能让更多成员住回领地。12月19日将选出新的理事会，由下届理事会接手这个项目。报道中「每套三至四室」与官网「两室和四室」不一致，此处按官网。",
+   "source_read": "full",
+   "url": "https://easterndoor.com/article/new-community-housing-to-open-in-2027",
+   "source": "Penticton Herald"
   }
  ],
  "briefs": [
   {
-   "title": "论文：塞内加尔两种红土压土砖，7%水泥仍不足1兆帕",
-   "url": "https://doi.org/10.12691/ajcea-14-6-3"
+   "title": "论文：拓扑优化3D打印PLA模具用于压稳土砖试件",
+   "url": "https://doi.org/10.3390/su182312376"
+  },
+  {
+   "title": "论文：综述生土建筑结合地风换热器的节能与热舒适",
+   "url": "https://doi.org/10.1007/s10973-026-16714-7"
+  },
+  {
+   "title": "论文：互锁压土砖墙在不同竖向压力下的平面内抗剪",
+   "url": "https://doi.org/10.1016/j.conbuildmat.2026.148992"
+  },
+  {
+   "title": "洛杉矶美妆店用20吨夯土板包裹墙面和柜台",
+   "url": "https://www.wallpaper.com/design-interiors/tacklebox-architecture-olive-tree-people-venice-los-angeles-store-design"
+  },
+  {
+   "title": "巴罗索在墨西哥太平洋岸设计的夯土别墅正在出售",
+   "url": "https://thespaces.com/h-ctor-barroso-designs-a-rammed-earth-villa-on-mexico-s-pacific-coast/"
   }
  ]
 }

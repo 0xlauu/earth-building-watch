@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-05",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-05T09:25:00+08:00",
+  "lead": "圣戈班旗下Point.P把木骨土混凝土预制墙推向更高建筑：已有法国CSTB试验性技术评定和FDES，目标是最高28米的集合住宅和办公楼。慕尼黑计划用黏土砖建约120套合作住宅。加拿大Kanesatake的9套夯土住宅已开始申请。",
+  "actions": [
+    "对照Point.P的Terlian预制墙：已有ATEx和FDES，面向最高28米集合住宅。",
+    "Kanehsatà:ke夯土项目请SIREWall做过配比和试件培训，可对照工法。"
+  ],
+  "items": [
+    {
+      "id": "f57cd5671974",
+      "decision": "pick",
+      "category": "product",
+      "scores": {
+        "sig": 8,
+        "nov": 7,
+        "cred": 7,
+        "reson": 8,
+        "act": 8
+      },
+      "score": 76,
+      "title_zh": "Point.P推出木骨土混凝土预制墙并要上28米集合住宅",
+      "summary_zh": "圣戈班旗下Point.P推出预制墙Terlian Mur Préfa Bois，把挖方土做成的土混凝土填进木骨架，工厂预制后安装。已获法国CSTB的ATEx「赞成」意见，并有FDES。此前已在约10栋住宅等项目试用，现要用于最高28米集合住宅。碳排约2.6公斤二氧化碳/平方米。",
+      "for_you": "大建材商把挖方土做成可售预制墙，并走了法国认证。可对照他们的产品线和过审路径。",
+      "url_override": "https://negoce.zepros.fr/actu-enseignes/construction-terre-pointp-accelere-passage-echelle-terlian-mur-prefa-bois",
+      "source_read": "full",
+      "body_zh": "法国Saint-Gobain旗下建材商Point.P宣布，推出预制墙系统Terlian Mur Préfa Bois，并要把它用到更高、更大的项目上。Zepros Négoce 12月3日报道，这套系统把挖方土做成的土混凝土填进木骨架，在工厂预制后送到工地，可做承重墙和木骨外墙，新建和改建都能用。它已获得法国CSTB的试验性技术评定（ATEx）「赞成」意见，并有环境与卫生声明FDES。\n\nPoint.P说，室内用的Terlian土砖（Carreaux）已从2025年开始销售。预制墙此前已在约10栋独立住宅、一栋小型集合住宅和一栋模块化建筑上试用，工地在格勒诺布尔、尼斯、巴斯克地区和法兰西岛一带。现在要把使用范围扩大到最高28米的集合住宅，以及办公类建筑。\n\n报道写，这套墙体由97%的回收、生物源或地源材料组成，碳排约每平方米2.6公斤二氧化碳，传统混凝土墙约60公斤。Point.P称，预制墙送到现场即可安装，一栋房子做到挡风挡雨大约5天，而更常见的预制做法往往要2到8周。挖方土的热惰性被用来减轻夏季过热，并帮助应对法国RE2020对2031年碳排放门槛的要求。",
+      "key_facts": [
+        {
+          "k": "产品",
+          "v": "Terlian Mur Préfa Bois，木骨+土混凝土预制墙"
+        },
+        {
+          "k": "认证",
+          "v": "CSTB的ATEx「赞成」，并有FDES"
+        },
+        {
+          "k": "适用",
+          "v": "承重墙和木骨外墙；目标最高28米集合住宅及办公"
+        },
+        {
+          "k": "已试点",
+          "v": "约10栋住宅、1栋小集合、1栋模块化建筑"
+        },
+        {
+          "k": "碳排",
+          "v": "约2.6 kg CO2/m²，对照传统混凝土墙约60 kg"
+        },
+        {
+          "k": "工期",
+          "v": "报道称一栋房子做到挡风挡雨约5天"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "faire des terres excavées « une ressource à part entière »",
+          "lang": "fr"
+        },
+        {
+          "text": "une maison hors d'eau en seulement cinq jours",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "id": "83be7eabf29e",
+      "decision": "pick",
+      "category": "project",
+      "scores": {
+        "sig": 7,
+        "nov": 6,
+        "cred": 7,
+        "reson": 8,
+        "act": 6
+      },
+      "score": 69,
+      "title_zh": "慕尼黑Freiham计划用黏土砖建约120套合作住宅",
+      "summary_zh": "《南德意志报》12月4日报道，建筑师Thomas von Dall’Armi为慕尼黑Freiham规划黏土砖住宅，合作社拟建约100套；他工作室里有Gima和Conclay的黏土砖，并提醒砖不能淋湿。同项目《TZ》11月8日写约120套、最高七层，租金有的封顶每平方米8欧元。",
+      "for_you": "Gima、Conclay的黏土砖出现在慕尼黑大型社会住房方案里，是土砖进入多层住宅的信号。",
+      "url_override": "https://www.sueddeutsche.de/muenchen/freiham-starnberg-lehm-genossenschaft-nachhaltiges-bauen-architekt-li.3584956",
+      "source_read": "full",
+      "body_zh": "德国《南德意志报》12月4日报道，施塔恩贝格建筑师Thomas von Dall’Armi为慕尼黑Freiham规划一座黏土砖住宅。SZ写，一家合作社计划在此用黏土建约100套住房；建筑师认为黏土是未来方向，但砖不能淋湿。稿件配图说明写，他的工作室里堆着Gima和Conclay的黏土砖。\n\n同一项目，慕尼黑《TZ》11月8日报道更具体：地点在Freiham北区，约120套，面积40到110平方米，最高七层，平面呈U形。合作社是Bauimpuls，项目名Terra Viva。约四分之一套享受收入导向补贴，租金最高每平方米8欧元；约三分之一套走慕尼黑模式，每平方米13.50欧元；约四分之一套是概念性出租住房，最高每平方米15欧元，面向护理、警察等人员短缺职业。约3500平方米用地由城市以80年地上权出租。\n\nDall’Armi说，黏土砖在有遮护的空间里要干两到三周，他这座楼计划不用常规供暖以节省能源。他还提到自己已在施塔恩贝格做过黏土项目，夏季黏土砖蓄热，室内更凉快。SZ正文有付费墙，套数、租金和层数等数字以《TZ》能读到的报道为准。",
+      "key_facts": [
+        {
+          "k": "地点",
+          "v": "慕尼黑Freiham北区"
+        },
+        {
+          "k": "建筑师",
+          "v": "Thomas von Dall’Armi（施塔恩贝格）"
+        },
+        {
+          "k": "规模",
+          "v": "SZ写约100套；TZ写约120套，40–110㎡，最高七层"
+        },
+        {
+          "k": "业主",
+          "v": "合作社Bauimpuls，项目名Terra Viva"
+        },
+        {
+          "k": "材料商",
+          "v": "报道提及黏土砖来自Gima和Conclay"
+        },
+        {
+          "k": "租金",
+          "v": "TZ：约四分之一套最高8欧/㎡"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Nur nass werden dürfen die Steine nicht.",
+          "lang": "de"
+        },
+        {
+          "text": "Lehm hält ewig, dafür sprechen Bauten, die 5000 Jahre alt sind.",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "id": "7a8d38f019ad",
+      "decision": "pick",
+      "category": "project",
+      "scores": {
+        "sig": 6,
+        "nov": 5,
+        "cred": 8,
+        "reson": 8,
+        "act": 6
+      },
+      "score": 66,
+      "title_zh": "Kanesatake九套夯土住宅开放申请，预计2027年入住",
+      "summary_zh": "魁北克莫霍克社区Kanehsatà:ke启动首个新建住宅申请。Eastern Door 12月3日报道，9套夯土三联排预计明年夏天入住，比原计划大约晚一年。官网写有两室和四室，预计2026年秋开工、2027年春竣工。",
+      "for_you": "这是社区夯土住宅试点。官网记录SIREWall做过配比和液压夯试件培训，可对照工法，但原文没写死采用哪一套体系。",
+      "url_override": "https://easterndoor.com/article/new-community-housing-to-open-in-2027",
+      "source_read": "full",
+      "body_zh": "加拿大魁北克莫霍克社区Kanehsatà:ke（新闻稿也写Kanesatake）的理事会宣布，首个住宅新建项目开始接受申请。The Eastern Door 12月3日报道，这是9套夯土三联排住宅，面向有孩子的家庭，预计明年夏天可入住。项目比2025年宣布的2026年夏完工计划大约推迟了一年。\n\n理事会官网写，三栋三联排共9套，提供两室和四室，预计2026年秋开工、2027年春竣工，并配套污水处理和电力。官网还写，2025年10月30日，SIREWall曾做入门培训，上午讲配比理论，下午用手压机做试件和色样。设计可行性研究由Tawaw Architects参与。\n\nEastern Door写，每套带花园和车位；理事会称资金超过140万美元，但截稿前未能核实准确金额。租金按收入或市场价格，视家庭经济情况而定。现任看守理事会成员Brant Etienne说，社区现在约有598套住宅，大概还需要200到300套才能让更多成员住回领地。12月19日将选出新的理事会，由下届理事会接手这个项目。报道中「每套三至四室」与官网「两室和四室」不一致，此处按官网。",
+      "key_facts": [
+        {
+          "k": "地点",
+          "v": "加拿大魁北克Kanehsatà:ke"
+        },
+        {
+          "k": "规模",
+          "v": "3栋三联排，共9套，官网为两室和四室"
+        },
+        {
+          "k": "进度",
+          "v": "官网：2026年秋开工，2027年春竣工"
+        },
+        {
+          "k": "工法",
+          "v": "夯土；2025-10-30 SIREWall做过配比和试件培训"
+        },
+        {
+          "k": "资金",
+          "v": "报道称超过140万美元，准确金额未核实"
+        },
+        {
+          "k": "申请",
+          "v": "已开放，面向有孩子的家庭，亦欢迎其他人登记"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "you would probably need about 200-300 more units to get everyone else",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "da1081a998e5",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 4,
+        "nov": 6,
+        "cred": 8,
+        "reson": 6,
+        "act": 4
+      },
+      "score": 56,
+      "title_zh": "论文：拓扑优化3D打印PLA模具用于压稳土砖试件",
+      "summary_zh": "Sustainability 12月3日发文（early access，仅见摘要）。Rebolledo等用3D打印PLA模具制作圆柱形压稳土砖试件。摘要称设计荷载10兆帕，模具约370克，已用于脱模。",
+      "url_override": "https://doi.org/10.3390/su182312376",
+      "source_read": "abstract"
+    },
+    {
+      "id": "87e8618dcec6",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 5,
+        "cred": 7,
+        "reson": 5,
+        "act": 4
+      },
+      "score": 56,
+      "title_zh": "论文：综述生土建筑结合地风换热器的节能与热舒适",
+      "summary_zh": "12月4日Sanu等在热分析期刊发综述，非开放获取，仅见摘要。作者审了95篇研究，称地风换热器与生土围护的完整实测不到12%。摘要写混合系统年舒适时段80–92%，一次能源节约40–82%。",
+      "url_override": "https://doi.org/10.1007/s10973-026-16714-7",
+      "source_read": "abstract"
+    },
+    {
+      "id": "eb09a6267b2a",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 5,
+        "cred": 6,
+        "reson": 8,
+        "act": 3
+      },
+      "score": 56,
+      "title_zh": "论文：互锁压土砖墙在不同竖向压力下的平面内抗剪",
+      "summary_zh": "Construction and Building Materials 12月刊出Lan、Yang、Gao等论文，非开放获取，未见摘要和全文。题录只确认题目涉及互锁压土砖墙的平面内抗剪。",
+      "url_override": "https://doi.org/10.1016/j.conbuildmat.2026.148992",
+      "source_read": "snippet"
+    },
+    {
+      "id": "0447b8c6dabf",
+      "decision": "brief",
+      "category": "project",
+      "scores": {
+        "sig": 4,
+        "nov": 3,
+        "cred": 6,
+        "reson": 7,
+        "act": 3
+      },
+      "score": 47,
+      "title_zh": "巴罗索在墨西哥太平洋岸设计的夯土别墅正在出售",
+      "summary_zh": "The Spaces 12月3日报道，Héctor Barroso在Todos Santos以南的夯土别墅Salara挂牌，216平方米，要价138万美元。Freeyork写该别墅2024年建成。",
+      "url_override": "https://thespaces.com/h-ctor-barroso-designs-a-rammed-earth-villa-on-mexico-s-pacific-coast/",
+      "source_read": "full",
+      "merged_ids": [
+        "91fd0b9d8f2f"
+      ]
+    },
+    {
+      "id": "91fd0b9d8f2f",
+      "decision": "merged",
+      "merged_into": "0447b8c6dabf"
+    },
+    {
+      "id": "f5b0553471dc",
+      "decision": "brief",
+      "category": "project",
+      "scores": {
+        "sig": 4,
+        "nov": 5,
+        "cred": 7,
+        "reson": 7,
+        "act": 4
+      },
+      "score": 54,
+      "title_zh": "洛杉矶美妆店用20吨夯土板包裹墙面和柜台",
+      "summary_zh": "Wallpaper* 12月4日报道，Tacklebox把洛杉矶威尼斯一座仓库改成Olive Tree People旗舰店。四周、展台和柜台用了20吨夯土板，另有22组交叉木货架。",
+      "url_override": "https://www.wallpaper.com/design-interiors/tacklebox-architecture-olive-tree-people-venice-los-angeles-store-design",
+      "source_read": "full"
+    },
+    {
+      "id": "166734b352c4",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "宁夏大学舞台剧《贺兰星光》，土坯房只是表现办学艰苦的历史背景，无实质生土信息"
+    },
+    {
+      "id": "929683d16000",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "Mastodon个人帖，花园生土抹面第二遍在冷天无裂缝，无正式出处"
+    },
+    {
+      "id": "d88a58bbb275",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "主体是Cornish住宅的EcoCocon秸秆墙板，黏土抹面只作为内侧饰面被一句带过，无配比或做法"
+    },
+    {
+      "id": "19e02e8fbb92",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "与d88a58bbb275为同一秸秆墙板项目的转写，黏土抹面仍只是吸湿饰面一句，无实质抹面信息"
+    },
+    {
+      "id": "c49778825400",
+      "decision": "drop",
+      "drop_reason": "old",
+      "note": "随州百美驿站，ArchDaily原文2023-12-17"
+    },
+    {
+      "id": "9566d50e585b",
+      "decision": "drop",
+      "drop_reason": "old",
+      "note": "梅里雪山既下山酒店，2018年建成开业"
+    },
+    {
+      "id": "8dd29476b6fa",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "与2026-12-02精选为同一项目Mira Earth Studios，Freeyork再发"
+    },
+    {
+      "id": "50e9dd7fee04",
+      "decision": "drop",
+      "drop_reason": "old",
+      "note": "HANCHIKU HOUSE vol.2，香川丸龟2020年夯土住宅"
+    }
+  ]
+}
