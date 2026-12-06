@@ -1,71 +1,39 @@
 {
- "date": "2026-12-05",
- "lead": "圣戈班旗下Point.P把木骨土混凝土预制墙推向更高建筑：已有法国CSTB试验性技术评定和FDES，目标是最高28米的集合住宅和办公楼。慕尼黑计划用黏土砖建约120套合作住宅。加拿大Kanesatake的9套夯土住宅已开始申请。",
+ "date": "2026-12-06",
+ "lead": "阿尔及利亚团队给稳压土砖加1%海松锯末：导热最多降25.9%，抗压仍有13.36兆帕。卫星监测显示陕西神木明长城土石墙受采煤沉降影响。法国律师梳理夯土分界墙的修缮责任。",
  "actions": [
-  "对照Point.P的Terlian预制墙：已有ATEx和FDES，面向最高28米集合住宅。",
-  "Kanehsatà:ke夯土项目请SIREWall做过配比和试件培训，可对照工法。"
+  "可对照稳压土砖试验：1%海松锯末，导热降20%–25.9%，抗压从15.29降到13.36兆帕。",
+  "法国夯土分界墙常见损坏来自积水、水泥抹面和拆掉挡雨披屋，修缮先看是否共有墙。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-05.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-06.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W49.html",
  "counts": {
-  "pick": 3,
-  "brief": 5,
-  "drop": 8,
-  "merged": 1
+  "pick": 1,
+  "brief": 2,
+  "drop": 5,
+  "merged": 0
  },
  "picks": [
   {
-   "title": "Point.P推出木骨土混凝土预制墙并要上28米集合住宅",
-   "category": "产品与企业",
-   "score": 76,
-   "for_you": "大建材商把挖方土做成可售预制墙，并走了法国认证。可对照他们的产品线和过审路径。",
-   "body_zh": "法国Saint-Gobain旗下建材商Point.P宣布，推出预制墙系统Terlian Mur Préfa Bois，并要把它用到更高、更大的项目上。Zepros Négoce 12月3日报道，这套系统把挖方土做成的土混凝土填进木骨架，在工厂预制后送到工地，可做承重墙和木骨外墙，新建和改建都能用。它已获得法国CSTB的试验性技术评定（ATEx）「赞成」意见，并有环境与卫生声明FDES。\n\nPoint.P说，室内用的Terlian土砖（Carreaux）已从2025年开始销售。预制墙此前已在约10栋独立住宅、一栋小型集合住宅和一栋模块化建筑上试用，工地在格勒诺布尔、尼斯、巴斯克地区和法兰西岛一带。现在要把使用范围扩大到最高28米的集合住宅，以及办公类建筑。\n\n报道写，这套墙体由97%的回收、生物源或地源材料组成，碳排约每平方米2.6公斤二氧化碳，传统混凝土墙约60公斤。Point.P称，预制墙送到现场即可安装，一栋房子做到挡风挡雨大约5天，而更常见的预制做法往往要2到8周。挖方土的热惰性被用来减轻夏季过热，并帮助应对法国RE2020对2031年碳排放门槛的要求。",
-   "source_read": "full",
-   "url": "https://negoce.zepros.fr/actu-enseignes/construction-terre-pointp-accelere-passage-echelle-terlian-mur-prefa-bois",
-   "source": "Zepros Négoce"
-  },
-  {
-   "title": "慕尼黑Freiham计划用黏土砖建约120套合作住宅",
-   "category": "项目案例",
-   "score": 69,
-   "for_you": "Gima、Conclay的黏土砖出现在慕尼黑大型社会住房方案里，是土砖进入多层住宅的信号。",
-   "body_zh": "德国《南德意志报》12月4日报道，施塔恩贝格建筑师Thomas von Dall’Armi为慕尼黑Freiham规划一座黏土砖住宅。SZ写，一家合作社计划在此用黏土建约100套住房；建筑师认为黏土是未来方向，但砖不能淋湿。稿件配图说明写，他的工作室里堆着Gima和Conclay的黏土砖。\n\n同一项目，慕尼黑《TZ》11月8日报道更具体：地点在Freiham北区，约120套，面积40到110平方米，最高七层，平面呈U形。合作社是Bauimpuls，项目名Terra Viva。约四分之一套享受收入导向补贴，租金最高每平方米8欧元；约三分之一套走慕尼黑模式，每平方米13.50欧元；约四分之一套是概念性出租住房，最高每平方米15欧元，面向护理、警察等人员短缺职业。约3500平方米用地由城市以80年地上权出租。\n\nDall’Armi说，黏土砖在有遮护的空间里要干两到三周，他这座楼计划不用常规供暖以节省能源。他还提到自己已在施塔恩贝格做过黏土项目，夏季黏土砖蓄热，室内更凉快。SZ正文有付费墙，套数、租金和层数等数字以《TZ》能读到的报道为准。",
-   "source_read": "full",
-   "url": "https://www.sueddeutsche.de/muenchen/freiham-starnberg-lehm-genossenschaft-nachhaltiges-bauen-architekt-li.3584956",
-   "source": "SZ.de"
-  },
-  {
-   "title": "Kanesatake九套夯土住宅开放申请，预计2027年入住",
-   "category": "项目案例",
+   "title": "论文：海松锯末改性稳压土砖可降导热两成",
+   "category": "研究论文",
    "score": 66,
-   "for_you": "这是社区夯土住宅试点。官网记录SIREWall做过配比和液压夯试件培训，可对照工法，但原文没写死采用哪一套体系。",
-   "body_zh": "加拿大魁北克莫霍克社区Kanehsatà:ke（新闻稿也写Kanesatake）的理事会宣布，首个住宅新建项目开始接受申请。The Eastern Door 12月3日报道，这是9套夯土三联排住宅，面向有孩子的家庭，预计明年夏天可入住。项目比2025年宣布的2026年夏完工计划大约推迟了一年。\n\n理事会官网写，三栋三联排共9套，提供两室和四室，预计2026年秋开工、2027年春竣工，并配套污水处理和电力。官网还写，2025年10月30日，SIREWall曾做入门培训，上午讲配比理论，下午用手压机做试件和色样。设计可行性研究由Tawaw Architects参与。\n\nEastern Door写，每套带花园和车位；理事会称资金超过140万美元，但截稿前未能核实准确金额。租金按收入或市场价格，视家庭经济情况而定。现任看守理事会成员Brant Etienne说，社区现在约有598套住宅，大概还需要200到300套才能让更多成员住回领地。12月19日将选出新的理事会，由下届理事会接手这个项目。报道中「每套三至四室」与官网「两室和四室」不一致，此处按官网。",
-   "source_read": "full",
-   "url": "https://easterndoor.com/article/new-community-housing-to-open-in-2027",
-   "source": "Penticton Herald"
+   "for_you": "可对照土砖配比：1%海松锯末换来导热下降，抗压仍在13兆帕以上。",
+   "body_zh": "M’sila大学的Meriem Lammari、Mohamed Bencheikh，与法国亚眠皮卡第儒勒·凡尔纳大学的Amar Benazzouk，在SAGE期刊《Journal of Building Physics》发表这项研究，在线日期是2026年12月4日。对象是阿尔及利亚M’sila地区的当地材料和压实稳压土砖，目的是改善节能表现。本文只读到摘要。\n\n试验分两阶段。第一阶段用试验设计法，做9种地源配方：当地土与沙丘砂按100:0、75:25、50:50三种比例，再配三种胶凝材料。第二阶段在优选配方中加入1%（质量）海松锯末，看导热能否改善，同时检查强度和耐久是否还能接受。\n\n加入锯末后，抗压强度下降12.6%，从15.29兆帕到13.36兆帕。F1导热系数从1.12降到0.83瓦/米·开尔文，降25.9%；F2从1.15降到0.92，降20%。体积热容F1提高20.70%，从2012.14到2427.68千焦/立方米·开尔文；F2提高18.80%，从1853.65到2202.21。干湿循环质量损失为1.85%至4.05%，作者称与其他有机外加剂的报道范围相当。摘要写，微观分析显示纤维与基体结合良好，孔隙率上升，有助于隔热。作者把该掺量称为基于文献的剂量，认为可用于干旱和半干旱气候的低碳建造。摘要没有写明三种胶凝材料的具体种类。",
+   "source_read": "abstract",
+   "url": "https://doi.org/10.1177/17442591261511297",
+   "source": "Journal of Building Physics"
   }
  ],
  "briefs": [
   {
-   "title": "论文：拓扑优化3D打印PLA模具用于压稳土砖试件",
-   "url": "https://doi.org/10.3390/su182312376"
+   "title": "论文：卫星测到神木明长城土石墙因采煤沉降",
+   "url": "https://www.nature.com/articles/s40494-026-03182-3"
   },
   {
-   "title": "论文：综述生土建筑结合地风换热器的节能与热舒适",
-   "url": "https://doi.org/10.1007/s10973-026-16714-7"
-  },
-  {
-   "title": "论文：互锁压土砖墙在不同竖向压力下的平面内抗剪",
-   "url": "https://doi.org/10.1016/j.conbuildmat.2026.148992"
-  },
-  {
-   "title": "洛杉矶美妆店用20吨夯土板包裹墙面和柜台",
-   "url": "https://www.wallpaper.com/design-interiors/tacklebox-architecture-olive-tree-people-venice-los-angeles-store-design"
-  },
-  {
-   "title": "巴罗索在墨西哥太平洋岸设计的夯土别墅正在出售",
-   "url": "https://thespaces.com/h-ctor-barroso-designs-a-rammed-earth-villa-on-mexico-s-pacific-coast/"
+   "title": "法国律师梳理夯土分界墙由谁修缮",
+   "url": "https://kohenavocats.fr/2026/12/05/mur-en-pise-limite-propriete-qui-doit-reparer-effrite-effondre-voisin/"
   }
  ]
 }
