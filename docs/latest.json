@@ -1,39 +1,35 @@
 {
- "date": "2026-12-06",
- "lead": "阿尔及利亚团队给稳压土砖加1%海松锯末：导热最多降25.9%，抗压仍有13.36兆帕。卫星监测显示陕西神木明长城土石墙受采煤沉降影响。法国律师梳理夯土分界墙的修缮责任。",
+ "date": "2026-12-07",
+ "lead": "同一团队比较三种干燥环境对Grewia汁压土砖的影响：舱内干燥红壤砖抗压最高，达4.904兆帕；日光房失水更快，但汁液会降低抗折。IndexBox估计全球夯土建材市场2026至2035年年增5.8%。",
  "actions": [
-  "可对照稳压土砖试验：1%海松锯末，导热降20%–25.9%，抗压从15.29降到13.36兆帕。",
-  "法国夯土分界墙常见损坏来自积水、水泥抹面和拆掉挡雨披屋，修缮先看是否共有墙。"
+  "可对照三种干燥条件：日光房失水最快，舱内干燥红壤砖抗压最高；汁液会降低抗折，搬运和受弯部位要小心。",
+  "IndexBox的份额和增速是该公司估计，不是官方统计，引用时需标明来源。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-06.html",
- "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W49.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-07.html",
+ "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W50.html",
  "counts": {
   "pick": 1,
-  "brief": 2,
-  "drop": 5,
-  "merged": 0
+  "brief": 1,
+  "drop": 0,
+  "merged": 1
  },
  "picks": [
   {
-   "title": "论文：海松锯末改性稳压土砖可降导热两成",
+   "title": "论文：三种干燥环境对比Grewia汁稳定压土砖",
    "category": "研究论文",
-   "score": 66,
-   "for_you": "可对照土砖配比：1%海松锯末换来导热下降，抗压仍在13兆帕以上。",
-   "body_zh": "M’sila大学的Meriem Lammari、Mohamed Bencheikh，与法国亚眠皮卡第儒勒·凡尔纳大学的Amar Benazzouk，在SAGE期刊《Journal of Building Physics》发表这项研究，在线日期是2026年12月4日。对象是阿尔及利亚M’sila地区的当地材料和压实稳压土砖，目的是改善节能表现。本文只读到摘要。\n\n试验分两阶段。第一阶段用试验设计法，做9种地源配方：当地土与沙丘砂按100:0、75:25、50:50三种比例，再配三种胶凝材料。第二阶段在优选配方中加入1%（质量）海松锯末，看导热能否改善，同时检查强度和耐久是否还能接受。\n\n加入锯末后，抗压强度下降12.6%，从15.29兆帕到13.36兆帕。F1导热系数从1.12降到0.83瓦/米·开尔文，降25.9%；F2从1.15降到0.92，降20%。体积热容F1提高20.70%，从2012.14到2427.68千焦/立方米·开尔文；F2提高18.80%，从1853.65到2202.21。干湿循环质量损失为1.85%至4.05%，作者称与其他有机外加剂的报道范围相当。摘要写，微观分析显示纤维与基体结合良好，孔隙率上升，有助于隔热。作者把该掺量称为基于文献的剂量，认为可用于干旱和半干旱气候的低碳建造。摘要没有写明三种胶凝材料的具体种类。",
-   "source_read": "abstract",
-   "url": "https://doi.org/10.1177/17442591261511297",
-   "source": "Journal of Building Physics"
+   "score": 70,
+   "for_you": "干燥方法要按土和目标性能选：日光房失水最快，但不一定抗压最高；汁液会明显降低抗折。",
+   "body_zh": "PAUSTI的Chignka Dezoumbé，乔莫·肯雅塔农林科技大学的Naftary Gathimba、Christopher Kanali，阿贝歇高等理工学院的Alexis Mouangué Nanimina，2026年12月6日在《Materials Today Communications》在线发表论文，许可为CC BY 4.0。经费来自PAUSTI。这是同一团队11月论文的后续，配比不变，这次比较三种干燥环境。本文读了全文。\n\n三种土过5毫米筛，手动压成290×140×120毫米砖，汁液只替代部分拌合水。红土用5%，红壤用10%，黏土用15%，对照为0%。试验在肯尼亚JKUAT进行，成型当天起暴露100天。塑料遮盖防雨，平均气温20.33°C、相对湿度63.06%；遮荫实验室舱平均20.53°C、57.63%；日光房平均27.53°C、51.84%。日光房前期失水最快，塑料遮盖保湿更久。汁液在九组中提高干密度0.5%–15.6%、抗压6.7%–49.2%，并降低磨损和短时浸水脱落。抗压最高的是舱内干燥红壤砖，4.904兆帕；日光房黏土砖为4.745兆帕。最低磨损是日光房黏土砖，0.00474克/平方厘米；浸水失重最低是舱内干燥红土砖，0.85%。抗折九组都下降，降幅11.0%–77.8%，塑料遮盖黏土砖从0.869降至0.193兆帕。\n\n作者写，没有一种干燥环境在所有指标上都最好，要按土、配比和优先性能来选。剂量与土种绑定，两者影响分不开；每组只有3块砖；没有测日照和风速；浸水试验只做10分钟脱落，不是吸水或长期耐候。本文没有水泥对照，也没有评估现场能耗。",
+   "source_read": "full",
+   "url": "https://doi.org/10.1016/j.mtcomm.2026.116850",
+   "source": "Materials Today Communications"
   }
  ],
  "briefs": [
   {
-   "title": "论文：卫星测到神木明长城土石墙因采煤沉降",
-   "url": "https://www.nature.com/articles/s40494-026-03182-3"
-  },
-  {
-   "title": "法国律师梳理夯土分界墙由谁修缮",
-   "url": "https://kohenavocats.fr/2026/12/05/mur-en-pise-limite-propriete-qui-doit-reparer-effrite-effondre-voisin/"
+   "title": "IndexBox估计全球夯土建材市场十年年增5.8%",
+   "url": "https://www.indexbox.io/blog/rammed-earth-construction-materials-market-forecast-to-2035-driven-by-low-carbon-building-demand/"
   }
  ]
 }

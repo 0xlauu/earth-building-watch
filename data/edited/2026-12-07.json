@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-07T09:08:57+08:00",
+  "lead": "同一团队比较三种干燥环境对Grewia汁压土砖的影响：舱内干燥红壤砖抗压最高，达4.904兆帕；日光房失水更快，但汁液会降低抗折。IndexBox估计全球夯土建材市场2026至2035年年增5.8%。",
+  "actions": [
+    "可对照三种干燥条件：日光房失水最快，舱内干燥红壤砖抗压最高；汁液会降低抗折，搬运和受弯部位要小心。",
+    "IndexBox的份额和增速是该公司估计，不是官方统计，引用时需标明来源。"
+  ],
+  "items": [
+    {
+      "id": "98c3a5b3308b",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 7,
+        "cred": 8,
+        "reson": 9,
+        "act": 6
+      },
+      "score": 70,
+      "title_zh": "论文：三种干燥环境对比Grewia汁稳定压土砖",
+      "summary_zh": "Dezoumbé等比较塑料遮盖、实验室舱和日光房三种干燥环境。红土、红壤、黏土压土砖用5%、10%、15% Grewia汁替代拌合水，干燥100天。汁液使抗压升6.7%–49.2%，抗折降11.0%–77.8%。舱内干燥红壤砖抗压最高，达4.904兆帕。",
+      "for_you": "干燥方法要按土和目标性能选：日光房失水最快，但不一定抗压最高；汁液会明显降低抗折。",
+      "url_override": "https://doi.org/10.1016/j.mtcomm.2026.116850",
+      "source_read": "full",
+      "body_zh": "PAUSTI的Chignka Dezoumbé，乔莫·肯雅塔农林科技大学的Naftary Gathimba、Christopher Kanali，阿贝歇高等理工学院的Alexis Mouangué Nanimina，2026年12月6日在《Materials Today Communications》在线发表论文，许可为CC BY 4.0。经费来自PAUSTI。这是同一团队11月论文的后续，配比不变，这次比较三种干燥环境。本文读了全文。\n\n三种土过5毫米筛，手动压成290×140×120毫米砖，汁液只替代部分拌合水。红土用5%，红壤用10%，黏土用15%，对照为0%。试验在肯尼亚JKUAT进行，成型当天起暴露100天。塑料遮盖防雨，平均气温20.33°C、相对湿度63.06%；遮荫实验室舱平均20.53°C、57.63%；日光房平均27.53°C、51.84%。日光房前期失水最快，塑料遮盖保湿更久。汁液在九组中提高干密度0.5%–15.6%、抗压6.7%–49.2%，并降低磨损和短时浸水脱落。抗压最高的是舱内干燥红壤砖，4.904兆帕；日光房黏土砖为4.745兆帕。最低磨损是日光房黏土砖，0.00474克/平方厘米；浸水失重最低是舱内干燥红土砖，0.85%。抗折九组都下降，降幅11.0%–77.8%，塑料遮盖黏土砖从0.869降至0.193兆帕。\n\n作者写，没有一种干燥环境在所有指标上都最好，要按土、配比和优先性能来选。剂量与土种绑定，两者影响分不开；每组只有3块砖；没有测日照和风速；浸水试验只做10分钟脱落，不是吸水或长期耐候。本文没有水泥对照，也没有评估现场能耗。",
+      "key_facts": [
+        {
+          "k": "干燥环境",
+          "v": "塑料遮盖、实验室舱、日光房，暴露100天"
+        },
+        {
+          "k": "最高抗压",
+          "v": "舱内干燥红壤砖4.904兆帕"
+        },
+        {
+          "k": "抗压增幅",
+          "v": "汁液使九组均升，6.7%–49.2%"
+        },
+        {
+          "k": "抗折降幅",
+          "v": "九组均降，11.0%–77.8%"
+        },
+        {
+          "k": "最低磨损",
+          "v": "日光房黏土砖0.00474克/平方厘米"
+        },
+        {
+          "k": "浸水失重",
+          "v": "舱内稳定红土砖10分钟局部浸水失重0.85%"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Solar drying facilitated the most rapid initial moisture removal",
+          "lang": "en"
+        },
+        {
+          "text": "GBJ stabilization reduced the three-point flexural strength by 11.0% to 77.8%",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "984d701b0403",
+      "decision": "brief",
+      "category": "market",
+      "scores": {
+        "sig": 5,
+        "nov": 5,
+        "cred": 4,
+        "reson": 8,
+        "act": 4
+      },
+      "score": 56,
+      "title_zh": "IndexBox估计全球夯土建材市场十年年增5.8%",
+      "summary_zh": "IndexBox 12月6日称，全球夯土建材市场2026–2035年估计年增5.8%，2035年指数176（2025=100）。未公布绝对量。亚太占40%，欧洲25%。制约是熟练劳动力不足和规范不一。",
+      "for_you": "增速和份额都是该公司估计，不是官方统计；文中点名SIREWALL、Rammed Earth Works等现有供应商。",
+      "url_override": "https://www.indexbox.io/blog/rammed-earth-construction-materials-market-forecast-to-2035-driven-by-low-carbon-building-demand/",
+      "source_read": "full",
+      "merged_ids": [
+        "0da3972f9b05"
+      ]
+    },
+    {
+      "id": "0da3972f9b05",
+      "decision": "merged",
+      "merged_into": "984d701b0403"
+    }
+  ]
+}
