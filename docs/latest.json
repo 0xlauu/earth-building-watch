@@ -1,35 +1,43 @@
 {
- "date": "2026-12-07",
- "lead": "同一团队比较三种干燥环境对Grewia汁压土砖的影响：舱内干燥红壤砖抗压最高，达4.904兆帕；日光房失水更快，但汁液会降低抗折。IndexBox估计全球夯土建材市场2026至2035年年增5.8%。",
+ "date": "2026-12-08",
+ "lead": "布尔诺理工大学系统综述39篇生土LCA：本地未稳定土碳排最低，水泥稳定可抬高3–6倍，远距离运输常成热点。TAD土专辑上线两篇生土相关论文，其中一篇开放获取但脚本打不开，需浏览器补读。",
  "actions": [
-  "可对照三种干燥条件：日光房失水最快，舱内干燥红壤砖抗压最高；汁液会降低抗折，搬运和受弯部位要小心。",
-  "IndexBox的份额和增速是该公司估计，不是官方统计，引用时需标明来源。"
+  "对外讲低碳时按这篇综述：优先现场开挖土、少加水泥石灰；运输距离要写进报价与碳账。",
+  "买地建泥屋前可对照五点：区划、地契、水污、通路、土质。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-07.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-08.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W50.html",
  "counts": {
   "pick": 1,
-  "brief": 1,
-  "drop": 0,
-  "merged": 1
+  "brief": 3,
+  "drop": 4,
+  "merged": 0
  },
  "picks": [
   {
-   "title": "论文：三种干燥环境对比Grewia汁稳定压土砖",
+   "title": "论文：39篇生土LCA综述：本地未稳定土碳排最低",
    "category": "研究论文",
-   "score": 70,
-   "for_you": "干燥方法要按土和目标性能选：日光房失水最快，但不一定抗压最高；汁液会明显降低抗折。",
-   "body_zh": "PAUSTI的Chignka Dezoumbé，乔莫·肯雅塔农林科技大学的Naftary Gathimba、Christopher Kanali，阿贝歇高等理工学院的Alexis Mouangué Nanimina，2026年12月6日在《Materials Today Communications》在线发表论文，许可为CC BY 4.0。经费来自PAUSTI。这是同一团队11月论文的后续，配比不变，这次比较三种干燥环境。本文读了全文。\n\n三种土过5毫米筛，手动压成290×140×120毫米砖，汁液只替代部分拌合水。红土用5%，红壤用10%，黏土用15%，对照为0%。试验在肯尼亚JKUAT进行，成型当天起暴露100天。塑料遮盖防雨，平均气温20.33°C、相对湿度63.06%；遮荫实验室舱平均20.53°C、57.63%；日光房平均27.53°C、51.84%。日光房前期失水最快，塑料遮盖保湿更久。汁液在九组中提高干密度0.5%–15.6%、抗压6.7%–49.2%，并降低磨损和短时浸水脱落。抗压最高的是舱内干燥红壤砖，4.904兆帕；日光房黏土砖为4.745兆帕。最低磨损是日光房黏土砖，0.00474克/平方厘米；浸水失重最低是舱内干燥红土砖，0.85%。抗折九组都下降，降幅11.0%–77.8%，塑料遮盖黏土砖从0.869降至0.193兆帕。\n\n作者写，没有一种干燥环境在所有指标上都最好，要按土、配比和优先性能来选。剂量与土种绑定，两者影响分不开；每组只有3块砖；没有测日照和风速；浸水试验只做10分钟脱落，不是吸水或长期耐候。本文没有水泥对照，也没有评估现场能耗。",
+   "score": 77,
+   "for_you": "和客户讲低碳时可用：现场开挖土、少加水泥；运输距离要进碳账和报价。抹面在综述里体现碳最低一档。",
+   "body_zh": "捷克布尔诺理工大学Marie Odehnalová、Milan Ostrý，2026年12月7日在开放获取期刊《Sustainability》发表系统综述，许可CC BY 4.0。检索截至2025年10月31日，按PRISMA 2020从Scopus与Web of Science筛选，纳入39篇英文同行评议论文。本文读了全文。\n\n对象包括夯土、土坯、压土砖、草泥、轻草泥和泥抹面。作者尽量把指标归一到1平方米墙。未稳定且就地取材的装配，体现碳通常明显低于烧结砖或混凝土砌体。单独泥抹面全球变暖潜势约0.34–0.88千克二氧化碳当量/平方米墙；未稳定土坯约0.62–9.28；未稳定或3D打印草泥约6.33–13.2；轻草泥约10–28.55；承重夯土常见约4.2–65；压土砖约0.86–90.01。加5%–10%水泥或石灰后，常升到约25–65千克二氧化碳当量/平方米墙，升幅约3–6倍。远距离卡车运土或纤维时，运输可占绝大部分排放。\n\n方法差异大：功能单位有千克、立方米、墙面积、建筑面积；边界有cradle-to-gate、cradle-to-site、cradle-to-grave。84.6%声明遵循ISO 14040/14044，仅约7.7%量化Module D循环收益。研究集中在澳大利亚、美国与欧洲，热旱和热带发展中地区偏少。作者建议未来统一功能单位，并分模块报告。",
    "source_read": "full",
-   "url": "https://doi.org/10.1016/j.mtcomm.2026.116850",
-   "source": "Materials Today Communications"
+   "url": "https://doi.org/10.3390/su182312493",
+   "source": "Sustainability"
   }
  ],
  "briefs": [
   {
-   "title": "IndexBox估计全球夯土建材市场十年年增5.8%",
-   "url": "https://www.indexbox.io/blog/rammed-earth-construction-materials-market-forecast-to-2035-driven-by-low-carbon-building-demand/"
+   "title": "买地建草泥屋前先查五点：区划、地契、水污、通路、土质",
+   "url": "https://www.youtube.com/watch?v=rBO3Iybi11M"
+  },
+  {
+   "title": "论文：用生土建筑探问The Machine（需补读全文）",
+   "url": "https://doi.org/10.1080/24751448.2026.2743307"
+  },
+  {
+   "title": "山丹汉明长城并行：汉壕与明夯土墙共365公里",
+   "url": "https://www.gscn.com.cn/tourism/system/2026/12/07/013592471.shtml"
   }
  ]
 }

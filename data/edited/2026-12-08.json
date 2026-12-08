@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-08",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-08T09:45:00+08:00",
+  "lead": "布尔诺理工大学系统综述39篇生土LCA：本地未稳定土碳排最低，水泥稳定可抬高3–6倍，远距离运输常成热点。TAD土专辑上线两篇生土相关论文，其中一篇开放获取但脚本打不开，需浏览器补读。",
+  "actions": [
+    "对外讲低碳时按这篇综述：优先现场开挖土、少加水泥石灰；运输距离要写进报价与碳账。",
+    "买地建泥屋前可对照五点：区划、地契、水污、通路、土质。"
+  ],
+  "items": [
+    {
+      "id": "bec26e083fbe",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 8,
+        "nov": 7,
+        "cred": 9,
+        "reson": 8,
+        "act": 6
+      },
+      "score": 77,
+      "title_zh": "论文：39篇生土LCA综述：本地未稳定土碳排最低",
+      "summary_zh": "Odehnalová、Ostrý按PRISMA审2014–2025共39篇同行评议LCA，覆盖夯土、土坯、压土砖、草泥、轻草泥和泥抹面。本地未稳定生土体现碳最低；水泥或石灰稳定常抬高全球变暖潜势3–6倍；远距离运土可占大部分排放。方法不统一，难直接横向比。",
+      "for_you": "和客户讲低碳时可用：现场开挖土、少加水泥；运输距离要进碳账和报价。抹面在综述里体现碳最低一档。",
+      "url_override": "https://doi.org/10.3390/su182312493",
+      "source_read": "full",
+      "body_zh": "捷克布尔诺理工大学Marie Odehnalová、Milan Ostrý，2026年12月7日在开放获取期刊《Sustainability》发表系统综述，许可CC BY 4.0。检索截至2025年10月31日，按PRISMA 2020从Scopus与Web of Science筛选，纳入39篇英文同行评议论文。本文读了全文。\n\n对象包括夯土、土坯、压土砖、草泥、轻草泥和泥抹面。作者尽量把指标归一到1平方米墙。未稳定且就地取材的装配，体现碳通常明显低于烧结砖或混凝土砌体。单独泥抹面全球变暖潜势约0.34–0.88千克二氧化碳当量/平方米墙；未稳定土坯约0.62–9.28；未稳定或3D打印草泥约6.33–13.2；轻草泥约10–28.55；承重夯土常见约4.2–65；压土砖约0.86–90.01。加5%–10%水泥或石灰后，常升到约25–65千克二氧化碳当量/平方米墙，升幅约3–6倍。远距离卡车运土或纤维时，运输可占绝大部分排放。\n\n方法差异大：功能单位有千克、立方米、墙面积、建筑面积；边界有cradle-to-gate、cradle-to-site、cradle-to-grave。84.6%声明遵循ISO 14040/14044，仅约7.7%量化Module D循环收益。研究集中在澳大利亚、美国与欧洲，热旱和热带发展中地区偏少。作者建议未来统一功能单位，并分模块报告。",
+      "key_facts": [
+        {
+          "k": "纳入文献",
+          "v": "39篇，2014–2025年10月31日"
+        },
+        {
+          "k": "材料范围",
+          "v": "夯土、土坯、压土砖、草泥、轻草泥、泥抹面"
+        },
+        {
+          "k": "泥抹面GWP",
+          "v": "约0.34–0.88 kg CO₂e/m²墙"
+        },
+        {
+          "k": "稳定剂影响",
+          "v": "水泥或石灰常使GWP升约3–6倍"
+        },
+        {
+          "k": "标准声明",
+          "v": "84.6%写明ISO 14040/14044"
+        },
+        {
+          "k": "许可",
+          "v": "CC BY 4.0，开放获取"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "unstabilized earthen materials generally showed the lowest embodied impacts",
+          "lang": "en"
+        },
+        {
+          "text": "increases embodied GWP by 300 − 600%",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "abb49788b0de",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 5,
+        "nov": 6,
+        "cred": 5,
+        "reson": 7,
+        "act": 4
+      },
+      "score": 54,
+      "title_zh": "论文：用生土建筑探问The Machine（需补读全文）",
+      "summary_zh": "Shaffer（宾州州立）在TAD 10(2)发表，页300–308，在线2026-12-07，CC BY-NC-ND 4.0。标题为用生土建筑探问The Machine。脚本打不开全文，只有题录。",
+      "url_override": "https://doi.org/10.1080/24751448.2026.2743307",
+      "source_read": "snippet"
+    },
+    {
+      "id": "702cd033bc39",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "非开放获取（Crossref仅有TDM许可）。无摘要，Taylor & Francis返回403，只有标题，事实无法确认。刊于TAD 10(2)，页432–445。"
+    },
+    {
+      "id": "1e77765eb434",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "政治人物慰问与脱贫故事。文中土坯房只是背景，无生土建筑、材料或工艺实质信息。"
+    },
+    {
+      "id": "6d224899d6b1",
+      "decision": "brief",
+      "category": "heritage",
+      "scores": {
+        "sig": 5,
+        "nov": 4,
+        "cred": 6,
+        "reson": 6,
+        "act": 3
+      },
+      "score": 50,
+      "title_zh": "山丹汉明长城并行：汉壕与明夯土墙共365公里",
+      "summary_zh": "中国甘肃网12月7日画报。山丹汉长城约94公里、明长城约271公里，总长365公里，两道相距约10–80米并行。汉挖壕筑垄，明在旧壕上用黄土夯墙。",
+      "url_override": "https://www.gscn.com.cn/tourism/system/2026/12/07/013592471.shtml",
+      "source_read": "full"
+    },
+    {
+      "id": "a99c49fb7691",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "同为神木明长城采煤沉降报道，实质已在2026-12-06期757aa28d4f47（npj Heritage Science论文）覆盖。"
+    },
+    {
+      "id": "96a1f628521c",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "Dezeen再报淳安酒厂夯土项目，实质已在2026-10-20期3d6a66358bc6（谷德）覆盖：23,433㎡、约3000 m³开挖土夯墙。"
+    },
+    {
+      "id": "53d79a4a2289",
+      "decision": "brief",
+      "category": "technique",
+      "scores": {
+        "sig": 4,
+        "nov": 4,
+        "cred": 4,
+        "reson": 7,
+        "act": 7
+      },
+      "score": 58,
+      "title_zh": "买地建草泥屋前先查五点：区划、地契、水污、通路、土质",
+      "summary_zh": "This Cob House频道12月7日视频。买地前要查：建筑规范与区划是否允许自建生土房、隐藏地契限制、排污与水源、合法通路与真实成本、场地是否适合用土建造；并演示简单广口瓶土测试和应放弃的红旗。",
+      "url_override": "https://www.youtube.com/watch?v=rBO3Iybi11M",
+      "source_read": "snippet"
+    }
+  ]
+}
