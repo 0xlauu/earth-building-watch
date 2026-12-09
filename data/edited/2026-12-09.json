@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-09",
+ "editor": "Grok Bot",
+ "edited_at": "2026-12-09T09:20:00+08:00",
+ "lead": "Mailar等在ASCE期刊提出单组分地质聚合物稳定土块：GGBS和赤泥作前驱体，足尺砌块饱和抗压14.5和16.0兆帕。东非一篇行业稿讨论夯土与建筑化学如何配合。",
+ "actions": [
+  "土坯配方若考虑少用水泥，先记下这篇的方向：单组分地质聚合物、GGBS和赤泥。摘要无掺量，不要直接配。",
+  "给夯土或抹面做表面防护时，优先核对涂层是否透气，避免把水汽闷在墙里。"
+ ],
+ "items": [
+  {
+   "id": "8022d59dfdd8",
+   "decision": "pick",
+   "category": "research",
+   "scores": {
+    "sig": 6,
+    "nov": 6,
+    "cred": 8,
+    "reson": 8,
+    "act": 4
+   },
+   "score": 64,
+   "title_zh": "论文：GGBS–赤泥单组分地质聚合物稳定土块抗压14.5和16.0兆帕",
+   "summary_zh": "Mailar、Pavan、Nanjunda Rao用GGBS和赤泥作前驱体、无水偏硅酸钠作激发剂，做单组分地质聚合物稳定土块。饱和条件下测了500多个圆柱试样。两种推荐配比的足尺砌块抗压为14.5和16.0兆帕。摘要称满足建筑砌体单元常见强度要求。",
+   "for_you": "土坯若想少用水泥，可关注“只加水”的单组分地质聚合物。摘要没给配比，不宜直接套用。",
+   "source_read": "abstract",
+   "body_zh": "Gireesh Mailar、G. S. Pavan、K. S. Nanjunda Rao在ASCE《Journal of Materials in Civil Engineering》发表这项研究。Crossref于2026年12月8日登记该文，刊期标为2027年4月1日。本文只读到摘要。\n\n研究针对水泥稳定土块和水泥稳定夯土，寻找环境影响更小的稳定办法。作者用单组分地质聚合物：前驱体是磨细高炉矿渣GGBS和赤泥，激发剂是固态无水偏硅酸钠，思路是“只加水”。他们在饱和条件下测了500多个圆柱土试样的抗压强度，用来找最佳配比。微观分析用了XRD、FTIR和SEM-EDS；溶出评估用了总溶解固体和ICP-OES；还目视检查表面泛盐。摘要说，GGBS以及GGBS–赤泥组合形成致密结构，离子溶出低，抗表面盐析强。\n\n作者给出两种最佳配比：一种只用GGBS，一种是GGBS加赤泥。按推荐配比做成足尺砌块，抗压强度分别为14.5兆帕和16.0兆帕。摘要称，这满足建筑用砌体单元常见的强度要求。摘要没有写出具体掺量，也没有给出碳排对比数字。",
+   "key_facts": [
+    {
+     "k": "期刊",
+     "v": "ASCE J. Mater. Civ. Eng."
+    },
+    {
+     "k": "登记",
+     "v": "Crossref 2026-12-08；刊期 2027-04-01"
+    },
+    {
+     "k": "稳定体系",
+     "v": "单组分地质聚合物：GGBS、赤泥、无水偏硅酸钠"
+    },
+    {
+     "k": "试样",
+     "v": "500多个圆柱土试样，饱和抗压"
+    },
+    {
+     "k": "足尺砌块抗压",
+     "v": "14.5 MPa 与 16.0 MPa"
+    },
+    {
+     "k": "读取",
+     "v": "仅摘要，Crossref 无开放获取许可"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "the blocks had compressive strengths of 14.5 MPa and 16.0 MPa",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "id": "d2980b4915bb",
+   "decision": "brief",
+   "category": "heritage",
+   "scores": {
+    "sig": 4,
+    "nov": 5,
+    "cred": 8,
+    "reson": 4,
+    "act": 3
+   },
+   "score": 49,
+   "title_zh": "论文：阿尔及利亚生土遗产研究没有干预后评估",
+   "summary_zh": "Belarbi等综述30篇阿尔及利亚ksour与生土乡土遗产论文（2004–2026）。环境研究居多。描述11篇、诊断3篇、性能13篇、可行性3篇；没有一篇给出保护干预前后的可比观测。",
+   "source_read": "full",
+   "body_zh": "Hicham Belarbi、Ratiba Wided Biara、Djamila Youh、Imane Djebbour在开放获取期刊《Heritage》发表这篇批评性叙述综述，2026年12月8日出版，许可CC BY 4.0。本文读了全文。\n\n综述纳入30篇只谈阿尔及利亚的期刊论文，对象是ksour和生土乡土遗产，年份2004到2026。作者把每篇按四个证据领域编码：描述与文献、材料与构造、环境、社会与治理。再按论文自己报告的方法，给出它能支撑的最高主张阶段：描述、诊断、性能、可行性、干预结果。结果是描述11篇、诊断3篇、性能13篇、可行性3篇、干预结果0篇。环境研究占主导，按主要领域计14篇。证据集中在Saoura–Béchar和M’Zab，两处合计14篇。\n\n材料测试分散。Boussaâda旧承重墙取样的土坯，平均无侧限抗压0.20兆帕。Kenadsa现场土做的实验室稳定砌块，加10%石灰或白水泥、0–3%椰枣纤维，28天抗压石灰组1.59–1.89兆帕，水泥组1.34–1.71兆帕。作者强调这些数不能合成全国力学数据，也不能直接当修补配方。框架本身尚未在真实保护项目上检验。",
+   "key_facts": [
+    {
+     "k": "纳入文献",
+     "v": "30篇，2004–2026"
+    },
+    {
+     "k": "主张阶段",
+     "v": "描述11、诊断3、性能13、可行性3、干预结果0"
+    },
+    {
+     "k": "地域集中",
+     "v": "Saoura–Béchar与M’Zab共14篇"
+    },
+    {
+     "k": "Boussaâda土坯",
+     "v": "平均无侧限抗压0.20 MPa"
+    },
+    {
+     "k": "许可",
+     "v": "CC BY 4.0，开放获取"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "The review offers no universal repair specification",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "id": "1ec0faf57ad2",
+   "decision": "drop",
+   "drop_reason": "irrelevant",
+   "note": "政治人物慰问故事的转载。文中土坯房只是背景，无生土建筑、材料或工艺实质信息。与2026-12-08已丢弃的1e77765eb434为同一篇。"
+  },
+  {
+   "id": "9f84e2140936",
+   "decision": "brief",
+   "category": "product",
+   "scores": {
+    "sig": 5,
+    "nov": 5,
+    "cred": 6,
+    "reson": 7,
+    "act": 4
+   },
+   "score": 57,
+   "title_zh": "东非夯土与建筑化学：防潮涂层和稳定剂的取舍",
+   "summary_zh": "European Coatings 12月8日谈东非夯土与建筑化学。夯土怕潮、易侵蚀。文中列五点：土稳定、防潮、减裂、交接、质量管控。MC-Bauchemie 2026年5月1日在肯尼亚设区域中心。",
+   "url_override": "https://www.european-coatings.com/news/markets-companies/hybrid-construction-cultures-in-east-africa-traditional-earth-methods-meet-construction-chemistry/",
+   "source_read": "full"
+  },
+  {
+   "id": "a518fc57e457",
+   "decision": "drop",
+   "drop_reason": "duplicate",
+   "note": "freeyork再报洛杉矶威尼斯Olive Tree People旗舰店：22组交叉木架、约20吨夯土板。实质已在2026-12-05期f5b0553471dc（Wallpaper*）覆盖。"
+  },
+  {
+   "id": "22369c10cee4",
+   "decision": "drop",
+   "drop_reason": "irrelevant",
+   "note": "谷德2026-12-08杭州K2Y咖啡酒吧室内设计。夯土只出现在首层吧台一句，无工艺、用量或材料做法，生土只是背景。"
+  }
+ ]
+}
