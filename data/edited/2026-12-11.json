@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-11",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-11T09:13:40+08:00",
+  "lead": "加纳研究：压实土砖加3%木薯粉和0.5%黄麻纤维，28天抗压3.021 MPa，比对照高128.3%。广西古民村夯土墙表层四个朝向级配不同。巴西社区压实土砖培训有21名女性参加。",
+  "actions": [
+    "试植物添加料先做小样：0.5%黄麻纤维配3%木薯粉强度最高，但研究未测湿强度。",
+    "看夯土外墙风化：古民村同栋墙不同朝向，表层颗粒粗细不一样。"
+  ],
+  "items": [
+    {
+      "id": "7f06c7af63ac",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 5,
+        "nov": 6,
+        "cred": 6,
+        "reson": 8,
+        "act": 6
+      },
+      "score": 59,
+      "title_zh": "论文：木薯粉配0.5%黄麻纤维，压实土砖抗压强度高128.3%",
+      "summary_zh": "加纳团队用Wa红土做压实土砖。纤维组加3%木薯粉。28天0.5%黄麻纤维组抗压3.021 MPa，对照1.323 MPa，高128.3%。滴水侵蚀坑深从对照9.3毫米降到1%组1.6毫米。",
+      "source_read": "full",
+      "url_override": "https://scifiniti.com/3136-344X/1/2026.0012"
+    },
+    {
+      "id": "3184478ce5d9",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 4,
+        "nov": 5,
+        "cred": 8,
+        "reson": 6,
+        "act": 3
+      },
+      "score": 52,
+      "title_zh": "论文：广西古民村壮族夯土墙表层，四个朝向级配不同",
+      "summary_zh": "澳门科技大学等取广西上林古民村一栋壮族夯土民居外表0–5毫米的四个样。四个样以粉粒为主。中位粒径从11.443微米到34.273微米。作者认为受潮可能软化细颗粒接触。",
+      "source_read": "full"
+    },
+    {
+      "id": "7c3b1e8715f0",
+      "decision": "brief",
+      "category": "technique",
+      "scores": {
+        "sig": 4,
+        "nov": 4,
+        "cred": 7,
+        "reson": 6,
+        "act": 5
+      },
+      "score": 51,
+      "title_zh": "论文：巴西Dorothy Stang社区压实土砖培训，21名女性参加",
+      "summary_zh": "巴西利亚大学与Periferia Viva计划在Sobradinho的Dorothy Stang社区办压实土砖培训，历时四个月。学员先砌长凳，再砌社区空间的墙。学员为21名女性和6名男性。",
+      "source_read": "full",
+      "url_override": "https://periodicos.unb.br/index.php/paranoa/article/view/61231"
+    },
+    {
+      "id": "68e2bf72276c",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "ClayTec销售团队年终聚会短视频，品牌花絮，无新信息"
+    },
+    {
+      "id": "feb6d1642d01",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "研究对象是土堤上的白蚁危害痕迹图像检测，与生土建筑和生土材料无关"
+    },
+    {
+      "id": "6330759f8a8c",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "生土只是背景，无实质信息。闽宁戏剧村落文旅评论，只提到复刻土坯房"
+    },
+    {
+      "id": "1d1b3180e935",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "与2026-12-04已丢弃的萍乡武功山老屋民宿稿（5358f986abd3）为同一题材，生土只是背景"
+    },
+    {
+      "id": "9ee328dda4a3",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "Slate.fr转述神木明长城采煤沉降，已在2026-12-06简讯757aa28d4f47报道"
+    },
+    {
+      "id": "eefd0bc6c923",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Carouge Cité Léopard为预制混凝土和木立面住宅区，与生土无关"
+    },
+    {
+      "id": "08a4c8adffba",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "图卢兹M48为木结构屋顶加建，与生土无关"
+    },
+    {
+      "id": "4824975ff478",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Olgiati Avers住宅为混凝土和木外皮，与生土无关"
+    },
+    {
+      "id": "1f63b2010b2d",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "马德里咖啡店兼工作室改造，与生土无关"
+    },
+    {
+      "id": "5efe135f445c",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "尼斯OASIS住宅讲玻璃遮阳与通风，与生土无关；afasia 2026年10月19日已发布"
+    },
+    {
+      "id": "2fa2d5bac775",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "遗产硕士论文研讨会预告，仅一篇论文题目涉及生土建造传承，无实质内容；研讨会12月10日已举行"
+    },
+    {
+      "id": "b8ded8a5e977",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "与2026-11-28简讯7dbd74069cc4为同一场盖朗德生土展，展期至2027年9月19日已报道"
+    },
+    {
+      "id": "6098a79cbf49",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "五原县危房改造，讲拆除旧土坯房建新房，无生土建造实质信息"
+    },
+    {
+      "id": "5d5158091b4f",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "L'Union正文付费，可见导语只说用场地资源和当地秸秆翻修，未能核实本文所述生土做法"
+    },
+    {
+      "id": "d36def07cd79",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "RIBA年度住宅奖入围含Tuckey夯土宅，已在2026-12-03精选9a460be178b3报道"
+    },
+    {
+      "id": "cf197b14f242",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "埃及Esna历史城区复兴获可持续文化遗产奖，报道未涉及生土"
+    }
+  ]
+}

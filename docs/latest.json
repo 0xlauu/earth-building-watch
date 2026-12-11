@@ -1,49 +1,32 @@
 {
- "date": "2026-12-10",
- "lead": "伊朗埃斯法赫克土坯拱顶跨度9米、高约7.13米，现场土制砖，砂浆和饰面也不用水泥、石灰、石膏。Worofila在塞内加尔Sébikotane开设330平方米生土培训中心LABOxFOU。",
+ "date": "2026-12-11",
+ "lead": "加纳研究：压实土砖加3%木薯粉和0.5%黄麻纤维，28天抗压3.021 MPa，比对照高128.3%。广西古民村夯土墙表层四个朝向级配不同。巴西社区压实土砖培训有21名女性参加。",
  "actions": [
-  "看土坯拱：对照Esfahk的做法——现场土、当地草、无水泥石灰石膏、不用模板。",
-  "关注西非生土培训：LABOxFOU 12月12日、19日还有「用土建造」工作坊。"
+  "试植物添加料先做小样：0.5%黄麻纤维配3%木薯粉强度最高，但研究未测湿强度。",
+  "看夯土外墙风化：古民村同栋墙不同朝向，表层颗粒粗细不一样。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-10.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-11.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W50.html",
  "counts": {
-  "pick": 2,
-  "brief": 2,
-  "drop": 8,
-  "merged": 1
+  "pick": 0,
+  "brief": 3,
+  "drop": 16,
+  "merged": 0
  },
- "picks": [
-  {
-   "title": "伊朗Esfahk土坯拱顶跨9米、高约7.13米",
-   "category": "项目案例",
-   "score": 75,
-   "for_you": "土坯若做拱或穹顶，可看现场土、当地草、无稳定剂、无模板这条路径。",
-   "body_zh": "ArchDaily于2026年12月9日发布Esfahk Mud Center设计的Adobe Vault。项目在伊朗东部历史村落Esfahk（埃斯法赫克），受埃斯法赫克村委托，面积129平方米，年份2026。建筑师署名Esfahk Mud Center。本文读了项目说明全文。\n\n说明写道，建筑下方的土变成了建筑本身：从现场挖出，做成土坯砖，再组成拱。埃斯法赫克当地植被里的草加入拌合。砂浆和饰面用同一种当地土，不用水泥、石灰或石膏稳定剂。这是一座自由跨越的土坯拱，建造时不用模板。拱跨9米，升高约7.13米，内部没有隔断。几何来自土坯的结构逻辑，而不是预先定好的外形。项目称，据其所知，这是已知全部用土坯建成的最大跨、最高拱。\n\n项目还把当地工匠、居民、建筑师、学生和志愿者聚在一起。传统土坯知识与当代建筑研究相遇，女性和男性参与不同建造阶段。说明没有给出砖的尺寸、配比或强度数据。",
-   "source_read": "full",
-   "url": "https://www.archdaily.com/1189929/adobe-vault-esfahk-mud-center",
-   "source": "ArchDaily"
-  },
-  {
-   "title": "Worofila在Sébikotane开设330㎡生土培训中心",
-   "category": "工艺与教程",
-   "score": 69,
-   "for_you": "生土培训和抹面教学若要对标，可看这座把建筑本身当教具的中心。",
-   "body_zh": "The Architectural Review有一篇Worofila在塞内加尔Sébikotane建造培训中心的报道，正文需订阅。公开出处是Observatoire écocitoyen上Worofila的文章，2026年11月2日发布。本文读了这篇公开全文。\n\n文中说，Worofila在Sébikotane的培训中心开设LABOxFOU，这是一座专用于生土和香蒲（typha）建造的建筑实验室。建筑330平方米，包括培训室、工坊、办公室和试验区。将教授土坯（adobe）、垛泥（bauge）、抹面（enduits）和香蒲。也接待本地资源利用方面的研究。建筑本身是示范：结构和围护所用材料，大多在20公里以内取得或生产。学员在接待他们的建筑上训练。\n\n项目2023年启动，得到哥本哈根基金会re:arc Institute支持。出发点有二：在塞内加尔，大部分建造没有建筑师参与；适合当地气候的技艺很少传承。LABOxFOU要培训泥瓦匠、工匠、学生和本镇青年，并成为对所有人开放的资源中心。文中一处写11月25日启用，另一处写11月23日（星期一）启用。启用后的活动包括12月5日、12日、19日星期六10点至14点的「用土建造」工作坊。",
-   "source_read": "full",
-   "url": "https://airgeo.hypotheses.org/12529",
-   "source": "国际建筑媒体（全站，只收生土关键词） · The Architectural Review"
-  }
- ],
+ "picks": [],
  "briefs": [
   {
-   "title": "论文：椰纤维0.3%压土砖抗压仅略升",
-   "url": "https://doi.org/10.14445/23488352/ijce-v13i11p109"
+   "title": "论文：木薯粉配0.5%黄麻纤维，压实土砖抗压强度高128.3%",
+   "url": "https://scifiniti.com/3136-344X/1/2026.0012"
   },
   {
-   "title": "论文：深度学习代理预测未稳定夯土劣化",
-   "url": "https://doi.org/10.14445/23488352/ijce-v13i11p102"
+   "title": "论文：广西古民村壮族夯土墙表层，四个朝向级配不同",
+   "url": "https://doi.org/10.3390/powders5040050"
+  },
+  {
+   "title": "论文：巴西Dorothy Stang社区压实土砖培训，21名女性参加",
+   "url": "https://periodicos.unb.br/index.php/paranoa/article/view/61231"
   }
  ]
 }
