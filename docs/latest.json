@@ -1,32 +1,39 @@
 {
- "date": "2026-12-11",
- "lead": "加纳研究：压实土砖加3%木薯粉和0.5%黄麻纤维，28天抗压3.021 MPa，比对照高128.3%。广西古民村夯土墙表层四个朝向级配不同。巴西社区压实土砖培训有21名女性参加。",
+ "date": "2026-12-12",
+ "lead": "法国波尔多集体 Fabrique Teramaret 用 Arcachon 湾疏浚淤泥做生土砖和抹面，砖只能做木结构填充。UNESCO 在也门 Shibam 用传统土坯重建两座老宅。Heliyon 发表生土材料力学行为综述。",
  "actions": [
-  "试植物添加料先做小样：0.5%黄麻纤维配3%木薯粉强度最高，但研究未测湿强度。",
-  "看夯土外墙风化：古民村同栋墙不同朝向，表层颗粒粗细不一样。"
+  "看 Teramaret：疏浚淤泥加碎牡蛎壳做生土砖和抹面，原文说砖不能承重。",
+  "Heliyon 综述开放获取，全文待补读后再看力学结论。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-11.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-12.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W50.html",
  "counts": {
-  "pick": 0,
-  "brief": 3,
-  "drop": 16,
+  "pick": 1,
+  "brief": 2,
+  "drop": 9,
   "merged": 0
  },
- "picks": [],
+ "picks": [
+  {
+   "title": "法国Fabrique Teramaret用疏浚淤泥做生土砖和抹面",
+   "category": "产品与企业",
+   "score": 65,
+   "for_you": "疏浚淤泥加牡蛎壳是一条抹面和填充砖的原料线索。原文说这种砖不能承重。",
+   "body_zh": "《La Dépêche du Bassin》2026年12月11日刊出 Xavier Davias 的报道。波尔多的集体 Fabrique Teramaret 在找疏浚沉积物和冲积土的出路。留下的方向包括生土砖、烧结砖和釉面砖。四位联合创始人是 Esther Bapsalle、Mélanie Bouissière、Aurore Piette 和 Quentin Prost，身份包括建筑师、设计师和陶艺师。他们说，要把冲积土变成建材，部分替代采石场黏土。报道称，Siba 每年运走数万吨沉积物。\n\n工艺里还会加入别的材料。碎牡蛎壳带来矿物成分，机械作用和砂相同。集体也试过葡萄藤灰。他们用这些材料做生土砖和烧结砖。Bapsalle 说，这些砖可以配合木结构做填充，但不能当承重构件。另一种用法是做抹面。集体目前在组建阶段，有配套机器，办公室在波尔多 Fabrique Pola，仓储和生产建筑在 Gironde 南部。已完成两个示范工地，其中一个是 Gujan-Mestras 的 Sédimenterre 馆，位于 Siba 沉积物管理单元旁边，用含沉积物的砖建成。项目仍在筹备，起步的协会可能转为 Scop。\n\n报道没有给出配比、强度或产量。它提到生土砖或烧结砖在声学和热工上的好处，但没有给数据。Biganos 的协议开发区多年来多用这类砖，报道写明那里用的是普通黏土。Siba 表示正在支持多种利用途径，其中包括生土砖。",
+   "source_read": "full",
+   "url": "https://www.ladepechedubassin.fr/bassin-arcachon/briques-enduits-carreaux-le-collectif-fabrique-teramaret-imagine-un-avenir-durable-pour-les-vases-du-bassin-d-arcachon-31824157.php",
+   "source": "La Dépêche du Bassin"
+  }
+ ],
  "briefs": [
   {
-   "title": "论文：木薯粉配0.5%黄麻纤维，压实土砖抗压强度高128.3%",
-   "url": "https://scifiniti.com/3136-344X/1/2026.0012"
+   "title": "UNESCO在也门Shibam用土坯重建两座老宅",
+   "url": "https://whc.unesco.org/fr/actualites/2944"
   },
   {
-   "title": "论文：广西古民村壮族夯土墙表层，四个朝向级配不同",
-   "url": "https://doi.org/10.3390/powders5040050"
-  },
-  {
-   "title": "论文：巴西Dorothy Stang社区压实土砖培训，21名女性参加",
-   "url": "https://periodicos.unb.br/index.php/paranoa/article/view/61231"
+   "title": "论文：综述从材料科学与土力学看生土力学行为",
+   "url": "https://doi.org/10.1016/j.heliyon.2026.e45825"
   }
  ]
 }

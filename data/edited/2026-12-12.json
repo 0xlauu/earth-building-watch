@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-12",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-12T09:15:23+08:00",
+  "lead": "法国波尔多集体 Fabrique Teramaret 用 Arcachon 湾疏浚淤泥做生土砖和抹面，砖只能做木结构填充。UNESCO 在也门 Shibam 用传统土坯重建两座老宅。Heliyon 发表生土材料力学行为综述。",
+  "actions": [
+    "看 Teramaret：疏浚淤泥加碎牡蛎壳做生土砖和抹面，原文说砖不能承重。",
+    "Heliyon 综述开放获取，全文待补读后再看力学结论。"
+  ],
+  "items": [
+    {
+      "id": "70facfc39a74",
+      "decision": "pick",
+      "category": "product",
+      "scores": {
+        "sig": 5,
+        "nov": 6,
+        "cred": 7,
+        "reson": 8,
+        "act": 5
+      },
+      "score": 65,
+      "title_zh": "法国Fabrique Teramaret用疏浚淤泥做生土砖和抹面",
+      "summary_zh": "《La Dépêche du Bassin》12月11日报道，波尔多集体 Fabrique Teramaret 把 Arcachon 湾疏浚淤泥和冲积土做成生土砖、烧结砖和抹面。配料可加碎牡蛎壳。Esther Bapsalle 说，砖可填木结构，不能承重。",
+      "for_you": "疏浚淤泥加牡蛎壳是一条抹面和填充砖的原料线索。原文说这种砖不能承重。",
+      "url_override": "https://www.ladepechedubassin.fr/bassin-arcachon/briques-enduits-carreaux-le-collectif-fabrique-teramaret-imagine-un-avenir-durable-pour-les-vases-du-bassin-d-arcachon-31824157.php",
+      "source_read": "full",
+      "body_zh": "《La Dépêche du Bassin》2026年12月11日刊出 Xavier Davias 的报道。波尔多的集体 Fabrique Teramaret 在找疏浚沉积物和冲积土的出路。留下的方向包括生土砖、烧结砖和釉面砖。四位联合创始人是 Esther Bapsalle、Mélanie Bouissière、Aurore Piette 和 Quentin Prost，身份包括建筑师、设计师和陶艺师。他们说，要把冲积土变成建材，部分替代采石场黏土。报道称，Siba 每年运走数万吨沉积物。\n\n工艺里还会加入别的材料。碎牡蛎壳带来矿物成分，机械作用和砂相同。集体也试过葡萄藤灰。他们用这些材料做生土砖和烧结砖。Bapsalle 说，这些砖可以配合木结构做填充，但不能当承重构件。另一种用法是做抹面。集体目前在组建阶段，有配套机器，办公室在波尔多 Fabrique Pola，仓储和生产建筑在 Gironde 南部。已完成两个示范工地，其中一个是 Gujan-Mestras 的 Sédimenterre 馆，位于 Siba 沉积物管理单元旁边，用含沉积物的砖建成。项目仍在筹备，起步的协会可能转为 Scop。\n\n报道没有给出配比、强度或产量。它提到生土砖或烧结砖在声学和热工上的好处，但没有给数据。Biganos 的协议开发区多年来多用这类砖，报道写明那里用的是普通黏土。Siba 表示正在支持多种利用途径，其中包括生土砖。",
+      "key_facts": [
+        {
+          "k": "地点",
+          "v": "法国波尔多、Arcachon 湾"
+        },
+        {
+          "k": "报道日期",
+          "v": "2026年12月11日"
+        },
+        {
+          "k": "原料",
+          "v": "疏浚沉积物、冲积土"
+        },
+        {
+          "k": "添加料",
+          "v": "碎牡蛎壳、葡萄藤灰"
+        },
+        {
+          "k": "用途",
+          "v": "木结构填充、抹面，不承重"
+        },
+        {
+          "k": "示范",
+          "v": "Gujan-Mestras 的 Sédimenterre 馆"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Mais elles ne peuvent être employées comme élément structurel",
+          "lang": "fr"
+        },
+        {
+          "text": "transformer les terres alluviales en matériaux de construction",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "id": "3c700653cadf",
+      "decision": "brief",
+      "category": "heritage",
+      "scores": {
+        "sig": 6,
+        "nov": 4,
+        "cred": 8,
+        "reson": 6,
+        "act": 3
+      },
+      "score": 57,
+      "title_zh": "UNESCO在也门Shibam用土坯重建两座老宅",
+      "summary_zh": "UNESCO 世界遗产中心12月7日发布：在荷兰信托基金支持下，当地工匠在也门 Shibam 老城用土坯重建两座历史住宅。项目由 UNESCO 与也门历史城市保护总局合作，并支持当地就业和传统技艺。",
+      "url_override": "https://whc.unesco.org/fr/actualites/2944",
+      "source_read": "snippet"
+    },
+    {
+      "id": "8f4a390ad353",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 4,
+        "cred": 8,
+        "reson": 8,
+        "act": 3
+      },
+      "score": 57,
+      "title_zh": "论文：综述从材料科学与土力学看生土力学行为",
+      "summary_zh": "Heliyon 2026年12月刊出综述，从材料科学和土力学回顾生土材料的力学行为。作者为 Concha-Riedel、López-Querol、Antico。论文开放获取，摘要未取得。",
+      "source_read": "snippet"
+    },
+    {
+      "id": "988589bd90d9",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "书章讲掺纤维和工业灰的黏土砖，摘要写明烧成参数，属烧结砖，与生土无关"
+    },
+    {
+      "id": "15a38c6fd2ca",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "书章背景是烧结黏土砖，摘要写 fired clay bricks，与生土无关"
+    },
+    {
+      "id": "7635347a833c",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "书章讲纤维和灰增强黏土砖的成型与烧成，属烧结砖"
+    },
+    {
+      "id": "b8019443d344",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "商朝将军亚长人物故事，与生土建筑无关"
+    },
+    {
+      "id": "f39bc357957e",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "康沃尔住宅 EcoCocon 秸秆墙板，同一项目已在 2026-12-05 期按无关丢弃"
+    },
+    {
+      "id": "45b2c5261eba",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "越南 Lung Cu 樱花节，与生土建筑无关"
+    },
+    {
+      "id": "58b7caf0c84c",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "凌家滩遗址博物馆外立面是仿夯土板材，同一项目已在 2026-12-02 期按无关丢弃"
+    },
+    {
+      "id": "b9cb96a1082f",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "沙迦设计中心夯土方案已在 2026-11-04 期精选，本稿无新事实"
+    },
+    {
+      "id": "cc896aa4f869",
+      "decision": "drop",
+      "drop_reason": "old",
+      "note": "原文是 Metropolis 2026年9月9日报道，Architizer 2026年12月11日转载"
+    }
+  ]
+}
