@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-13",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-13T09:18:00+08:00",
+  "lead": "Dezeen 报道伦敦 Studio Dera 的社区活动站，是伦敦最早两座用 CobBauge 双层土墙建成的建筑。ENR 把阿布扎比 Masdar City 净零能耗清真寺评为文化类最佳项目，部分较大墙体用夯土。",
+  "actions": [
+    "看 CobBauge 双层墙：外层麻与黏土保温，内层黏土、骨料和秸秆。",
+    "看 Masdar 清真寺：ENR 写部分较大墙体用夯土，用来降低热增益和隐含碳。"
+  ],
+  "items": [
+    {
+      "id": "373ab6972450",
+      "decision": "pick",
+      "category": "project",
+      "scores": {
+        "sig": 6,
+        "nov": 7,
+        "cred": 8,
+        "reson": 8,
+        "act": 5
+      },
+      "score": 68,
+      "title_zh": "Studio Dera在伦敦用CobBauge建成社区活动站",
+      "summary_zh": "Dezeen 12月12日报道，Studio Dera 在伦敦 Mitcham 的 Pollards Hill 建成社区活动站，含教室和无障碍厕所。这是伦敦最早两座用 CobBauge 建成的建筑。墙分两层：外层麻与黏土，内层黏土、骨料和秸秆。",
+      "for_you": "双层土墙按现代规范做，外层保温、内层承力。可对照你的抹面和墙体分层做法。",
+      "source_read": "full",
+      "body_zh": "Dezeen 2026年12月12日刊出 Jon Astbury 的报道。Studio Dera 在伦敦 Mitcham 的 Pollards Hill 建成一座社区活动站，供 Hadley Road Community Allotment CIC 运营的社区菜地使用。建筑包括一间教室和一间无障碍厕所。报道把它列为伦敦用这一体系建成的头两座建筑。CobBauge 是一套按现代建筑规范开发的土墙做法。\n\nStudio Dera 与土建承包人 Paul Barclay、社区志愿者一起施工。工作室说，形态参照新石器时期的长屋。超过 50 人亲手砌墙，包括当地居民、菜地使用者、Bartlett 学生，以及 Building with CobBauge 的志愿者。活动在伦敦建筑节期间举行。两座建筑围绕数控切割的木模板建造，模板在伦敦大学学院 Bartlett 的 B-Made 工坊设计，方便没有经验的志愿者做出曲面。\n\nCobBauge 墙分两层。外层较平滑，由麻和黏土做成，起保温作用。内层有纹理，由黏土、骨料和秸秆做成，留有施工时金属网模板的痕迹。工作室说，CobBauge 由普利茅斯大学开发。它还说，教室在第一次热浪中比室外至少低 15 摄氏度，没有用空调。两座建筑顶部有一圈高侧窗，曲面木屋顶出檐较大，屋顶略有重叠，在两座之间形成有顶的通道。\n\n报道没有给出墙厚、配比或强度。热工说法来自工作室，不是第三方检测数据。",
+      "key_facts": [
+        {
+          "k": "地点",
+          "v": "伦敦 Mitcham，Pollards Hill"
+        },
+        {
+          "k": "报道日期",
+          "v": "2026年12月12日"
+        },
+        {
+          "k": "体系",
+          "v": "CobBauge 双层土墙"
+        },
+        {
+          "k": "参与砌墙",
+          "v": "超过 50 人"
+        },
+        {
+          "k": "热工说法",
+          "v": "热浪中室内比室外至少低 15℃"
+        },
+        {
+          "k": "用途",
+          "v": "社区菜地的教室和无障碍厕所"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Longhouses were built by the communities that used them, and this one was too",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "87d2c288b9fc",
+      "decision": "brief",
+      "category": "project",
+      "scores": {
+        "sig": 6,
+        "nov": 5,
+        "cred": 8,
+        "reson": 8,
+        "act": 4
+      },
+      "score": 62,
+      "title_zh": "Masdar City净零能耗清真寺获ENR文化类最佳项目",
+      "summary_zh": "ENR 12月11日报道，阿布扎比 Masdar City 净零能耗清真寺获文化类最佳项目。部分较大墙体用夯土，原文说这是对当地传统做法的呼应，也用来降低热增益和隐含碳。",
+      "url_override": "https://www.enr.com/articles/64493-best-project-cultural-masdar-city-net-zero-energy-mosque",
+      "source_read": "full"
+    },
+    {
+      "id": "b87de5e1b117",
+      "decision": "drop",
+      "drop_reason": "low_score",
+      "note": "Smart Construction 勘误。把导热测量时长从约8小时改为约6小时，并补充表观密度算法。原文写明不改变测量、结果或结论。",
+      "category": "research",
+      "scores": {
+        "sig": 2,
+        "nov": 1,
+        "cred": 9,
+        "reson": 6,
+        "act": 1
+      },
+      "score": 34
+    },
+    {
+      "id": "82173f1b834b",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "毕业拍照旅游软文，夯土墙只是背景，无实质信息"
+    },
+    {
+      "id": "b36834210f8e",
+      "decision": "drop",
+      "drop_reason": "low_score",
+      "note": "大同文物部门提示游客勿在夯土长城刻划涂污，重申已有条例，警告并可处500元以下罚款。没有新的修缮或材料信息。",
+      "category": "heritage",
+      "scores": {
+        "sig": 3,
+        "nov": 2,
+        "cred": 4,
+        "reson": 3,
+        "act": 2
+      },
+      "score": 29
+    }
+  ]
+}

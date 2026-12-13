@@ -1,39 +1,35 @@
 {
- "date": "2026-12-12",
- "lead": "法国波尔多集体 Fabrique Teramaret 用 Arcachon 湾疏浚淤泥做生土砖和抹面，砖只能做木结构填充。UNESCO 在也门 Shibam 用传统土坯重建两座老宅。Heliyon 发表生土材料力学行为综述。",
+ "date": "2026-12-13",
+ "lead": "Dezeen 报道伦敦 Studio Dera 的社区活动站，是伦敦最早两座用 CobBauge 双层土墙建成的建筑。ENR 把阿布扎比 Masdar City 净零能耗清真寺评为文化类最佳项目，部分较大墙体用夯土。",
  "actions": [
-  "看 Teramaret：疏浚淤泥加碎牡蛎壳做生土砖和抹面，原文说砖不能承重。",
-  "比强度时先看工艺、含水率和试件形状：综述说这些会让抗压结果难以直接比较。"
+  "看 CobBauge 双层墙：外层麻与黏土保温，内层黏土、骨料和秸秆。",
+  "看 Masdar 清真寺：ENR 写部分较大墙体用夯土，用来降低热增益和隐含碳。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-12.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-13.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W50.html",
  "counts": {
   "pick": 1,
-  "brief": 2,
-  "drop": 9,
+  "brief": 1,
+  "drop": 3,
   "merged": 0
  },
  "picks": [
   {
-   "title": "法国Fabrique Teramaret用疏浚淤泥做生土砖和抹面",
-   "category": "产品与企业",
-   "score": 65,
-   "for_you": "疏浚淤泥加牡蛎壳是一条抹面和填充砖的原料线索。原文说这种砖不能承重。",
-   "body_zh": "《La Dépêche du Bassin》2026年12月11日刊出 Xavier Davias 的报道。波尔多的集体 Fabrique Teramaret 在找疏浚沉积物和冲积土的出路。留下的方向包括生土砖、烧结砖和釉面砖。四位联合创始人是 Esther Bapsalle、Mélanie Bouissière、Aurore Piette 和 Quentin Prost，身份包括建筑师、设计师和陶艺师。他们说，要把冲积土变成建材，部分替代采石场黏土。报道称，Siba 每年运走数万吨沉积物。\n\n工艺里还会加入别的材料。碎牡蛎壳带来矿物成分，机械作用和砂相同。集体也试过葡萄藤灰。他们用这些材料做生土砖和烧结砖。Bapsalle 说，这些砖可以配合木结构做填充，但不能当承重构件。另一种用法是做抹面。集体目前在组建阶段，有配套机器，办公室在波尔多 Fabrique Pola，仓储和生产建筑在 Gironde 南部。已完成两个示范工地，其中一个是 Gujan-Mestras 的 Sédimenterre 馆，位于 Siba 沉积物管理单元旁边，用含沉积物的砖建成。项目仍在筹备，起步的协会可能转为 Scop。\n\n报道没有给出配比、强度或产量。它提到生土砖或烧结砖在声学和热工上的好处，但没有给数据。Biganos 的协议开发区多年来多用这类砖，报道写明那里用的是普通黏土。Siba 表示正在支持多种利用途径，其中包括生土砖。",
+   "title": "Studio Dera在伦敦用CobBauge建成社区活动站",
+   "category": "项目案例",
+   "score": 68,
+   "for_you": "双层土墙按现代规范做，外层保温、内层承力。可对照你的抹面和墙体分层做法。",
+   "body_zh": "Dezeen 2026年12月12日刊出 Jon Astbury 的报道。Studio Dera 在伦敦 Mitcham 的 Pollards Hill 建成一座社区活动站，供 Hadley Road Community Allotment CIC 运营的社区菜地使用。建筑包括一间教室和一间无障碍厕所。报道把它列为伦敦用这一体系建成的头两座建筑。CobBauge 是一套按现代建筑规范开发的土墙做法。\n\nStudio Dera 与土建承包人 Paul Barclay、社区志愿者一起施工。工作室说，形态参照新石器时期的长屋。超过 50 人亲手砌墙，包括当地居民、菜地使用者、Bartlett 学生，以及 Building with CobBauge 的志愿者。活动在伦敦建筑节期间举行。两座建筑围绕数控切割的木模板建造，模板在伦敦大学学院 Bartlett 的 B-Made 工坊设计，方便没有经验的志愿者做出曲面。\n\nCobBauge 墙分两层。外层较平滑，由麻和黏土做成，起保温作用。内层有纹理，由黏土、骨料和秸秆做成，留有施工时金属网模板的痕迹。工作室说，CobBauge 由普利茅斯大学开发。它还说，教室在第一次热浪中比室外至少低 15 摄氏度，没有用空调。两座建筑顶部有一圈高侧窗，曲面木屋顶出檐较大，屋顶略有重叠，在两座之间形成有顶的通道。\n\n报道没有给出墙厚、配比或强度。热工说法来自工作室，不是第三方检测数据。",
    "source_read": "full",
-   "url": "https://www.ladepechedubassin.fr/bassin-arcachon/briques-enduits-carreaux-le-collectif-fabrique-teramaret-imagine-un-avenir-durable-pour-les-vases-du-bassin-d-arcachon-31824157.php",
-   "source": "La Dépêche du Bassin"
+   "url": "https://www.dezeen.com/2026/12/12/hadley-road-community-hub-studio-dera/",
+   "source": "Dezeen 生土相关标签 · cob"
   }
  ],
  "briefs": [
   {
-   "title": "UNESCO在也门Shibam用土坯重建两座老宅",
-   "url": "https://whc.unesco.org/fr/actualites/2944"
-  },
-  {
-   "title": "论文：综述从材料科学与土力学看生土力学行为",
-   "url": "https://doi.org/10.1016/j.heliyon.2026.e45825"
+   "title": "Masdar City净零能耗清真寺获ENR文化类最佳项目",
+   "url": "https://www.enr.com/articles/64493-best-project-cultural-masdar-city-net-zero-energy-mosque"
   }
  ]
 }
