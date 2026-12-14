@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-14",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-14T09:09:59+08:00",
+  "lead": "越南《Báo Pháp Luật Việt Nam》报道，宣光省罗罗柴村截至2026年9月有48栋传统夯土房。乡政府说，鼓励新建或维护夯土房支持不多，原因是造价高，村里夯土材料供应也没有保障。",
+  "actions": [
+    "看罗罗柴：当地修夯土房受阻于造价高和本地土料供应不足。可留意这类乡村对夯土材料和抹面的需求。"
+  ],
+  "items": [
+    {
+      "id": "2f44041cf582",
+      "decision": "brief",
+      "category": "heritage",
+      "scores": {
+        "sig": 4,
+        "nov": 4,
+        "cred": 6,
+        "reson": 6,
+        "act": 2
+      },
+      "score": 46,
+      "title_zh": "越南罗罗柴称修传统夯土房受造价和土料供应限制",
+      "summary_zh": "越南《Báo Pháp Luật Việt Nam》12月13日报道，罗罗柴村截至2026年9月有153栋房屋，传统夯土房48栋。乡政府说，鼓励维护夯土房支持不多，因造价高，村里夯土材料供应也没保障。",
+      "url_override": "https://phapluatplus.baophapluat.vn/lo-lo-chai-doi-mat-ap-luc-bao-ton-nha-trinh-tuong-va-tinh-trang-gom-phong-ban-chenh-gia",
+      "source_read": "full",
+      "merged_ids": [
+        "14845f95beca"
+      ]
+    },
+    {
+      "id": "14845f95beca",
+      "decision": "merged",
+      "merged_into": "2f44041cf582"
+    },
+    {
+      "id": "4b2aaada2687",
+      "decision": "drop",
+      "drop_reason": "old",
+      "note": "ArchDaily 原文 2025-12-12 发布（页面 datePublished），Google 新闻重标为 2026-12-12。项目 2021 年建成。"
+    }
+  ]
+}
