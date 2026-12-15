@@ -1,23 +1,55 @@
 {
- "date": "2026-12-14",
- "lead": "越南《Báo Pháp Luật Việt Nam》报道，宣光省罗罗柴村截至2026年9月有48栋传统夯土房。乡政府说，鼓励新建或维护夯土房支持不多，原因是造价高，村里夯土材料供应也没有保障。",
+ "date": "2026-12-15",
+ "lead": "Le Moniteur复盘盖朗德Maison Neuve生土用量要求：集体住宅无一达到每户4 m³，adobe隔墙经抗震试验可用于3级地震区。甘肃会宁5.8级地震致62人遇难、6380间房屋倒损，报道称垮塌的大多是农村土房。",
  "actions": [
-  "看罗罗柴：当地修夯土房受阻于造价高和本地土料供应不足。可留意这类乡村对夯土材料和抹面的需求。"
+  "看盖朗德复盘：FCBA抗震试验验证adobe隔墙可用于3级地震区，可留意试验做法。",
+  "会宁震后舆论聚焦老旧土坯房抗震差，留意灾后重建和农房改造政策。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-14.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-15.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W51.html",
  "counts": {
-  "pick": 0,
+  "pick": 3,
   "brief": 1,
-  "drop": 1,
-  "merged": 1
+  "drop": 7,
+  "merged": 14
  },
- "picks": [],
+ "picks": [
+  {
+   "title": "盖朗德复盘生土用量要求：集体住宅未达每户4 m³",
+   "category": "标准与政策",
+   "score": 72,
+   "for_you": "法国震区住宅用生土隔墙要过抗震试验。若你做土坯或抹面进住宅，可留意这类试验做法和验收要求。",
+   "body_zh": "Le Moniteur 2026年12月14日刊出报道。盖朗德（Guérande）的 Maison Neuve 生态社区占地30多公顷，规划约800套住房。建筑师 Loïc Daubas 说，这里是法国用生土最有雄心的项目，而且处在集体住宅和地震区这两个要求高的条件下。\n\n生土起于考古发掘。生土匠人 Alison Hilton 告诉开发方 LAD，这里的土可以用来建造，分析证实了这一点，场地土因此被留下。第三期规定每套集体住宅用4 m³生土，每栋独栋用2 m³，并配套生产车间 Fabrique Terre。Terra Domus 项目用了227 m³场地土，做成垛泥、adobe 砖和木骨泥墙。Fabrique Terre 于2025年9月启用，占地263.5 m²，造价60万欧元，租给 Scop L'Aronde 五年。\n\n2026年3月的复盘显示，集体住宅的4 m³目标没有一个地块达到：Habitat 44 为3.75 m³，Cogedim 为2.97 m³，Espacil Accession 为2.14 m³。独栋地块则大幅超过2 m³，最多7.5 m³。障碍包括施工季节性、匠人不足、保险加费、审验机构介入太晚。FCBA 实验室的抗震试验耗资8.7万欧元，验证了一道 adobe 隔墙可用于3级地震区。\n\n第四期约150套住房，生土仍强制使用，但会换一种方式。报道没有给出 adobe 隔墙的厚度、配比或试验细节。",
+   "source_read": "full",
+   "url": "https://www.lemoniteur.fr/vie-du-btp/loire-atlantique-la-terre-crue-prend-racine-a-guerande.Y7PCYVWWANOYBM5HQ5LG3UYWVE.html",
+   "source": "Le Moniteur"
+  },
+  {
+   "title": "甘肃会宁5.8级地震致62人遇难，6380间房屋倒损，农村土房垮塌严重",
+   "category": "遗产保护",
+   "score": 69,
+   "for_you": "震后舆论集中在老旧土坯房抗震差。做土坯、夯土时要准备回应抗震问题，留意灾后重建和农房改造动向。",
+   "body_zh": "2026年12月14日5时13分，甘肃白银市会宁县发生5.8级地震，震源深度10千米。震中位于会宁县老君坡镇老君村。截至报道时，地震已致62人遇难，其中甘肃60人、宁夏2人；另有121名伤员送医。\n\n报道援引甘肃省应急管理厅此前消息，地震已致甘肃6380间房屋倒损。老君坡镇和平头川镇部分房屋出现墙体裂缝或倒塌，县城建筑物基本尚好。报道称，这次坍塌倒损的大多是农村自建的土房。平头川镇的魏先生说，条件好的村民前几年都换成砖房了，砖房震后情况都还可以，塌的主要都是土房子。平头川镇张咀村的孙先生说，村里房屋主要还是土坯房，现在的土房子基本都有至少20年历史。\n\n报道写道，会宁地处黄土高原丘陵沟壑区，农村住房里土坯墙、夯土墙承重的生土结构占相当比例。这类房子冬暖夏凉、造价低，但抗剪能力弱。2021年3月甘肃省住建厅印发《农村抗震房屋新建与加固技术导则（试行）》，适用于全省抗震设防烈度6至9度地区的一、二层农房，导则里单列了“生土结构”一节。\n\n根据报道引用的会宁县公开信息，2024年会宁农房抗震改造163户，2025年148户，户均补助1.8万至2.4万元；“十四五”期间累计改造1650户、避险搬迁2299户。\n\n同一天的其他报道补充了几点。中国新闻周刊援引一位参与过当地防灾工作的人士说，受损房屋很多是20世纪修建的土坯房，近几年修建的钢筋水泥结构房屋基本没有受损。宁夏西吉县红庄村村民告诉九派新闻，村里两户倒塌房屋均为土坯房。地质专家徐锡伟对北京青年报说，当地部分旧房是黄土夯实的土坯房，抗震性能比较差。这些报道多为媒体和村民说法，尚无官方公布的按结构分类的倒损统计。",
+   "source_read": "full",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oalByaDVucG02T3BGWUI5WU9YeHJMTmtiN0NOVXVoZnFHLTB0eV85YkJKTVkwY3JCT2RXQm5Ub2duOVlyRzNibHFSN0RpNmNqVlpvdlhjZmRJRkpnN1llbkx3?oc=5",
+   "source": "手机网易网"
+  },
+  {
+   "title": "Wallmakers在印度Pala建成蜂巢住宅，穿孔土墙减量63%",
+   "category": "项目案例",
+   "score": 66,
+   "for_you": "用穿孔减少厚土墙的用土量，是夯土或浇筑土应对隔热需求的一种思路。可看能否用于你的墙体做法。",
+   "body_zh": "ArchDaily 2026年12月14日刊出印度事务所 Wallmakers 的 Bee Hive Residence。项目位于印度 Pala，类型为住宅，面积6800平方英尺，2026年建成。主持建筑师是 Vinu Daniel 和 Oshin Mariam Varughese。摄影为 Fernando Alda 和 Studio IKSHA。\n\n建筑师提供的说明写道，这块地原有的树在交给业主 Jay 之前，被前任业主全部砍掉，场地完全暴露在外。设计概念围绕气候展开。说明称，虽然24 cm厚的土墙比常规材料更凉快，但这个极度暴露的场地需要更厚的土墙来应对炎热。为了减少用料，他们构思了一种穿孔浇筑土墙做法，可减少63%的体积。\n\n说明没有给出最终墙厚、穿孔的形状和尺寸，也没有给出实测温度或降温数据。ArchDaily 页面的材料标签写的是 Brick。",
+   "source_read": "full",
+   "url": "https://www.archdaily.com/1190081/bee-hive-residence-wallmakers",
+   "source": "ArchDaily"
+  }
+ ],
  "briefs": [
   {
-   "title": "越南罗罗柴称修传统夯土房受造价和土料供应限制",
-   "url": "https://phapluatplus.baophapluat.vn/lo-lo-chai-doi-mat-ap-luc-bao-ton-nha-trinh-tuong-va-tinh-trang-gom-phong-ban-chenh-gia"
+   "title": "伊朗亚兹德大学《土坯建筑保护》获伊朗建筑与城市规划图书奖一等奖",
+   "url": "https://yazd.ac.ir/3212-1213-13719"
   }
  ]
 }

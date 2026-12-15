@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-15",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-15T09:19:50+08:00",
+  "lead": "Le Moniteur复盘盖朗德Maison Neuve生土用量要求：集体住宅无一达到每户4 m³，adobe隔墙经抗震试验可用于3级地震区。甘肃会宁5.8级地震致62人遇难、6380间房屋倒损，报道称垮塌的大多是农村土房。",
+  "actions": [
+    "看盖朗德复盘：FCBA抗震试验验证adobe隔墙可用于3级地震区，可留意试验做法。",
+    "会宁震后舆论聚焦老旧土坯房抗震差，留意灾后重建和农房改造政策。"
+  ],
+  "items": [
+    {
+      "id": "bb86d1eb2a1d",
+      "decision": "pick",
+      "category": "standard",
+      "scores": {
+        "sig": 7,
+        "nov": 6,
+        "cred": 8,
+        "reson": 8,
+        "act": 6
+      },
+      "score": 72,
+      "title_zh": "盖朗德复盘生土用量要求：集体住宅未达每户4 m³",
+      "summary_zh": "Le Moniteur 12月14日报道，盖朗德 Maison Neuve 生态社区第三期规定每套集体住宅用4 m³生土、每栋独栋2 m³。复盘显示集体住宅无一达标，最高3.75 m³。FCBA实验室的抗震试验验证了一道 adobe 隔墙可用于3级地震区。第四期仍强制用生土。",
+      "for_you": "法国震区住宅用生土隔墙要过抗震试验。若你做土坯或抹面进住宅，可留意这类试验做法和验收要求。",
+      "url_override": "https://www.lemoniteur.fr/vie-du-btp/loire-atlantique-la-terre-crue-prend-racine-a-guerande.Y7PCYVWWANOYBM5HQ5LG3UYWVE.html",
+      "source_read": "full",
+      "body_zh": "Le Moniteur 2026年12月14日刊出报道。盖朗德（Guérande）的 Maison Neuve 生态社区占地30多公顷，规划约800套住房。建筑师 Loïc Daubas 说，这里是法国用生土最有雄心的项目，而且处在集体住宅和地震区这两个要求高的条件下。\n\n生土起于考古发掘。生土匠人 Alison Hilton 告诉开发方 LAD，这里的土可以用来建造，分析证实了这一点，场地土因此被留下。第三期规定每套集体住宅用4 m³生土，每栋独栋用2 m³，并配套生产车间 Fabrique Terre。Terra Domus 项目用了227 m³场地土，做成垛泥、adobe 砖和木骨泥墙。Fabrique Terre 于2025年9月启用，占地263.5 m²，造价60万欧元，租给 Scop L'Aronde 五年。\n\n2026年3月的复盘显示，集体住宅的4 m³目标没有一个地块达到：Habitat 44 为3.75 m³，Cogedim 为2.97 m³，Espacil Accession 为2.14 m³。独栋地块则大幅超过2 m³，最多7.5 m³。障碍包括施工季节性、匠人不足、保险加费、审验机构介入太晚。FCBA 实验室的抗震试验耗资8.7万欧元，验证了一道 adobe 隔墙可用于3级地震区。\n\n第四期约150套住房，生土仍强制使用，但会换一种方式。报道没有给出 adobe 隔墙的厚度、配比或试验细节。",
+      "key_facts": [
+        {
+          "k": "地点",
+          "v": "法国盖朗德 Maison Neuve"
+        },
+        {
+          "k": "第三期要求",
+          "v": "集体住宅每户4 m³，独栋每栋2 m³"
+        },
+        {
+          "k": "集体住宅实际",
+          "v": "最高3.75 m³（Habitat 44）"
+        },
+        {
+          "k": "抗震试验",
+          "v": "FCBA 验证 adobe 隔墙可用于3级地震区"
+        },
+        {
+          "k": "Terra Domus",
+          "v": "用227 m³场地土"
+        },
+        {
+          "k": "生土车间",
+          "v": "Fabrique Terre，263.5 m²，造价60万欧元"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "le projet le plus ambitieux en France en matière d’utilisation de la terre crue",
+          "lang": "fr"
+        }
+      ]
+    },
+    {
+      "id": "3e1365ce21e3",
+      "decision": "pick",
+      "category": "heritage",
+      "scores": {
+        "sig": 8,
+        "nov": 6,
+        "cred": 6,
+        "reson": 9,
+        "act": 3
+      },
+      "score": 69,
+      "title_zh": "甘肃会宁5.8级地震致62人遇难，6380间房屋倒损，农村土房垮塌严重",
+      "summary_zh": "12月14日5时13分，甘肃会宁发生5.8级地震，震源深度10千米。截至当晚，地震致62人遇难（甘肃60人、宁夏2人），甘肃6380间房屋倒损。报道称坍塌倒损的大多是农村自建土房。村民说塌的主要是土房子，砖房情况还可以。",
+      "for_you": "震后舆论集中在老旧土坯房抗震差。做土坯、夯土时要准备回应抗震问题，留意灾后重建和农房改造动向。",
+      "source_read": "full",
+      "merged_ids": [
+        "16c0d0ec335d",
+        "92f20abb36de",
+        "6ac7ff5c9e1b",
+        "297b028ca164",
+        "c1109d20a31c",
+        "3aa4c6f05c21",
+        "cbe60d764903",
+        "4891584cc1e6",
+        "d7c4b5955438",
+        "cb6e18269f88",
+        "091de9e61a4e",
+        "76133f7acf1b",
+        "69f18c0c7c8f",
+        "31ded9c76319"
+      ],
+      "body_zh": "2026年12月14日5时13分，甘肃白银市会宁县发生5.8级地震，震源深度10千米。震中位于会宁县老君坡镇老君村。截至报道时，地震已致62人遇难，其中甘肃60人、宁夏2人；另有121名伤员送医。\n\n报道援引甘肃省应急管理厅此前消息，地震已致甘肃6380间房屋倒损。老君坡镇和平头川镇部分房屋出现墙体裂缝或倒塌，县城建筑物基本尚好。报道称，这次坍塌倒损的大多是农村自建的土房。平头川镇的魏先生说，条件好的村民前几年都换成砖房了，砖房震后情况都还可以，塌的主要都是土房子。平头川镇张咀村的孙先生说，村里房屋主要还是土坯房，现在的土房子基本都有至少20年历史。\n\n报道写道，会宁地处黄土高原丘陵沟壑区，农村住房里土坯墙、夯土墙承重的生土结构占相当比例。这类房子冬暖夏凉、造价低，但抗剪能力弱。2021年3月甘肃省住建厅印发《农村抗震房屋新建与加固技术导则（试行）》，适用于全省抗震设防烈度6至9度地区的一、二层农房，导则里单列了“生土结构”一节。\n\n根据报道引用的会宁县公开信息，2024年会宁农房抗震改造163户，2025年148户，户均补助1.8万至2.4万元；“十四五”期间累计改造1650户、避险搬迁2299户。\n\n同一天的其他报道补充了几点。中国新闻周刊援引一位参与过当地防灾工作的人士说，受损房屋很多是20世纪修建的土坯房，近几年修建的钢筋水泥结构房屋基本没有受损。宁夏西吉县红庄村村民告诉九派新闻，村里两户倒塌房屋均为土坯房。地质专家徐锡伟对北京青年报说，当地部分旧房是黄土夯实的土坯房，抗震性能比较差。这些报道多为媒体和村民说法，尚无官方公布的按结构分类的倒损统计。",
+      "key_facts": [
+        {
+          "k": "发震时间",
+          "v": "2026年12月14日5时13分"
+        },
+        {
+          "k": "震级与深度",
+          "v": "5.8级，震源深度10千米"
+        },
+        {
+          "k": "遇难",
+          "v": "62人（甘肃60人、宁夏2人）"
+        },
+        {
+          "k": "房屋倒损",
+          "v": "甘肃6380间"
+        },
+        {
+          "k": "农房抗震改造",
+          "v": "2024年163户，2025年148户"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "条件好的村民前几年都换成砖房了，砖房在这次地震后情况都还可以，塌的主要都是土房子",
+          "lang": "zh"
+        }
+      ]
+    },
+    {
+      "id": "16c0d0ec335d",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "92f20abb36de",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "6ac7ff5c9e1b",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "297b028ca164",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "c1109d20a31c",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "3aa4c6f05c21",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "cbe60d764903",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "4891584cc1e6",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "d7c4b5955438",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "cb6e18269f88",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "091de9e61a4e",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "76133f7acf1b",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "69f18c0c7c8f",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "31ded9c76319",
+      "decision": "merged",
+      "merged_into": "3e1365ce21e3"
+    },
+    {
+      "id": "46ef9ed02d35",
+      "decision": "pick",
+      "category": "project",
+      "scores": {
+        "sig": 6,
+        "nov": 7,
+        "cred": 8,
+        "reson": 8,
+        "act": 4
+      },
+      "score": 66,
+      "title_zh": "Wallmakers在印度Pala建成蜂巢住宅，穿孔土墙减量63%",
+      "summary_zh": "ArchDaily 12月14日刊出 Wallmakers 在印度 Pala 的 Bee Hive Residence，面积6800平方英尺，2026年建成。场地树木被砍光。建筑师说24 cm厚的土墙比常规材料更凉快，但这里需要更厚的土墙。穿孔浇筑土墙做法减少63%的墙体体积。",
+      "for_you": "用穿孔减少厚土墙的用土量，是夯土或浇筑土应对隔热需求的一种思路。可看能否用于你的墙体做法。",
+      "source_read": "full",
+      "body_zh": "ArchDaily 2026年12月14日刊出印度事务所 Wallmakers 的 Bee Hive Residence。项目位于印度 Pala，类型为住宅，面积6800平方英尺，2026年建成。主持建筑师是 Vinu Daniel 和 Oshin Mariam Varughese。摄影为 Fernando Alda 和 Studio IKSHA。\n\n建筑师提供的说明写道，这块地原有的树在交给业主 Jay 之前，被前任业主全部砍掉，场地完全暴露在外。设计概念围绕气候展开。说明称，虽然24 cm厚的土墙比常规材料更凉快，但这个极度暴露的场地需要更厚的土墙来应对炎热。为了减少用料，他们构思了一种穿孔浇筑土墙做法，可减少63%的体积。\n\n说明没有给出最终墙厚、穿孔的形状和尺寸，也没有给出实测温度或降温数据。ArchDaily 页面的材料标签写的是 Brick。",
+      "key_facts": [
+        {
+          "k": "地点",
+          "v": "印度 Pala"
+        },
+        {
+          "k": "面积",
+          "v": "6800平方英尺"
+        },
+        {
+          "k": "建成",
+          "v": "2026年"
+        },
+        {
+          "k": "做法",
+          "v": "穿孔浇筑土墙，减少63%体积"
+        },
+        {
+          "k": "参照墙厚",
+          "v": "24 cm"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "a perforated poured earth wall technique which takes away 63 % of the volume",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "d68e095fec05",
+      "decision": "brief",
+      "category": "heritage",
+      "scores": {
+        "sig": 4,
+        "nov": 3,
+        "cred": 8,
+        "reson": 5,
+        "act": 2
+      },
+      "score": 46,
+      "title_zh": "伊朗亚兹德大学《土坯建筑保护》获伊朗建筑与城市规划图书奖一等奖",
+      "summary_zh": "亚兹德大学12月14日发布，该校出版社的《土坯建筑保护》获第二届伊朗建筑与城市规划图书奖一等奖。书由 CRAterre 支持，以波斯语和英语出版。",
+      "url_override": "https://yazd.ac.ir/3212-1213-13719",
+      "source_read": "full"
+    },
+    {
+      "id": "158d366d0723",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "图书章节（Birkhäuser《A Healthy Way of Building》，第173–176页，2026-12-28出版）。Crossref无摘要、无开放获取许可，De Gruyter页面返回空内容，只有标题，事实无法确认。"
+    },
+    {
+      "id": "d8eb54c87249",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "非开放获取（Crossref仅有TDM等许可）。Crossref无摘要，ScienceDirect返回403，只有标题，事实无法确认。"
+    },
+    {
+      "id": "3a6d69e17586",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "IEEE会议综述，Crossref许可为IEEE版权，非开放获取。Crossref无摘要，IEEE页面返回空内容，只有标题，事实无法确认。会议标注2026年11月。"
+    },
+    {
+      "id": "eeab12ef3d4c",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "与2026-11-24精选（9080ccee9248）为同一款Rairies Montrieux不烧结生土砖。Le Moniteur 12月14日稿为厂商“Éco-démarche”介绍，Durtal示范、125/260×110×70 mm规格、节能最多90%均已报道，无新事实。"
+    },
+    {
+      "id": "0357170d2595",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "A4高速公路甜菜卡车侧翻事故，“terre crue”只出现在页面推荐链接里，与生土无关。"
+    },
+    {
+      "id": "3ba0173cbb71",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "瑞士Nau文章，原文链接返回404，无存档，只有标题，无法确认是否与生土有关。"
+    },
+    {
+      "id": "b89f5fd24447",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "奥地利纪录片《Atmosphere》2027年2月23日观影活动，主题是土壤与工业化农业，生土建造只在介绍中一句带过，生土只是背景，无实质信息。"
+    }
+  ]
+}
