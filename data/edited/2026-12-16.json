@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-16",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-16T09:19:33+08:00",
+  "lead": "Materials and Structures发表牛粪稳定生土抹面砂浆研究：牛粪掺量0至20%，力学性能在10%时最好，加牛粪不影响砂浆重新利用。阿根廷UNNE本科生评估福莫萨土做稳定土块。俄远东女真城址夯土城墙用石板和石笼加固。",
+  "actions": [
+    "看牛粪稳定泥抹面：摘要称10%掺量力学性能最好，可先做小样对比。",
+    "看阿根廷研究：同一配比试件承载力离散大，说明土料本身影响大，试配前先测土。"
+  ],
+  "items": [
+    {
+      "id": "462ad7f7a286",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 6,
+        "cred": 9,
+        "reson": 9,
+        "act": 5
+      },
+      "score": 68,
+      "title_zh": "论文：牛粪稳定生土抹面砂浆，10%掺量力学性能最好",
+      "summary_zh": "Materials and Structures 12月15日发表研究，在生土抹面砂浆中加0、5%、10%、20%牛粪，并与加10%气硬性石灰对比。摘要称牛粪中的植物纤维和消化产物改善湿热性能、遇水耐久性和力学性能，力学性能在10%时最好。加牛粪不影响砂浆重新利用。",
+      "for_you": "牛粪是传统天然稳定料。摘要称10%掺量力学性能最好，且不影响砂浆回收再用。可留意能否用于泥抹面配方。",
+      "source_read": "abstract",
+      "body_zh": "Materials and Structures 于2026年12月15日发表这篇研究，作者为 Pachamama、Faria、Moraes、Rezende。研究关注生土抹面砂浆。摘要说，生土砂浆适合做室内墙面和顶棚抹灰，吸湿放湿能力强，能被动调节室内湿度，环境影响也低。但用水清洁墙面，或抹面靠近开着的窗户时，有时需要更高的力学性能和耐水能力。\n\n研究比较了不同牛粪掺量：0、5%、10%、20%。牛粪是传统天然材料。对照组是掺10%气硬性石灰的砂浆。研究还评估了掺20%牛粪和掺10%石灰的砂浆，在不加新材料的情况下重新做成新砂浆的可能性。\n\n摘要给出的结论是：牛粪中的植物纤维和消化产物，对湿热性能、遇水耐久性和力学性能都有正面作用。力学性能在牛粪掺量10%时最好。摘要还说，加牛粪不影响生土砂浆的重新利用，这对评估砂浆寿命结束阶段很有利。\n\n以上只来自摘要。各掺量的强度、耐水试验数值，摘要没有给出。",
+      "key_facts": [
+        {
+          "k": "期刊",
+          "v": "Materials and Structures"
+        },
+        {
+          "k": "发表日期",
+          "v": "2026年12月15日"
+        },
+        {
+          "k": "牛粪掺量",
+          "v": "0、5%、10%、20%"
+        },
+        {
+          "k": "对比",
+          "v": "掺10%气硬性石灰"
+        },
+        {
+          "k": "力学最优掺量",
+          "v": "牛粪10%（摘要）"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "The CM addition does not jeopardize the reusability of the earth mortar",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "a83a52cf42bb",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 3,
+        "nov": 4,
+        "cred": 6,
+        "reson": 8,
+        "act": 3
+      },
+      "score": 44,
+      "title_zh": "阿根廷UNNE本科生评估福莫萨土做稳定土块",
+      "summary_zh": "Diario Época 12月15日报道，UNNE建筑系学生用福莫萨省 Clorinda 两层土做稳定土块。试件受压承载力在1.7至6.6 kN之间，离散大。表层土表现更均匀。研究暂不定配比。",
+      "url_override": "https://www.diarioepoca.com/1397717-evaluan-bloques-de-tierra-estabilizada-para-mejorar-su-rendimiento-en-construccion",
+      "source_read": "full"
+    },
+    {
+      "id": "0ea04cae820d",
+      "decision": "brief",
+      "category": "heritage",
+      "scores": {
+        "sig": 3,
+        "nov": 6,
+        "cred": 6,
+        "reson": 5,
+        "act": 2
+      },
+      "score": 45,
+      "title_zh": "俄远东女真城址夯土城墙用石板和石笼加固",
+      "summary_zh": "HeritageDaily 12月15日报道，俄滨海边疆区Smolyaninovskoye城址属东夏。城墙下部用黏土和小石，上部夯土。外侧用石板垂直插入墙体加固，高达3米。研究还首次在此认出石笼结构。",
+      "url_override": "https://www.heritagedaily.com/2026/12/jurchen-fortress-reveals-unusual-defences-developed-against-the-mongols/160390",
+      "source_read": "full"
+    },
+    {
+      "id": "2b670b2a212f",
+      "decision": "brief",
+      "category": "project",
+      "scores": {
+        "sig": 3,
+        "nov": 4,
+        "cred": 6,
+        "reson": 6,
+        "act": 2
+      },
+      "score": 42,
+      "title_zh": "巴格达国际展览馆概念方案用黏土草墙承重",
+      "summary_zh": "谷德设计网12月15日刊出毕斯特建筑的巴格达国际展览馆方案，获2024年德万建筑奖。方案用黏土和草配比做成的黏土墙作主承重结构，辅以部分立柱，支撑倾斜屋面。项目为概念方案。",
+      "url_override": "https://www.gooood.cn/the-cliff-slit-baghdad-international-pavilion-by-beats-architects.htm",
+      "source_read": "full"
+    },
+    {
+      "id": "d49e95fcfdc4",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "会宁地震后续报道，村民称土坯房倒塌。同一事件已在2026-12-15精选（3e1365ce21e3），无新的生土事实。"
+    },
+    {
+      "id": "df1c16835eb5",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "会宁地震后续报道，土坯房倒塌、救灾物资。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "46419cb57e18",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "Sixth Tone 报道会宁地震救援，同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "83a9eb3054c9",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "会宁震后粮食被埋，救援安置报道。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "7aee84156ca8",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "会宁震后雪中救援报道。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "60e4a3f4c75b",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "会宁震后评论，谈土坯房倒塌。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "e1e6906c2b20",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "凤凰卫视谢家岔村现场，土坯房坍塌、砖房开裂。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "55fd46a3011f",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "禁闻网评论会宁地震与土坯房，同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "e0476b1502d6",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "联合日报报道会宁地震土坯房倒塌，同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "e9474e9732ac",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "南方周末会宁地震报道转载，同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "8683f667d5f9",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "香港01评论会宁地震，称倒塌多为无抗震措施的砖瓦房和土坯房。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "47a0ed93eb22",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "会宁震后救援与重建并进报道，同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "c8d1e1025cb6",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "中青报报道宁夏西吉红庄村震后转移与危房拆除，称拆除的主要是土坯房。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "8a52f474f12e",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "人民报评论会宁地震土坯房倒塌，同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "33ebdaf6fbd6",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "会宁地震亲历者收到手机预警并躲进卫生间，讲地震预警，与生土无关。"
+    },
+    {
+      "id": "1987f7bb9955",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "法语园艺稿，讲冬季植物小飞虫，terreau 指盆栽土，与生土建筑无关。"
+    },
+    {
+      "id": "932b5b9e2bc8",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "小米汽车冬季续航测试，与生土无关。"
+    },
+    {
+      "id": "5e56d6a20a82",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "《只有河南·戏剧幻城》多剧场沉浸演艺运营分析，夯土墙只作为空间叙事背景提到，生土只是背景，无实质信息。"
+    }
+  ]
+}
