@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-17",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-17T09:22:38+08:00",
+  "lead": "菲律宾德拉萨大学研究把废聚酯织物水平夹进掺水泥压土砖：砂基砖夹两层时抗压从3.974 MPa升到11.041 MPa，跌落质量损失减半。CNRS社会学家Pruvost在Mediapart撰文呼吁推广生土建造。会宁地震后续报道多为重复。",
+  "actions": [
+    "看聚酯织物夹层：砂基砖两层最好，四层反而下降；试验砖掺了10%水泥。",
+    "会宁震后仍未见官方按结构分类统计或重建政策，继续留意。"
+  ],
+  "items": [
+    {
+      "id": "79047b15a845",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 5,
+        "nov": 6,
+        "cred": 7,
+        "reson": 8,
+        "act": 5
+      },
+      "score": 60,
+      "title_zh": "论文：废聚酯织物夹层加固压土砖，砂基两层抗压11.041 MPa",
+      "summary_zh": "已读全文。菲律宾德拉萨大学在掺10%水泥的压土砖中水平夹入服装余料聚酯平纹布。砂基砖夹两层时平均抗压11.041 MPa，无加固为3.974 MPa；砾石基砖三层最高，9.721 MPa。0.9米跌落试验中，夹两层使砂基砖质量损失从17.49%降到9.00%。",
+      "for_you": "织物夹层能提高压土砖抗压和抗跌落，但层数过多会下降。注意试验砖掺了10%水泥，且压测方法是改编的。",
+      "source_read": "full",
+      "body_zh": "Journal of Green Construction Technology 2026年12月16日刊出这篇研究，作者来自菲律宾德拉萨大学（De La Salle University）。研究把服装厂余料的聚酯平纹布水平夹进压土砖（CEB），看抗压强度和跌落耐久性怎么变。织物厚1毫米。论文为CC BY开放获取，已读全文。\n\n砖的尺寸为294×104×100毫米。配料掺普通硅酸盐水泥，用量为干土重的10%，另加Ultisol土作粘结料。砂基配比为建筑砂3.850千克、Ultisol 1.050千克、水泥0.500千克；砾石基配比为砂3.320千克、碎砾石0.5千克，Ultisol和水泥用量不变。织物夹两到四层，每铺一层压实一次。砖在空气中养护28天。\n\n砂基无加固砖平均抗压3.974 MPa，夹两层升到11.041 MPa，三层9.649 MPa，四层9.227 MPa。砾石基无加固为4.811 MPa，两层7.355 MPa，三层9.721 MPa，四层降到6.937 MPa。论文按菲律宾PNS 16和DPWH的参照值判断：非承重4.14 MPa，承重6.90 MPa。六种加固组合都达到承重参照值。\n\n跌落试验从0.9米高把砖平放落下。砂基无加固砖平均质量损失17.49%，夹两层为9.00%。砾石基无加固为19.34%，夹两层为11.00%。\n\n论文写明几处局限。抗压测试是把针对50毫米砂浆立方体的ASTM C109改编用于这些砖，与外部基准的比较只能看作相对评价。两种配方的砂、砾石用量都不同，不能单独归因于骨料种类。砂基两层组标准差为3.401 MPa。论文未做耐水试验。",
+      "key_facts": [
+        {
+          "k": "期刊",
+          "v": "Journal of Green Construction Technology"
+        },
+        {
+          "k": "发表日期",
+          "v": "2026年12月16日"
+        },
+        {
+          "k": "水泥掺量",
+          "v": "干土重的10%"
+        },
+        {
+          "k": "砂基两层抗压",
+          "v": "11.041 MPa（无加固3.974 MPa）"
+        },
+        {
+          "k": "砾石基三层抗压",
+          "v": "9.721 MPa（无加固4.811 MPa）"
+        },
+        {
+          "k": "跌落质量损失",
+          "v": "砂基两层9.00%（无加固17.49%）"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "the optimal ratio of reinforcement depends on the soil matrix",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "5145d98960e1",
+      "decision": "brief",
+      "category": "market",
+      "scores": {
+        "sig": 4,
+        "nov": 4,
+        "cred": 6,
+        "reson": 8,
+        "act": 3
+      },
+      "score": 55,
+      "title_zh": "社会学家Geneviève Pruvost撰文呼吁推广生土建造",
+      "summary_zh": "Mediapart博客12月16日刊出CNRS社会学家Pruvost的评论。她主张用生土应对高温，称法国本土和海外领地90%的土壤含足够黏土，至少可用一种生土工艺。她反对在生土中掺5%到10%水泥。",
+      "url_override": "https://blogs.mediapart.fr/genevieve-pruvost/blog/161226/et-si-transpirait-autrement-sous-les-paves-la-terre-crue",
+      "source_read": "full"
+    },
+    {
+      "id": "d28de8abb59f",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "Springer书章《The Ancient City of Liangzhu and Chinese Civilization》第3章，第49–122页，2026年8月2日上线。Crossref许可为Springer文本挖掘条款，非开放获取；Crossref无摘要，Springer页面返回验证页，只有标题，事实无法确认。"
+    },
+    {
+      "id": "4c212cf413b0",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Materials论文，研究废大理石粉部分替代黏土的烧结黏土砖及砌体性能，属烧结砖，与生土无关。"
+    },
+    {
+      "id": "7a5cacd8aa1f",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "网易视频，账号“段子搞笑站”。页面只有标题，没有正文或简介，内容无法确认。"
+    },
+    {
+      "id": "b93f229fa141",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "凤凰网视频，会宁受灾村庄土坯房坍塌、砖房开裂，12月15日发布。同一事件已在2026-12-15精选（3e1365ce21e3），无新的生土事实。"
+    },
+    {
+      "id": "80b36766ec33",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "深圳及南方天气降雨报道，与生土无关。"
+    },
+    {
+      "id": "fb91f6e06f5f",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "网易视频，会宁地震与留守老人土坯房。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "7ee1e5c68ea6",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "ArchDaily 12月16日刊出绩溪上村徽派乡村建筑改造，土墙只在介绍原有房屋时一句带过，材料列为木、混凝土、砖。生土只是背景，无实质信息。"
+    },
+    {
+      "id": "78d62d1bc02e",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "凤凰卫视谢家岔村现场报道，土坯房损毁、御寒物资和活动板房到位。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "6f27d85bd22d",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "MNewsTV会宁地震土坯房倒塌视频报道，原文页面打不开。标题显示为同一事件，已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "9f611cc5c0d4",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "谷德设计网慢珊瑚设计事务所访谈，夯土只在下山头村文旅项目选材中一句提到。生土只是背景，无实质信息。"
+    },
+    {
+      "id": "1612ab3a87e9",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "越南Y Tý旅游节目介绍，哈尼族传统夯土房只作为地方特色背景出现，生土只是背景，无实质信息。"
+    },
+    {
+      "id": "54317cefaad4",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Red Historia夏朝与二里头历史科普，夯土宫殿和夯土城墙只是考古背景，无新的生土材料或工艺信息。"
+    },
+    {
+      "id": "153c244f1485",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "越南Y Tý旅游节目介绍（法语版），夯土房只作为地方特色背景出现，生土只是背景，无实质信息。"
+    },
+    {
+      "id": "ee152069f8e0",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "联合早报转述港媒评论会宁地震伤亡与土坯房。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "61f69d4bab92",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "Architectural Digest India的AD PRO Directory事务所介绍页，介绍哥印拜陀Bhutha Earthen Architecture，属目录页，无具体项目数据或工艺信息。"
+    },
+    {
+      "id": "cc1306a1cc27",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Haute Living报道Alexander McQueen伦敦Old Bond Street旗舰店开业，与生土无关。"
+    },
+    {
+      "id": "5b2c7a18cf18",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Drapers报道Alexander McQueen旗舰店开业，店内材料列有clay plaster一句，属奢侈品零售新闻，生土只是背景，无实质信息。"
+    },
+    {
+      "id": "ebcbedcea134",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "Metalocus 12月16日介绍Studio DERA伦敦Hadley Road CobBauge社区中心。同一项目已在2026-12-13精选（373ab6972450），无新的生土事实。"
+    },
+    {
+      "id": "1ce9a349e07a",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "YouTube频道Redefine & Design Rammed Earth发布82秒纪录片预告片，简介为空，属品牌花絮，无实质信息。"
+    },
+    {
+      "id": "044ddc6edb73",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Divisare介绍都灵中央公共图书馆改造（Nervi馆），与生土无关。"
+    },
+    {
+      "id": "f48580e30944",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "新唐人会宁地震土坯房倒塌视频报道。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "c3a0872ad995",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "禁闻网12月16日新闻节目，其中一段讲会宁地震土坯房倒塌。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "47ee0db7c5ec",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "博谈网转载新唐人评论，会宁地震土坯房成片倒塌。同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "febd5cac7422",
+      "decision": "drop",
+      "drop_reason": "low_score",
+      "category": "market",
+      "scores": {
+        "sig": 2,
+        "nov": 1,
+        "cred": 6,
+        "reson": 6,
+        "act": 1
+      },
+      "score": 38,
+      "note": "realestate.com.au报道吉朗Barrabool一座30多年前建的夯土农宅以近267万澳元售出。只是房产成交新闻，没有新的工艺或材料信息。",
+      "url_override": "https://www.realestate.com.au/news/geelong-rammed-earth-farm-house-with-panoramic-views-snapped-up/"
+    }
+  ]
+}
