@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-18",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-18T09:12:34+08:00",
+  "lead": "今日无精选，收4条简讯：法国卢瓦尔-谢尔省1300万欧元中学改扩建奠基，采用生土砖与秸秆大麻；阿根廷Barrobots测试约100小时打印生土穹顶的3D打印机；另收两篇压土砖湿热模拟及链霉菌加固土坯砖论文。",
+  "actions": [
+    "浏览器补读E3S压土砖湿热论文全文（10.1051/e3sconf/202676700122）",
+    "关注法国巴尔扎克中学后续施工信息，留意公建生土砖规格与用量。"
+  ],
+  "items": [
+    {
+      "id": "b82f1fa0c9a3",
+      "decision": "brief",
+      "category": "project",
+      "scores": {
+        "sig": 7,
+        "nov": 5,
+        "cred": 8,
+        "reson": 7,
+        "act": 5
+      },
+      "score": 63,
+      "title_zh": "法国卢瓦尔-谢尔省巴尔扎克中学奠基，采用生土砖与秸秆大麻",
+      "summary_zh": "12月15日，法国卢瓦尔-谢尔省圣阿芒-隆普雷的巴尔扎克中学改扩建奠基。项目总投资近1300万欧元，含2000平方米新楼、容纳300人，采用生土砖、秸秆和大麻等建材，预计2029年投用。",
+      "url_override": "https://www.departement41.fr/au-quotidien/education-et-jeunesse/infrastructure-et-grands-projets/restructuration-du-college-de-saint-amand-longpre-un-projet-ambitieux-et-durable/",
+      "source_read": "full"
+    },
+    {
+      "id": "23a2393f9e3f",
+      "decision": "brief",
+      "category": "technique",
+      "scores": {
+        "sig": 6,
+        "nov": 7,
+        "cred": 6,
+        "reson": 7,
+        "act": 5
+      },
+      "score": 60,
+      "title_zh": "阿根廷Barrobots团队研发生土3D打印机，约100小时印穹顶",
+      "summary_zh": "阿根廷科尔多瓦Barrobots团队研发现高约4米的数控生土3D打印机，用黏土、砂、秸秆和马粪混合打印带中空隔热腔的穹顶，净耗时约100小时，门窗切下的泥料可回用。目前仍处研发测试期。",
+      "url_override": "https://tn.com.ar/sociedad/2026/12/17/creo-una-impresora-3d-en-cordoba-que-construye-casas-de-barro-con-paja-arcilla-y-desechos-de-caballo-en-menos-de-100-horas/",
+      "source_read": "full"
+    },
+    {
+      "id": "90e7143c35a8",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 5,
+        "nov": 7,
+        "cred": 6,
+        "reson": 7,
+        "act": 3
+      },
+      "score": 58,
+      "title_zh": "论文：印度团队用链霉菌KRA01诱导碳酸钙沉积加固土坯砖",
+      "summary_zh": "印度喀拉拉邦研究团队从白蚁相关土壤分离出产碳酸钙链霉菌Streptomyces sp. KRA01，优化培养后用于土坯砖生物稳定。摘要称处理砖吸水率下降、抗压性能提高，未披露具体实测值。",
+      "source_read": "abstract"
+    },
+    {
+      "id": "b719fda90ff3",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 5,
+        "nov": 5,
+        "cred": 7,
+        "reson": 8,
+        "act": 4
+      },
+      "score": 56,
+      "title_zh": "论文：压土砖双气候箱湿热循环试验与数值模拟吻合良好",
+      "summary_zh": "法国研究团队在E3S Web of Conferences发表开放获取论文，在双气候装置中对压土砖两侧施加温湿度循环，并以实测湿热参数建模验证，试验与模拟结果吻合良好（全文待浏览器补读）。",
+      "source_read": "abstract"
+    },
+    {
+      "id": "79de31dd4c07",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "德国生土品牌conluto在YouTube发布的品牌宣传视频（Warum conluto Lehm?），简介为空，属品牌宣传花絮，无具体产品参数或新品信息。"
+    },
+    {
+      "id": "af604e4419c7",
+      "decision": "drop",
+      "drop_reason": "unverified",
+      "note": "Elsevier闭源期刊International Communications in Heat and Mass Transfer新上线论文（膨润土-石灰稳定压土砖的多尺度表征），Crossref、OpenAlex及ScienceDirect均未返回摘要或全文，仅有标题无法核实具体实验数据。"
+    },
+    {
+      "id": "052aca803982",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "越南Y Tý旅游收入目标报道（西语版），与昨日已丢弃的法语版同类，生土只是背景，无实质信息。"
+    },
+    {
+      "id": "4230e74a155e",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "新唐人评论甘肃会宁地震与土坯房倒塌，同一地震事件已在2026-12-15精选，无新的生土技术或官方统计事实。"
+    },
+    {
+      "id": "e27082ad3d35",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "YouTube Shorts短视频（Why not? #RammedEarth），属品牌花絮，无实质信息。"
+    },
+    {
+      "id": "6a54b07f249a",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Alexander McQueen伦敦新旗舰店开业报道，与昨日已丢弃的同类报道一致，属奢侈品零售新闻，与生土无关。"
+    },
+    {
+      "id": "52f1e8d36625",
+      "decision": "drop",
+      "drop_reason": "old",
+      "note": "法国Demotivateur转述澳大利亚塔斯马尼亚Cygnet Earthship自建房旧闻，原报道为2025年10月ABC News及Grand Designs Australia节目，早于30天。"
+    },
+    {
+      "id": "53e727ed6585",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "新浪微博转述甘肃会宁地震后关于土坯房的网络讨论，同一事件已在2026-12-15精选，无新的生土事实。"
+    },
+    {
+      "id": "0eacc9cd2189",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "联合国新闻关于刚果（金）埃博拉疫情的报道，与生土建筑无关。"
+    }
+  ]
+}

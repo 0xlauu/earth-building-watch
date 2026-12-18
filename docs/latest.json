@@ -1,35 +1,36 @@
 {
- "date": "2026-12-17",
- "lead": "菲律宾德拉萨大学研究把废聚酯织物水平夹进掺水泥压土砖：砂基砖夹两层时抗压从3.974 MPa升到11.041 MPa，跌落质量损失减半。CNRS社会学家Pruvost在Mediapart撰文呼吁推广生土建造。会宁地震后续报道多为重复。",
+ "date": "2026-12-18",
+ "lead": "今日无精选，收4条简讯：法国卢瓦尔-谢尔省1300万欧元中学改扩建奠基，采用生土砖与秸秆大麻；阿根廷Barrobots测试约100小时打印生土穹顶的3D打印机；另收两篇压土砖湿热模拟及链霉菌加固土坯砖论文。",
  "actions": [
-  "看聚酯织物夹层：砂基砖两层最好，四层反而下降；试验砖掺了10%水泥。",
-  "会宁震后仍未见官方按结构分类统计或重建政策，继续留意。"
+  "浏览器补读E3S压土砖湿热论文全文（10.1051/e3sconf/202676700122）",
+  "关注法国巴尔扎克中学后续施工信息，留意公建生土砖规格与用量。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-17.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-18.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W51.html",
  "counts": {
-  "pick": 1,
-  "brief": 1,
-  "drop": 24,
+  "pick": 0,
+  "brief": 4,
+  "drop": 9,
   "merged": 0
  },
- "picks": [
-  {
-   "title": "论文：废聚酯织物夹层加固压土砖，砂基两层抗压11.041 MPa",
-   "category": "研究论文",
-   "score": 60,
-   "for_you": "织物夹层能提高压土砖抗压和抗跌落，但层数过多会下降。注意试验砖掺了10%水泥，且压测方法是改编的。",
-   "body_zh": "Journal of Green Construction Technology 2026年12月16日刊出这篇研究，作者来自菲律宾德拉萨大学（De La Salle University）。研究把服装厂余料的聚酯平纹布水平夹进压土砖（CEB），看抗压强度和跌落耐久性怎么变。织物厚1毫米。论文为CC BY开放获取，已读全文。\n\n砖的尺寸为294×104×100毫米。配料掺普通硅酸盐水泥，用量为干土重的10%，另加Ultisol土作粘结料。砂基配比为建筑砂3.850千克、Ultisol 1.050千克、水泥0.500千克；砾石基配比为砂3.320千克、碎砾石0.5千克，Ultisol和水泥用量不变。织物夹两到四层，每铺一层压实一次。砖在空气中养护28天。\n\n砂基无加固砖平均抗压3.974 MPa，夹两层升到11.041 MPa，三层9.649 MPa，四层9.227 MPa。砾石基无加固为4.811 MPa，两层7.355 MPa，三层9.721 MPa，四层降到6.937 MPa。论文按菲律宾PNS 16和DPWH的参照值判断：非承重4.14 MPa，承重6.90 MPa。六种加固组合都达到承重参照值。\n\n跌落试验从0.9米高把砖平放落下。砂基无加固砖平均质量损失17.49%，夹两层为9.00%。砾石基无加固为19.34%，夹两层为11.00%。\n\n论文写明几处局限。抗压测试是把针对50毫米砂浆立方体的ASTM C109改编用于这些砖，与外部基准的比较只能看作相对评价。两种配方的砂、砾石用量都不同，不能单独归因于骨料种类。砂基两层组标准差为3.401 MPa。论文未做耐水试验。",
-   "source_read": "full",
-   "url": "https://doi.org/10.66000/2819-828x.2026.02.10",
-   "source": "Journal of Green Construction Technology"
-  }
- ],
+ "picks": [],
  "briefs": [
   {
-   "title": "社会学家Geneviève Pruvost撰文呼吁推广生土建造",
-   "url": "https://blogs.mediapart.fr/genevieve-pruvost/blog/161226/et-si-transpirait-autrement-sous-les-paves-la-terre-crue"
+   "title": "法国卢瓦尔-谢尔省巴尔扎克中学奠基，采用生土砖与秸秆大麻",
+   "url": "https://www.departement41.fr/au-quotidien/education-et-jeunesse/infrastructure-et-grands-projets/restructuration-du-college-de-saint-amand-longpre-un-projet-ambitieux-et-durable/"
+  },
+  {
+   "title": "阿根廷Barrobots团队研发生土3D打印机，约100小时印穹顶",
+   "url": "https://tn.com.ar/sociedad/2026/12/17/creo-una-impresora-3d-en-cordoba-que-construye-casas-de-barro-con-paja-arcilla-y-desechos-de-caballo-en-menos-de-100-horas/"
+  },
+  {
+   "title": "论文：印度团队用链霉菌KRA01诱导碳酸钙沉积加固土坯砖",
+   "url": "https://doi.org/10.1134/s0036024426702444"
+  },
+  {
+   "title": "论文：压土砖双气候箱湿热循环试验与数值模拟吻合良好",
+   "url": "https://doi.org/10.1051/e3sconf/202676700122"
   }
  ]
 }
