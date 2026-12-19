@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-19",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-19T09:10:00+08:00",
+  "lead": "今日无精选，收1条简讯：Intelligent Living对比夯土、土袋、垛泥与土坯四类体系的气候适配及美国规范路径。其余6条因旧闻、重复或无关丢弃。",
+  "actions": [
+    "可参考文中美国生土规范索引（2024 IRC Appendix BK、NMAC 14.7.4）。"
+  ],
+  "items": [
+    {
+      "id": "c7e000be59ff",
+      "decision": "brief",
+      "category": "technique",
+      "scores": {
+        "sig": 3,
+        "nov": 3,
+        "cred": 5,
+        "reson": 7,
+        "act": 5
+      },
+      "score": 48,
+      "title_zh": "四类生土体系对比：气候适配、热惰性与美国规范路径",
+      "summary_zh": "Intelligent Living 12月18日对比夯土、土袋、垛泥和土坯，梳理美国规范路径（2024 IRC Appendix BK、NMAC 14.7.4），强调热惰性不等于保温。",
+      "url_override": "https://www.intelligentliving.co/earthen-homes-real-life-compared/",
+      "source_read": "full"
+    },
+    {
+      "id": "e7600e58a3e7",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "财新报道12月14日甘肃会宁5.8级地震与土坯房倒塌（付费墙仅见导语），同一事件已在2026-12-15精选，无新的官方按结构统计或重建政策。"
+    },
+    {
+      "id": "4422b7ef872c",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "乌有之乡评论12月14日会宁地震与农村贫困、土坯房倒塌，同一事件已在2026-12-15精选，无新的生土技术或政策事实。"
+    },
+    {
+      "id": "1f91aa0ebdbc",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "越南腰果园土坟发现四名阵亡士兵遗骸，terre crue指土坟而非生土建筑。"
+    },
+    {
+      "id": "4586bf33af1f",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "本次新入围的RIBA年度住宅奖决赛作品Clay Rise为手工烧结砖、粘土瓦与木结构，非生土；文中顺带提及的Tuckey夯土宅已在2026-12-03精选报道。"
+    },
+    {
+      "id": "87b082d03af3",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "越南旅游业可持续发展综述，仅两三句提及宣光省倮倮寨传统夯土屋扩建与仿造现象；生土只是背景，无实质信息。"
+    },
+    {
+      "id": "e30b943e78ee",
+      "decision": "drop",
+      "drop_reason": "old",
+      "note": "印度奥兰加巴德两人用塑料瓶与泥土牛粪建Wawar屋的旧闻，The Better India首报于2023年2月，El Cronista翻炒。"
+    }
+  ]
+}
