@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-20",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-20T09:08:14+08:00",
+  "lead": "今日待审5条全部丢弃，无新入选内容。",
+  "actions": [],
+  "items": [
+    {
+      "id": "9f7f0cfd1e9d",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "人民报评论12月14日甘肃会宁地震灾后救助与舆情，同一事件已在2026-12-15精选（3e1365ce21e3），无新的生土技术、标准或官方统计事实。"
+    },
+    {
+      "id": "813ee5054b9a",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "法国生态期刊Terrestres刊登的Alessandro Pignocchi政治寓言漫画，讲2027年农地自治虚构故事，与生土建筑或材料无关。"
+    },
+    {
+      "id": "2e3dc60e1382",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "Artsy画廊艺术品销售页（艺术家Yumiko Yoneda作品Fullness），与生土建筑或材料无关。"
+    },
+    {
+      "id": "47866f526f51",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "水瓶纪元深度报道12月14日甘肃会宁5.8级地震谢家岔村土坯房倒塌与农村危改补贴缺口，同一地震事件已在2026-12-15精选（3e1365ce21e3），无新的生土技术、抗震规范或震后重建新政。"
+    },
+    {
+      "id": "36c55e4356f5",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "YouTube Shorts（#ebook 推广短视频），按规则丢弃。"
+    }
+  ]
+}
