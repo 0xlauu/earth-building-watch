@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-21",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-21T09:20:00+08:00",
+  "lead": "今日精选2篇开放获取论文，简讯2条。伊朗伊斯法罕大学对比7类波斯夯土拱的静力与抗震表现；高昌故城用多光谱无人机配YOLO识别土遗址裂缝。另收法国布列塔尼日式生土抹面翻新案例，及2027年里昂生土与木构学术圆桌征稿。",
+  "actions": [
+    "夯土拱设计可参考伊斯法罕大学结论：静力承载选尖拱，抗震优先低矢高四心拱。",
+    "2027年里昂生土与木构学术圆桌2027年2月15日截稿，可留意同期建筑工艺交流。",
+    "参考法国农舍石墙翻新构造：石灰砂找平、大麻砖内衬再做日式生土抹面。"
+  ],
+  "items": [
+    {
+      "id": "a654224dc0e0",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 6,
+        "cred": 8,
+        "reson": 7,
+        "act": 6
+      },
+      "score": 65,
+      "title_zh": "论文：波斯夯土拱几何优化与抗震研究，尖拱抗压最强、四心拱更抗震",
+      "summary_zh": "伊朗伊斯法罕大学在《Sustainable Structures》发表研究，结合1:4半圆夯土拱试验与21组2米跨有限元模型，对比7类波斯夯土拱在静载、沉降、转动与0.25 g地震下的表现。尖拱静载破坏荷载最高达29.1 kN/m，普通四心拱抗震最好。",
+      "for_you": "做夯土拱或穹顶时，静力承载看高矢高尖拱，地震区优先选曲率平缓的四心拱，增厚会加大地震惯性力。",
+      "source_read": "full",
+      "body_zh": "伊朗伊斯法罕大学土木工程系Mehrdad Hejazi与Mohammadhosein Mardani在《Sustainable Structures》发表开放获取论文，系统分析7类传统波斯夯土拱（半圆拱，及降、常、升三类尖拱与四心拱）的静力与抗震性能。\n\n研究取现场2米深原土过8目筛，按13%最优含水率夯实、32℃养护30天，实测干密度2000 kg/m³、抗压强度1.76 MPa、劈裂抗拉0.178 MPa、弹性模量128.26 MPa。团队先做1:4缩尺半圆拱（跨度0.52 m、厚0.10 m）跨中加载试验，标定ANSYS的Drucker-Prager非线性模型，再建立21组2米跨、宽0.366米、厚跨比0.122至0.244的数值模型，施加跨中与四分点线荷载、支座沉降转动及3条调幅至PGA约0.25 g的地震波。\n\n结果显示，几何形状主导破坏机制：尖拱矢高大、轴力传递顺畅，跨中破坏荷载最高达29.1 kN/m；半圆拱刚度低、易脆性破坏；普通四心拱曲率连续，地震下表现最佳，而尖拱更易提前破坏。增大厚跨比能提高承载力，但会降低支座转动适应能力并放大地震惯性质量。作者也指出，1:4试验未满足严格相似律、仅作定性标定，地震波未做反应谱匹配，结果适合相对排序而非直接规范验算。",
+      "key_facts": [
+        {
+          "k": "期刊与作者",
+          "v": "Sustainable Structures / 伊斯法罕大学"
+        },
+        {
+          "k": "夯土实测强度",
+          "v": "抗压1.76 MPa，抗拉0.178 MPa"
+        },
+        {
+          "k": "含水率与密度",
+          "v": "最优含水率13%，密度2000 kg/m³"
+        },
+        {
+          "k": "数值模型规模",
+          "v": "21组（7类拱形×3种厚跨比0.122–0.244）"
+        },
+        {
+          "k": "最高破坏荷载",
+          "v": "尖拱29.1 kN/m（跨度2 m）"
+        },
+        {
+          "k": "地震输入",
+          "v": "3条PEER实测波，调幅至PGA≈0.25 g"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "pointed arches, with their increased rise, optimise axial force distribution",
+          "lang": "en"
+        },
+        {
+          "text": "Ordinary four-centred arches exhibited the best seismic resistance",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "fc7e1d1fc493",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 6,
+        "cred": 9,
+        "reson": 5,
+        "act": 5
+      },
+      "score": 64,
+      "title_zh": "论文：多光谱无人机配YOLO模型识别高昌故城夯土遗址裂缝",
+      "summary_zh": "吐鲁番学研究院与武汉大学团队在《npj Heritage Science》发表开放获取论文，以新疆高昌故城约198公顷夯土遗址为样本，结合多光谱无人机正射影像与改进YOLOv8模型识别裂缝，六通道验证集mAP@50最高达0.708。",
+      "for_you": "非接触式多光谱航拍加轻量化AI可用于大面积夯土建筑定期巡检，提早定位开裂集中区。",
+      "source_read": "full",
+      "body_zh": "吐鲁番博物馆学研究院、吐鲁番学研究院与武汉大学遥感信息工程学院等团队在《npj Heritage Science》发表研究，提出面向大型土遗址的非接触式裂缝识别框架，并在新疆吐鲁番世界遗产高昌故城（约198公顷，主体为夯土建筑）开展实测验证。\n\n团队对比了5个多光谱波段组成的10种三波段组合（基于YOLO11五折交叉验证）：绿-红-红边组合F1最高（0.625），RGB的精确率（0.718）和mAP@50（0.647）最高，绿-红边-近红外召回率最高（0.575）。随后加入土壤调节植被指数（SAVI）构建六通道数据集，并设计两种改进模型：侧重计算效率的早期融合YOLOv8-EF，以及强化细小裂缝特征的小目标优化YOLOv8-ST。在验证集上YOLOv8-MF的mAP@50达0.708、F1达0.674；在独立测试集上，YOLOv8-ST的mAP@50最高（0.658），YOLOv8-EF的召回率（0.646）和F1（0.644）最高。\n\n作者建议分级巡检：先用YOLOv8-EF做大范围快速筛查，再用YOLOv8-ST对高风险区识别微细裂缝，并通过多模型融合生成全域裂缝分布图。研究也指出，目前仍依赖人工标注，且二维正射影像难覆盖立面与三维微裂隙，后续可结合三维激光扫描或热红外数据补齐。",
+      "key_facts": [
+        {
+          "k": "研究对象",
+          "v": "新疆高昌故城（约198公顷夯土遗址）"
+        },
+        {
+          "k": "期刊与日期",
+          "v": "npj Heritage Science，2026-12-20"
+        },
+        {
+          "k": "最优三波段F1",
+          "v": "绿-红-红边组合，F1=0.625"
+        },
+        {
+          "k": "六通道验证最优",
+          "v": "YOLOv8-MF，mAP@50=0.708，F1=0.674"
+        },
+        {
+          "k": "测试集表现",
+          "v": "YOLOv8-ST mAP@50=0.658；EF F1=0.644"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Multi-model fusion, combining complementary detections from all models",
+          "lang": "en"
+        },
+        {
+          "text": "highest mAP50 reaching 0.708",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "84757a84e728",
+      "decision": "brief",
+      "category": "technique",
+      "scores": {
+        "sig": 4,
+        "nov": 5,
+        "cred": 6,
+        "reson": 8,
+        "act": 6
+      },
+      "score": 60,
+      "title_zh": "法国布列塔尼匠人用日式技法与工具在农舍翻新中施工生土抹面",
+      "summary_zh": "《Ouest-France》报道，留日匠人Gurvan Maillard在法国布列塔尼农舍翻新中施工生土抹面：老石墙先抹石灰砂、衬10 cm大麻砖灌液态大麻、做亚麻屑石灰底灰，最后上生土面层。",
+      "url_override": "https://www.ouest-france.fr/bretagne/breteil-35160/des-travaux-penses-pour-plusieurs-generations-forme-au-japon-cet-artisan-breton-utilise-de-la-terre-crue-comme-enduit-ccaec376-e8ff-11f1-b706-1d273d1ab155",
+      "source_read": "full",
+      "merged_ids": [
+        "d09a7c3121c3"
+      ]
+    },
+    {
+      "id": "cccd680fbc29",
+      "decision": "brief",
+      "category": "event",
+      "scores": {
+        "sig": 5,
+        "nov": 5,
+        "cred": 8,
+        "reson": 5,
+        "act": 6
+      },
+      "score": 59,
+      "title_zh": "法国Inrap与CNRS发2027年里昂生土与木构圆桌征稿",
+      "summary_zh": "法国国家预防性考古研究所（Inrap）与CNRS将于2027年9月15–17日在里昂举办生土与木构建筑圆桌会议，首次把生土与木构及土-木复合建造并置讨论，覆盖欧亚非，投稿截止2027年2月15日。",
+      "url_override": "https://www.inrap.fr/fringe-raw-earth-and-timber-architecture-exploring-technical-chronological-21065",
+      "source_read": "full"
+    },
+    {
+      "id": "d09a7c3121c3",
+      "decision": "merged",
+      "merged_into": "84757a84e728"
+    },
+    {
+      "id": "4cdbacc0527f",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "卡塔尔国庆手织旗帜公益活动视频，与生土建筑无关"
+    },
+    {
+      "id": "7c286377234e",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "越南嘉莱省发掘阵亡士兵遗骸报道，与生土建筑无关"
+    },
+    {
+      "id": "028d45e75ffb",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "阿根廷人行道施工绊倒索赔新闻，与生土建筑无关"
+    },
+    {
+      "id": "53159981b612",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "韩国咸安获批第六座古都行政新闻，生土只是背景，无实质信息"
+    },
+    {
+      "id": "aaba013a03d5",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "基于维基百科与旧文献拼写的杰内土屋科普短片稿，无新近动态或实质增量信息"
+    },
+    {
+      "id": "71a024a05d1b",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "通用建筑组织盘点文，全文未提及生土建筑或生土机构"
+    }
+  ]
+}
