@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-22",
+ "editor": "Grok Bot",
+ "edited_at": "2026-12-22T09:40:00+08:00",
+ "lead": "今日精选2条、简讯5条。夯土低碳综述：加10%水泥强度约增至2.8倍，排放升至59倍。法国B2M项目公开生土砖砌体试验成果。另有RIBAJ年度榜Tuckey夯土宅排第二，及Clayworks年末回顾。",
+ "actions": [
+  "低层夯土可对照综述：未稳定夯土约1–2.5 MPa已够低层墙，水泥只在必要时再加。",
+  "做生土砖或土坯砌体，可下载B2M在HAL公开的试验汇编与方法综述。"
+ ],
+ "items": [
+  {
+   "id": "122e378c96d0",
+   "decision": "pick",
+   "category": "research",
+   "scores": {
+    "sig": 7,
+    "nov": 6,
+    "cred": 9,
+    "reson": 9,
+    "act": 7
+   },
+   "score": 73,
+   "title_zh": "论文：夯土低碳综述称，加10%水泥强度约增至2.8倍、排放升至59倍",
+   "summary_zh": "塞尔维亚材料测试研究所等团队在《Buildings》发表开放获取综述，综合13篇核心文献。未稳定夯土抗压约1–2.5 MPa，够用于低层墙。加10%水泥后强度约增至2.8倍，排放从3.03升至179 kg CO2/m³，材料成本高74%。",
+   "for_you": "低层夯土墙强度够时少加水泥，能保住低碳和成本优势；水泥只在强度、抗冲刷或防潮需要时再加。",
+   "source_read": "full",
+   "body_zh": "塞尔维亚材料测试研究所（Institute for Testing of Materials）的Anja Terzić、Milica V. Vasić、Miloš R. Vasić，与欧洲塞浦路斯大学、贝尔格莱德大学的合作者，在《Buildings》发表开放获取综述，讨论夯土在什么条件下还能保住性能和环保优势。综述综合13篇核心文献，覆盖未稳定、稳定、改性和加筋夯土。\n\n未稳定夯土抗压强度约1–2.5 MPa，作者认为够用于低层墙。加10%水泥后，强度约增至2.8倍，但排放从3.03升至179 kg CO2/m³，约为原来的59倍，材料成本高74%。已有生命周期评估显示，未稳定夯土墙的全球变暖潜值比砌体墙低40–60%；澳大利亚的研究低43–73%，葡萄牙的研究低50–65%。水泥、运输和施工设备会削弱这一优势。模拟中，室外10 °C的温度波动传到室内约剩4 °C，峰值制冷负荷降低45–63%。导热系数随含水率上升：含水2%时约升30%，含水5%时约升70%。\n\n作者指出局限：没有研究量化改性夯土的整体建造成本；预制和机械化带来的提速仍只有定性描述；抗震、防火和冻融不在核心文献范围内。结论是按用途选改性方式，不存在单一最优配比。未稳定或轻度稳定夯土可达到低层墙约1–2 MPa的设计强度，水泥只在强度、抗冲刷或防潮需要时再加。",
+   "key_facts": [
+    {
+     "k": "期刊与日期",
+     "v": "Buildings，2026-12-21"
+    },
+    {
+     "k": "核心文献",
+     "v": "13篇"
+    },
+    {
+     "k": "未稳定夯土强度",
+     "v": "约1–2.5 MPa"
+    },
+    {
+     "k": "10%水泥的影响",
+     "v": "强度约2.8倍，排放约59倍"
+    },
+    {
+     "k": "排放变化",
+     "v": "3.03 → 179 kg CO2/m³"
+    },
+    {
+     "k": "材料成本",
+     "v": "高74%"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "Cement at 10% gave about 2.8 times this strength but 59 times the emissions",
+     "lang": "en"
+    },
+    {
+     "text": "application-specific material selection and not a single optimal RE mixture",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "id": "bbceb463d5ba",
+   "decision": "pick",
+   "category": "technique",
+   "scores": {
+    "sig": 7,
+    "nov": 6,
+    "cred": 5,
+    "reson": 8,
+    "act": 7
+   },
+   "score": 68,
+   "title_zh": "CRAterre发布法国B2M项目视频，公开生土砖砌体试验成果",
+   "summary_zh": "CRAterre在YouTube发布B2M项目视频。项目由ADEME主导、France 2030资助，联合ENSAG、CRAterre、CTMNC和CSTB，在2023至2026年测试法国现有生土砖与生土砂浆砌体的力学、湿热和耐火性能，并在HAL公开多项成果。",
+   "for_you": "做土坯或生土砖砌体时，可对照B2M公开的试验方法与结果，用于说明墙体性能和调整检测做法。",
+   "source_read": "full",
+   "body_zh": "法国生土研究机构CRAterre于2026年12月21日在YouTube发布视频，介绍B2M（Briques, Mortiers, Maçonneries，砖、砂浆、砌体）项目。项目入选法国环境与能源署ADEME主导的建筑创新支持计划SIC，由France 2030复苏计划资助。参与方包括ENSAG的AE&CC实验室、INPG的3SR实验室、CRAterre协会、天然建筑材料技术中心CTMNC和法国建筑科学技术中心CSTB。\n\n项目目标是同时研究不同生土砌体的力学性能、湿热性能和耐火性能，对象是能代表法国当前生产的生土砌体。2023至2026年间开展了多轮试验，在多个尺度上测试生土砖和生土砂浆，目的是评估砌体性能的差异，并给出能沿用常规设计验算方法、可用于设计的结果。\n\n视频说明列出五项公开成果，均放在HAL开放存档：试验成果汇编、试验方法综述、帮助论证生土砌体工程的试验结果分析、生土砌体含水率实测与数值模拟对比，以及生土砖墙的实验室评估意见。试验方法综述指出，部分试验沿用生土试验标准（如XP P13-901），另一部分借用为常规建材制定的标准方法；生土怕水、材料和表面不均匀，制样、设备使用和试验步骤都需要调整。含水率报告在CSTB格勒诺布尔场地建了一间试验小屋，墙厚30 cm，用未稳定压缩土砖，外墙朝北、不抹灰，从2025年2月20日监测到2026年2月20日。",
+   "key_facts": [
+    {
+     "k": "发布方",
+     "v": "CRAterre（YouTube）"
+    },
+    {
+     "k": "资助",
+     "v": "ADEME / France 2030"
+    },
+    {
+     "k": "试验时间",
+     "v": "2023–2026年"
+    },
+    {
+     "k": "研究内容",
+     "v": "力学、湿热、耐火"
+    },
+    {
+     "k": "公开成果",
+     "v": "HAL上5份"
+    },
+    {
+     "k": "含水率监测墙",
+     "v": "厚30 cm，未稳定压缩土砖"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "plusieurs campagnes d’essais ont été menées entre 2023 et 2026",
+     "lang": "fr"
+    }
+   ]
+  },
+  {
+   "id": "c1971b287b13",
+   "decision": "brief",
+   "category": "market",
+   "scores": {
+    "sig": 5,
+    "nov": 4,
+    "cred": 8,
+    "reson": 7,
+    "act": 3
+   },
+   "score": 59,
+   "title_zh": "RIBAJ年度最受关注建筑报道中，Tuckey夯土宅排第二",
+   "summary_zh": "《RIBA Journal》12月22日刊出2026年建筑报道阅读榜。Tuckey Design Studio在威尔特郡的夯土乡宅排第二。文中还提到另外几篇夯土建筑文章也受欢迎。",
+   "url_override": "https://www.ribaj.com/buildings/top-5-buildings-of-the-year-2026/",
+   "source_read": "full"
+  },
+  {
+   "id": "dd44ea724a15",
+   "decision": "brief",
+   "category": "product",
+   "scores": {
+    "sig": 3,
+    "nov": 3,
+    "cred": 8,
+    "reson": 6,
+    "act": 3
+   },
+   "score": 49,
+   "title_zh": "Clayworks创始人年末回顾，讲黏土抹面如何把生土带进普通住宅",
+   "summary_zh": "Clayworks联合创始人Adam Weismann与Katy Bryce年末回顾与土的关系。他们说开发黏土抹面，是为了让不住生土房的人也能在家接触黏土。",
+   "source_read": "full"
+  },
+  {
+   "id": "7cd44c74c775",
+   "decision": "brief",
+   "category": "heritage",
+   "scores": {
+    "sig": 4,
+    "nov": 4,
+    "cred": 8,
+    "reson": 4,
+    "act": 3
+   },
+   "score": 47,
+   "title_zh": "论文：综述Paraloid B-72在石质文物与土遗址保护中的用法与局限",
+   "summary_zh": "西安交通大学等在《Coatings》综述Paraloid B-72用于夯土、土坯和土质壁画的加固与保护。局限包括玻璃化转变温度约40 °C、疏水性不足，长期老化后会变脆。",
+   "source_read": "full"
+  },
+  {
+   "id": "89b60af619b8",
+   "decision": "brief",
+   "category": "research",
+   "scores": {
+    "sig": 3,
+    "nov": 4,
+    "cred": 7,
+    "reson": 4,
+    "act": 2
+   },
+   "score": 41,
+   "title_zh": "论文：阿根廷团队用数值模拟辅助土坯高温导热系数试验",
+   "summary_zh": "阿根廷萨尔塔国立大学等在MECOM 2026论文中，用热线法测试Cafayate土坯，炉温从20 °C升至600 °C。计入导热系数随温度变化后，模拟更接近实测。",
+   "source_read": "full"
+  },
+  {
+   "id": "7fb3a0459b9c",
+   "decision": "brief",
+   "category": "research",
+   "scores": {
+    "sig": 3,
+    "nov": 3,
+    "cred": 7,
+    "reson": 5,
+    "act": 3
+   },
+   "score": 40,
+   "title_zh": "论文：巴西工作坊把夯土工序整理成设计学生可用的图示词汇",
+   "summary_zh": "巴西论文依据Lama Bioconstrução工作坊，把夯土选土、配料和成型步骤整理成设计学生用的图示词汇。限制有构件重、难标准化、依赖熟练工人。",
+   "source_read": "full"
+  }
+ ]
+}
