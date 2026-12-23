@@ -1,61 +1,29 @@
 {
- "date": "2026-12-22",
- "lead": "今日精选2条、简讯5条。夯土低碳综述：加10%水泥强度约增至2.8倍，排放升至59倍。法国B2M项目公开生土砖砌体试验成果。另有RIBAJ年度榜Tuckey夯土宅排第二，及Clayworks年末回顾。",
+ "date": "2026-12-23",
+ "lead": "今日精选1条、简讯0条。也门亚丁科技大学发表开放获取论文，基于2024年实测数据提出塔里木Al-Rinad生土宫殿的修缮与再利用方案，重点讨论泥灰材料兼容与可逆机电接入。",
  "actions": [
-  "低层夯土可对照综述：未稳定夯土约1–2.5 MPa已够低层墙，水泥只在必要时再加。",
-  "做生土砖或土坯砌体，可下载B2M在HAL公开的试验汇编与方法综述。"
+  "做生土或石灰抹面修缮与改造时，坚持泥与熟石灰体系，避开水泥与墙内暗埋风管。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-22.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-23.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W52.html",
  "counts": {
-  "pick": 2,
-  "brief": 5,
-  "drop": 0,
+  "pick": 1,
+  "brief": 0,
+  "drop": 3,
   "merged": 0
  },
  "picks": [
   {
-   "title": "论文：夯土低碳综述称，加10%水泥强度约增至2.8倍、排放升至59倍",
-   "category": "研究论文",
-   "score": 73,
-   "for_you": "低层夯土墙强度够时少加水泥，能保住低碳和成本优势；水泥只在强度、抗冲刷或防潮需要时再加。",
-   "body_zh": "塞尔维亚材料测试研究所（Institute for Testing of Materials）的Anja Terzić、Milica V. Vasić、Miloš R. Vasić，与欧洲塞浦路斯大学、贝尔格莱德大学的合作者，在《Buildings》发表开放获取综述，讨论夯土在什么条件下还能保住性能和环保优势。综述综合13篇核心文献，覆盖未稳定、稳定、改性和加筋夯土。\n\n未稳定夯土抗压强度约1–2.5 MPa，作者认为够用于低层墙。加10%水泥后，强度约增至2.8倍，但排放从3.03升至179 kg CO2/m³，约为原来的59倍，材料成本高74%。已有生命周期评估显示，未稳定夯土墙的全球变暖潜值比砌体墙低40–60%；澳大利亚的研究低43–73%，葡萄牙的研究低50–65%。水泥、运输和施工设备会削弱这一优势。模拟中，室外10 °C的温度波动传到室内约剩4 °C，峰值制冷负荷降低45–63%。导热系数随含水率上升：含水2%时约升30%，含水5%时约升70%。\n\n作者指出局限：没有研究量化改性夯土的整体建造成本；预制和机械化带来的提速仍只有定性描述；抗震、防火和冻融不在核心文献范围内。结论是按用途选改性方式，不存在单一最优配比。未稳定或轻度稳定夯土可达到低层墙约1–2 MPa的设计强度，水泥只在强度、抗冲刷或防潮需要时再加。",
+   "title": "论文：也门Al-Rinad生土宫殿修缮方案，讨论泥灰兼容与可逆机电接入",
+   "category": "遗产保护",
+   "score": 61,
+   "for_you": "高层生土墙透气吸湿，装空调切忌直接开槽埋管，易致内部结露和石灰抹面剥落；修缮坚持泥与熟石灰，避开水泥。",
+   "body_zh": "也门亚丁科技大学（UST Aden）建筑工程系的Abdulnasser Abdulla Alkaderi、Omar Abdulaziz Alkabab与Sumaia Nasser Mohammed Bafataim，在开放获取期刊《Journal of Science and Technology》（2026年第31卷第9期）发表论文，以哈德拉毛省塔里木Al-Rinad宫为对象，研究历史生土建筑的修缮与再利用。\n\n团队2024年开展现场查勘。该宫殿核心可追溯至公元6世纪，1931年由匠师Alawi bin Abu Bakr Al-Kaff（Al-Khadib）大改建，占地约103×85米，3–4层高约12米，总面积约8748㎡，现东侧部分使用、西侧闲置。建筑采用石砌防潮基础、日晒土坯（Madar）拌麦秸（Tiben）逐层收分厚墙，以及Sidr木梁配熟石灰（Noora）屋面。针对现代机电接入，论文指出生土承重墙高热容且透气吸湿，常规空调风管易致内部结露和热桥，软化土体并使熟石灰抹面剥落，开槽布线也会削弱结构；因此主张用架空地板与隐蔽线槽做可逆安装，并由本地匠师（Maa'alima）沿用泥与熟石灰修缮，避开水泥应力。空间上规划了200㎡常设展厅、120㎡修复建档中心及80㎡灰泥木雕工坊等二十余项功能区。\n\n局限在于方案尚处规划阶段，未落地施工，也无土坯或熟石灰的配比与力学试验数据。作者建议后续结合HBIM、三维激光扫描，并开展泥与熟石灰耐候防洪实验。",
    "source_read": "full",
-   "url": "https://doi.org/10.3390/buildings16245135",
-   "source": "Buildings"
-  },
-  {
-   "title": "CRAterre发布法国B2M项目视频，公开生土砖砌体试验成果",
-   "category": "工艺与教程",
-   "score": 68,
-   "for_you": "做土坯或生土砖砌体时，可对照B2M公开的试验方法与结果，用于说明墙体性能和调整检测做法。",
-   "body_zh": "法国生土研究机构CRAterre于2026年12月21日在YouTube发布视频，介绍B2M（Briques, Mortiers, Maçonneries，砖、砂浆、砌体）项目。项目入选法国环境与能源署ADEME主导的建筑创新支持计划SIC，由France 2030复苏计划资助。参与方包括ENSAG的AE&CC实验室、INPG的3SR实验室、CRAterre协会、天然建筑材料技术中心CTMNC和法国建筑科学技术中心CSTB。\n\n项目目标是同时研究不同生土砌体的力学性能、湿热性能和耐火性能，对象是能代表法国当前生产的生土砌体。2023至2026年间开展了多轮试验，在多个尺度上测试生土砖和生土砂浆，目的是评估砌体性能的差异，并给出能沿用常规设计验算方法、可用于设计的结果。\n\n视频说明列出五项公开成果，均放在HAL开放存档：试验成果汇编、试验方法综述、帮助论证生土砌体工程的试验结果分析、生土砌体含水率实测与数值模拟对比，以及生土砖墙的实验室评估意见。试验方法综述指出，部分试验沿用生土试验标准（如XP P13-901），另一部分借用为常规建材制定的标准方法；生土怕水、材料和表面不均匀，制样、设备使用和试验步骤都需要调整。含水率报告在CSTB格勒诺布尔场地建了一间试验小屋，墙厚30 cm，用未稳定压缩土砖，外墙朝北、不抹灰，从2025年2月20日监测到2026年2月20日。",
-   "source_read": "full",
-   "url": "https://www.youtube.com/watch?v=WiY-PsNrvvU",
-   "source": "YouTube · 生土机构、品牌与建筑师 · CRAterre"
+   "url": "https://doi.org/10.20428/jst.v31i9.4138",
+   "source": "Journal of Science and Technology"
   }
  ],
- "briefs": [
-  {
-   "title": "RIBAJ年度最受关注建筑报道中，Tuckey夯土宅排第二",
-   "url": "https://www.ribaj.com/buildings/top-5-buildings-of-the-year-2026/"
-  },
-  {
-   "title": "Clayworks创始人年末回顾，讲黏土抹面如何把生土带进普通住宅",
-   "url": "https://clay-works.com/a-reverence-for-earth/"
-  },
-  {
-   "title": "论文：综述Paraloid B-72在石质文物与土遗址保护中的用法与局限",
-   "url": "https://doi.org/10.3390/coatings16121505"
-  },
-  {
-   "title": "论文：阿根廷团队用数值模拟辅助土坯高温导热系数试验",
-   "url": "https://doi.org/10.70567/mc.v43.ocsid8894"
-  },
-  {
-   "title": "论文：巴西工作坊把夯土工序整理成设计学生可用的图示词汇",
-   "url": "https://doi.org/10.26512/2525-7471.2026.v13.n2.e61331"
-  }
- ]
+ "briefs": []
 }

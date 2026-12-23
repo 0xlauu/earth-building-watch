@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-23",
+ "editor": "Grok Bot",
+ "edited_at": "2026-12-23T09:24:00+08:00",
+ "lead": "今日精选1条、简讯0条。也门亚丁科技大学发表开放获取论文，基于2024年实测数据提出塔里木Al-Rinad生土宫殿的修缮与再利用方案，重点讨论泥灰材料兼容与可逆机电接入。",
+ "actions": [
+  "做生土或石灰抹面修缮与改造时，坚持泥与熟石灰体系，避开水泥与墙内暗埋风管。"
+ ],
+ "items": [
+  {
+   "id": "efc48e62a3aa",
+   "decision": "pick",
+   "category": "heritage",
+   "scores": {
+    "sig": 6,
+    "nov": 5,
+    "cred": 7,
+    "reson": 7,
+    "act": 5
+   },
+   "score": 61,
+   "title_zh": "论文：也门Al-Rinad生土宫殿修缮方案，讨论泥灰兼容与可逆机电接入",
+   "summary_zh": "也门亚丁科技大学团队发表开放获取论文，基于2024年现场测绘，提出塔里木Al-Rinad宫（1931年改建，约8748㎡、高约12米）的活态博物馆改造方案。研究指出修缮须沿用传统土坯与熟石灰以避开水泥应力，并用架空地板和隐蔽线槽实现可逆机电接入。",
+   "for_you": "高层生土墙透气吸湿，装空调切忌直接开槽埋管，易致内部结露和石灰抹面剥落；修缮坚持泥与熟石灰，避开水泥。",
+   "source_read": "full",
+   "body_zh": "也门亚丁科技大学（UST Aden）建筑工程系的Abdulnasser Abdulla Alkaderi、Omar Abdulaziz Alkabab与Sumaia Nasser Mohammed Bafataim，在开放获取期刊《Journal of Science and Technology》（2026年第31卷第9期）发表论文，以哈德拉毛省塔里木Al-Rinad宫为对象，研究历史生土建筑的修缮与再利用。\n\n团队2024年开展现场查勘。该宫殿核心可追溯至公元6世纪，1931年由匠师Alawi bin Abu Bakr Al-Kaff（Al-Khadib）大改建，占地约103×85米，3–4层高约12米，总面积约8748㎡，现东侧部分使用、西侧闲置。建筑采用石砌防潮基础、日晒土坯（Madar）拌麦秸（Tiben）逐层收分厚墙，以及Sidr木梁配熟石灰（Noora）屋面。针对现代机电接入，论文指出生土承重墙高热容且透气吸湿，常规空调风管易致内部结露和热桥，软化土体并使熟石灰抹面剥落，开槽布线也会削弱结构；因此主张用架空地板与隐蔽线槽做可逆安装，并由本地匠师（Maa'alima）沿用泥与熟石灰修缮，避开水泥应力。空间上规划了200㎡常设展厅、120㎡修复建档中心及80㎡灰泥木雕工坊等二十余项功能区。\n\n局限在于方案尚处规划阶段，未落地施工，也无土坯或熟石灰的配比与力学试验数据。作者建议后续结合HBIM、三维激光扫描，并开展泥与熟石灰耐候防洪实验。",
+   "key_facts": [
+    {
+     "k": "期刊与日期",
+     "v": "J. Sci. Technol. (UST)，2026-11-18"
+    },
+    {
+     "k": "地点与规模",
+     "v": "也门塔里木，约103×85米，总面积约8748㎡"
+    },
+    {
+     "k": "层数与年代",
+     "v": "3–4层高约12米；1931年大改建"
+    },
+    {
+     "k": "传统材料",
+     "v": "Madar土坯、Tiben麦秸、Noora熟石灰、Sidr木"
+    },
+    {
+     "k": "查勘现状",
+     "v": "2024年测绘；东侧部分使用，西侧闲置"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "use of traditional materials and techniques (mud and lime)",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "id": "dbd65a3e7d92",
+   "decision": "drop",
+   "drop_reason": "irrelevant",
+   "note": "宗教音乐史论文，标题中Earthen Vessels为圣经引语，与生土建筑材料无关"
+  },
+  {
+   "id": "6ef16cad76a8",
+   "decision": "drop",
+   "drop_reason": "irrelevant",
+   "note": "养鱼土塘与蚊媒防治研究，与生土建筑材料无关"
+  },
+  {
+   "id": "729b56b15e21",
+   "decision": "drop",
+   "drop_reason": "irrelevant",
+   "note": "美国砖业协会(BIA)烧结黏土砖建筑奖，全文未涉及未烧结生土或土坯材料"
+  }
+ ]
+}
