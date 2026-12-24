@@ -1,29 +1,35 @@
 {
- "date": "2026-12-23",
- "lead": "今日精选1条、简讯0条。也门亚丁科技大学发表开放获取论文，基于2024年实测数据提出塔里木Al-Rinad生土宫殿的修缮与再利用方案，重点讨论泥灰材料兼容与可逆机电接入。",
+ "date": "2026-12-24",
+ "lead": "今日精选1条、简讯1条。Tuckey Design Studio在威尔特郡的无水泥夯土宅获2026年RIBA年度住宅奖。另有开放获取论文，用0–4级矩阵评估墨西哥Nombre de Dios十处土坯遗产建筑的结构风险。",
  "actions": [
-  "做生土或石灰抹面修缮与改造时，坚持泥与熟石灰体系，避开水泥与墙内暗埋风管。"
+  "把Tuckey夯土宅获RIBA年度住宅奖一事，整理成给客户看的案例。",
+  "做土坯或生土墙修缮时，保留石灰抹面，避免用水泥砂浆和混凝土屋面板。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-23.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-24.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W52.html",
  "counts": {
   "pick": 1,
-  "brief": 0,
-  "drop": 3,
+  "brief": 1,
+  "drop": 2,
   "merged": 0
  },
  "picks": [
   {
-   "title": "论文：也门Al-Rinad生土宫殿修缮方案，讨论泥灰兼容与可逆机电接入",
-   "category": "遗产保护",
-   "score": 61,
-   "for_you": "高层生土墙透气吸湿，装空调切忌直接开槽埋管，易致内部结露和石灰抹面剥落；修缮坚持泥与熟石灰，避开水泥。",
-   "body_zh": "也门亚丁科技大学（UST Aden）建筑工程系的Abdulnasser Abdulla Alkaderi、Omar Abdulaziz Alkabab与Sumaia Nasser Mohammed Bafataim，在开放获取期刊《Journal of Science and Technology》（2026年第31卷第9期）发表论文，以哈德拉毛省塔里木Al-Rinad宫为对象，研究历史生土建筑的修缮与再利用。\n\n团队2024年开展现场查勘。该宫殿核心可追溯至公元6世纪，1931年由匠师Alawi bin Abu Bakr Al-Kaff（Al-Khadib）大改建，占地约103×85米，3–4层高约12米，总面积约8748㎡，现东侧部分使用、西侧闲置。建筑采用石砌防潮基础、日晒土坯（Madar）拌麦秸（Tiben）逐层收分厚墙，以及Sidr木梁配熟石灰（Noora）屋面。针对现代机电接入，论文指出生土承重墙高热容且透气吸湿，常规空调风管易致内部结露和热桥，软化土体并使熟石灰抹面剥落，开槽布线也会削弱结构；因此主张用架空地板与隐蔽线槽做可逆安装，并由本地匠师（Maa'alima）沿用泥与熟石灰修缮，避开水泥应力。空间上规划了200㎡常设展厅、120㎡修复建档中心及80㎡灰泥木雕工坊等二十余项功能区。\n\n局限在于方案尚处规划阶段，未落地施工，也无土坯或熟石灰的配比与力学试验数据。作者建议后续结合HBIM、三维激光扫描，并开展泥与熟石灰耐候防洪实验。",
+   "title": "Tuckey无水泥夯土宅获2026年RIBA年度住宅奖",
+   "category": "项目案例",
+   "score": 71,
+   "for_you": "英国年度住宅大奖颁给无水泥、就地取土的夯土宅，可作给客户看的案例，说明夯土能进高端住宅。",
+   "body_zh": "12月23日晚，Channel 4《Grand Designs》特别系列的最后一集公布了2026年RIBA年度住宅奖（House of the Year）。《建筑师杂志》报道，Tuckey Design Studio的Rammed Earth House获奖。房子位于威尔特郡乡间，为退休夫妇建造，共五间卧室。RIBA称，这座不用水泥的房子用所在旧砖厂场地的土建成，是英国少数采用这种循环建造方法的建筑之一，并指出全球约8%的碳排放来自涉及混凝土的建造。\n\n该宅上月已获2026年Manser Medal，即AJ年度住宅奖。本站此前报道过它入围RIBA年度住宅奖。评审主席Will Burges说，这栋房子来自业主的雄心和投入，建筑师与承包商也同样投入。RIBA主席Chris Williamson称，它为传统英国乡间住宅提供了新视角。\n\n它击败了另外五个入围项目：Templeton Ford的Clay Rise、Cathie Curran的Hempcrete Mewshouse、David Kohn Architects的House on a Hill、Artel31的House in a Barn，以及Rural Office的Pantybara。去年获奖的是苏格兰事务所Izat Arundell设计、位于外赫布里底群岛的自建住宅Caochan na Creige。报道没有给出夯土墙的配比或施工数据。",
    "source_read": "full",
-   "url": "https://doi.org/10.20428/jst.v31i9.4138",
-   "source": "Journal of Science and Technology"
+   "url": "https://www.architectsjournal.co.uk/news/tuckey-design-studios-rammed-earth-house-wins-riba-house-of-the-year-2026",
+   "source": "国际建筑媒体（全站，只收生土关键词） · The Architects' Journal"
   }
  ],
- "briefs": []
+ "briefs": [
+  {
+   "title": "论文：墨西哥Nombre de Dios土坯遗产建筑的结构风险诊断",
+   "url": "https://doi.org/10.4995/loggia.2026.22586"
+  }
+ ]
 }

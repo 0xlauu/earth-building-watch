@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-24",
+ "editor": "Grok Bot",
+ "edited_at": "2026-12-24T09:20:00+08:00",
+ "lead": "今日精选1条、简讯1条。Tuckey Design Studio在威尔特郡的无水泥夯土宅获2026年RIBA年度住宅奖。另有开放获取论文，用0–4级矩阵评估墨西哥Nombre de Dios十处土坯遗产建筑的结构风险。",
+ "actions": [
+  "把Tuckey夯土宅获RIBA年度住宅奖一事，整理成给客户看的案例。",
+  "做土坯或生土墙修缮时，保留石灰抹面，避免用水泥砂浆和混凝土屋面板。"
+ ],
+ "items": [
+  {
+   "id": "100d96369ee9",
+   "decision": "pick",
+   "category": "project",
+   "scores": {
+    "sig": 8,
+    "nov": 5,
+    "cred": 8,
+    "reson": 9,
+    "act": 5
+   },
+   "score": 71,
+   "title_zh": "Tuckey无水泥夯土宅获2026年RIBA年度住宅奖",
+   "summary_zh": "12月23日，《建筑师杂志》报道，Tuckey Design Studio在威尔特郡的Rammed Earth House获2026年RIBA年度住宅奖。房子用所在旧砖厂场地的土建成，不用水泥，为退休夫妇而建，共五间卧室。它上月已获2026年Manser奖。",
+   "for_you": "英国年度住宅大奖颁给无水泥、就地取土的夯土宅，可作给客户看的案例，说明夯土能进高端住宅。",
+   "source_read": "full",
+   "body_zh": "12月23日晚，Channel 4《Grand Designs》特别系列的最后一集公布了2026年RIBA年度住宅奖（House of the Year）。《建筑师杂志》报道，Tuckey Design Studio的Rammed Earth House获奖。房子位于威尔特郡乡间，为退休夫妇建造，共五间卧室。RIBA称，这座不用水泥的房子用所在旧砖厂场地的土建成，是英国少数采用这种循环建造方法的建筑之一，并指出全球约8%的碳排放来自涉及混凝土的建造。\n\n该宅上月已获2026年Manser Medal，即AJ年度住宅奖。本站此前报道过它入围RIBA年度住宅奖。评审主席Will Burges说，这栋房子来自业主的雄心和投入，建筑师与承包商也同样投入。RIBA主席Chris Williamson称，它为传统英国乡间住宅提供了新视角。\n\n它击败了另外五个入围项目：Templeton Ford的Clay Rise、Cathie Curran的Hempcrete Mewshouse、David Kohn Architects的House on a Hill、Artel31的House in a Barn，以及Rural Office的Pantybara。去年获奖的是苏格兰事务所Izat Arundell设计、位于外赫布里底群岛的自建住宅Caochan na Creige。报道没有给出夯土墙的配比或施工数据。",
+   "key_facts": [
+    {
+     "k": "公布日期",
+     "v": "2026-12-23"
+    },
+    {
+     "k": "地点",
+     "v": "英国威尔特郡乡间"
+    },
+    {
+     "k": "规模",
+     "v": "五间卧室，为退休夫妇建造"
+    },
+    {
+     "k": "材料",
+     "v": "旧砖厂场地土，不用水泥"
+    },
+    {
+     "k": "此前奖项",
+     "v": "2026年Manser Medal"
+    }
+   ],
+   "quotes": [
+    {
+     "text": "intimate crafting of space that is beyond just good architecture",
+     "lang": "en"
+    },
+    {
+     "text": "offers a truly fresh perspective on the traditional English country house",
+     "lang": "en"
+    }
+   ]
+  },
+  {
+   "id": "1735a96925d9",
+   "decision": "brief",
+   "category": "heritage",
+   "scores": {
+    "sig": 5,
+    "nov": 5,
+    "cred": 7,
+    "reson": 6,
+    "act": 5
+   },
+   "score": 56,
+   "title_zh": "论文：墨西哥Nombre de Dios土坯遗产建筑的结构风险诊断",
+   "summary_zh": "《Loggia》第39期刊出开放获取论文。团队2022–2023年查勘墨西哥Nombre de Dios的10处建筑，用0–4级矩阵评估土坯墙、屋面和木构件。保留石灰抹面、不用混凝土的修缮表现更好。",
+   "source_read": "full"
+  },
+  {
+   "id": "d52128a3d74a",
+   "decision": "drop",
+   "drop_reason": "irrelevant",
+   "note": "尼日利亚养鱼土塘（earthen pond）水质与微藻研究，与生土建筑材料无关"
+  },
+  {
+   "id": "0fab0e0d9576",
+   "decision": "drop",
+   "drop_reason": "noise",
+   "note": "YouTube #shorts 品牌短片，标题为圣诞氛围的夯土住宅与花园，无工艺或项目信息"
+  }
+ ]
+}
