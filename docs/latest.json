@@ -1,35 +1,29 @@
 {
- "date": "2026-12-24",
- "lead": "今日精选1条、简讯1条。Tuckey Design Studio在威尔特郡的无水泥夯土宅获2026年RIBA年度住宅奖。另有开放获取论文，用0–4级矩阵评估墨西哥Nombre de Dios十处土坯遗产建筑的结构风险。",
+ "date": "2026-12-25",
+ "lead": "今日精选1条。Elsevier《建筑材料案例研究》上线开放获取论文，测试12%生石灰加椰壳或油棕纤维压制土砖：纤维显著提高抗折强度（+37%至+60%），对干抗压强度无显著影响，导热系数下降主要由石灰贡献。",
  "actions": [
-  "把Tuckey夯土宅获RIBA年度住宅奖一事，整理成给客户看的案例。",
-  "做土坯或生土墙修缮时，保留石灰抹面，避免用水泥砂浆和混凝土屋面板。"
+  "在石灰稳定土砖或抹面试配中，用植物纤维专攻抗折防裂，不要指望它提干抗压或大幅降导热。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-24.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-25.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W52.html",
  "counts": {
   "pick": 1,
-  "brief": 1,
-  "drop": 2,
+  "brief": 0,
+  "drop": 3,
   "merged": 0
  },
  "picks": [
   {
-   "title": "Tuckey无水泥夯土宅获2026年RIBA年度住宅奖",
-   "category": "项目案例",
-   "score": 71,
-   "for_you": "英国年度住宅大奖颁给无水泥、就地取土的夯土宅，可作给客户看的案例，说明夯土能进高端住宅。",
-   "body_zh": "12月23日晚，Channel 4《Grand Designs》特别系列的最后一集公布了2026年RIBA年度住宅奖（House of the Year）。《建筑师杂志》报道，Tuckey Design Studio的Rammed Earth House获奖。房子位于威尔特郡乡间，为退休夫妇建造，共五间卧室。RIBA称，这座不用水泥的房子用所在旧砖厂场地的土建成，是英国少数采用这种循环建造方法的建筑之一，并指出全球约8%的碳排放来自涉及混凝土的建造。\n\n该宅上月已获2026年Manser Medal，即AJ年度住宅奖。本站此前报道过它入围RIBA年度住宅奖。评审主席Will Burges说，这栋房子来自业主的雄心和投入，建筑师与承包商也同样投入。RIBA主席Chris Williamson称，它为传统英国乡间住宅提供了新视角。\n\n它击败了另外五个入围项目：Templeton Ford的Clay Rise、Cathie Curran的Hempcrete Mewshouse、David Kohn Architects的House on a Hill、Artel31的House in a Barn，以及Rural Office的Pantybara。去年获奖的是苏格兰事务所Izat Arundell设计、位于外赫布里底群岛的自建住宅Caochan na Creige。报道没有给出夯土墙的配比或施工数据。",
-   "source_read": "full",
-   "url": "https://www.architectsjournal.co.uk/news/tuckey-design-studios-rammed-earth-house-wins-riba-house-of-the-year-2026",
-   "source": "国际建筑媒体（全站，只收生土关键词） · The Architects' Journal"
+   "title": "论文：12%生石灰加椰壳或油棕纤维压制土砖的力学与热工测试",
+   "category": "研究论文",
+   "score": 68,
+   "for_you": "石灰稳定土砖里加植物纤维主要提抗折、不增抗压，降导热靠石灰；试配土坯或泥浆时可据此定纤维目标。",
+   "body_zh": "研究团队Simon Armand Zogo Tsala等人于12月24日在《Case Studies in Construction Materials》发表开放获取论文，考察生石灰稳定并掺加农业残余纤维的未烧压制土砖（CEB）性能。试验选用喀麦隆Dibang黏土，以12%生石灰稳定，分别掺加椰壳中果皮纤维（NC）或油棕中果皮纤维（NP）。力学试验纤维掺量为干土质量的1.5%–4.5%，热工试验为1%–3%。\n\n每组力学配方含无纤维对照组各测3块试件。掺加纤维后，各组干抗压强度均值落在对照组7.15±0.03 MPa的-2.7%至+2.8%区间，方差分析与Dunnett检验均无统计学显著差异（p≥0.12）。100 mm跨距抗折强度则从对照组2.34±0.10 MPa升至NP组的3.2–3.6 MPa（各掺量增幅37%–55%，p<0.001）；NC组仅在2.5%掺量下显著提升至3.74±0.68 MPa（增60%，p=0.026）。热工测试采用对称热带法，每组测5对独立试件，石灰使导热系数降低11%–14%；在12%石灰基体上再加纤维，仅3% NC带来-1.7%的临界显著降幅，NP为-1.2%且不显著；不加石灰时NC和NP分别降7.7%和3.3%。\n\n作者随后用实测参数建立80×25×15 mm试件在10 K温差下的三维瞬态有限元导热模型，网格与时间步独立，瞬态数值解与解析解误差在0.01 K以内，拟合温谱与实测一致但作者明示这仅属拟合优度而非独立验证。研究未表征微观结构、矿物组成、热工测试时的含水状态及耐久性，所提机理与工程应用推论均属暂定。",
+   "source_read": "abstract",
+   "url": "https://doi.org/10.1016/j.cscm.2026.e06862",
+   "source": "Case Studies in Construction Materials"
   }
  ],
- "briefs": [
-  {
-   "title": "论文：墨西哥Nombre de Dios土坯遗产建筑的结构风险诊断",
-   "url": "https://doi.org/10.4995/loggia.2026.22586"
-  }
- ]
+ "briefs": []
 }
