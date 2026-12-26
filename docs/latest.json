@@ -2,8 +2,7 @@
  "date": "2026-12-26",
  "lead": "今日精选1条、简讯3条。法国律师汇总2023至2026年夯土住宅判例，水泥抹面与聚苯乙烯保温板锁死墙体水汽致施工方被判赔1万至11.7万欧元；另有澳洲夯土住宅、甘青红黏土考古开放获取论文及Cob建造要点。",
  "actions": [
-  "把法国夯土墙刷水泥抹面、贴保温板败诉判例整理进客户案例，说明生土墙必须配透气抹面。",
-  "浏览器补读甘青史前红黏土开放获取论文全文后更新本期。"
+  "把法国夯土墙刷水泥抹面、贴保温板败诉判例整理进客户案例，说明生土墙必须配透气抹面。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
  "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-26.html",
@@ -28,12 +27,12 @@
  ],
  "briefs": [
   {
-   "title": "澳大利亚新南威尔士夯土住宅Terra Anima：被动蓄热、无集中空调",
-   "url": "https://www.wallpaper.com/architecture/residential/terra-anima-australia"
-  },
-  {
    "title": "论文：中国西北甘青地区史前红黏土的实用知识与生土资源考古可见度",
    "url": "https://doi.org/10.1016/j.ara.2026.100784"
+  },
+  {
+   "title": "澳大利亚新南威尔士夯土住宅Terra Anima：被动蓄热、无集中空调",
+   "url": "https://www.wallpaper.com/architecture/residential/terra-anima-australia"
   },
   {
    "title": "视频：生土工匠Alex Sumerall讲建Cob土屋必知5要点",
