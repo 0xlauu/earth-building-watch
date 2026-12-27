@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-27",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-27T09:18:00+08:00",
+  "lead": "今日精选1条、简讯1条。法国ENTPE团队在《Journal of Building Physics》发布超百种夯土与压制土砖湿热性能数据库；另有一篇加纳石灰与珍珠鸡羽毛纤维土砖开放获取实验论文。",
+  "actions": [
+    "对比夯土与土砖水蒸气阻力数据时，先核对检测报告用的是湿杯法还是干杯法及平均相对湿度。",
+    "若需引用百余种生土材料导热与透湿实测数据，可关注或获取ENTPE团队这篇新论文的数据库。"
+  ],
+  "items": [
+    {
+      "id": "22afb00f02dc",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 7,
+        "nov": 6,
+        "cred": 8,
+        "reson": 8,
+        "act": 6
+      },
+      "score": 69,
+      "title_zh": "论文：法国ENTPE建立超百种夯土与压制土砖湿热性能数据库",
+      "summary_zh": "法国ENTPE团队在《Journal of Building Physics》发布涵盖100余种夯土和压制土砖（含稳定与非稳定化）的湿热数据库，收录导热、比热容、孔隙率与水蒸气渗透率。分析表明热工参数可较好预测，而水蒸气阻力测试受试验平均相对湿度影响显著。",
+      "for_you": "给客户和设计院提供夯土、土砖热工与透湿数据时，可据此解释为何湿杯/干杯法测出的透气性差异大。",
+      "source_read": "abstract",
+      "body_zh": "法国国家公共工程学院（ENTPE）研究团队 Marie-Sarah Force、Antonin Fabbri 与 Fionn McGregor 在《Journal of Building Physics》在线发表论文，提出一套面向生土建筑材料的湿热性能数据库。该库纳入超过 100 种材料样本，覆盖夯土（rammed earth）和压制土砖（compressed earth blocks），同时区分稳定化与非稳定化体系。\n\n除导热系数、比热容、孔隙率与水蒸气渗透率四项核心物性外，数据库还记录试验条件、土体表征与制备流程，用于跨参数关联分析。团队评估了数据库的代表性与一致性，对比了湿杯法与干杯法测得的水蒸气阻力差异，并将实测结果与基于干密度、孔隙率和含水率的理论预测模型对照。结论指出，生土材料的热工性能可实现较好预测，但水蒸气阻力高度依赖测试所用的平均相对湿度。\n\n该论文为 SAGE 订阅制文章，非开放获取，目前仅核实摘要内容。数据库公开获取路径、具体拟合公式及样本分布细节需待全文确认。",
+      "key_facts": [
+        {
+          "k": "发布日期",
+          "v": "2026-12-26（OnlineFirst）"
+        },
+        {
+          "k": "期刊",
+          "v": "Journal of Building Physics（SAGE）"
+        },
+        {
+          "k": "作者",
+          "v": "M.-S. Force, A. Fabbri, F. McGregor"
+        },
+        {
+          "k": "样本规模",
+          "v": "超过100种夯土与压制土砖材料"
+        },
+        {
+          "k": "收录指标",
+          "v": "导热系数、比热容、孔隙率、水蒸气渗透率"
+        },
+        {
+          "k": "开放获取",
+          "v": "否（Restricted access）"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "a good prediction of thermal properties is possible",
+          "lang": "en"
+        },
+        {
+          "text": "water vapour resistance is strongly influenced by the average relative humidity",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "9e3c7707bc9e",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 4,
+        "nov": 5,
+        "cred": 4,
+        "reson": 7,
+        "act": 4
+      },
+      "score": 46,
+      "title_zh": "论文：加纳试验10%熟石灰配0.25%珍珠鸡羽毛纤维增强土砖",
+      "summary_zh": "加纳学者在开放获取期刊AJCBM试验红土加10%熟石灰与0.25%珍珠鸡羽毛纤维：56天抗压由3.40升至4.87 MPa、抗拉由0.276升至0.868 MPa；文内统计表与换算存在多处误差。",
+      "source_read": "full"
+    },
+    {
+      "id": "98e9408f580e",
+      "decision": "drop",
+      "drop_reason": "low_score",
+      "scores": {
+        "sig": 3,
+        "nov": 2,
+        "cred": 4,
+        "reson": 5,
+        "act": 2
+      },
+      "score": 30,
+      "note": "2014年孟加拉达卡夯土可行性定性综述，补登DOI，无新实测数据",
+      "category": "research"
+    },
+    {
+      "id": "37dd31494f20",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "YouTube #shorts 桑拿夯土短视频，无实质信息"
+    },
+    {
+      "id": "878dd0e3470f",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "YouTube #shorts 圣诞节日花絮短视频"
+    }
+  ]
+}

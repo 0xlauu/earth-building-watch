@@ -1,4 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>生土观察</title><link>https://0xlauu.github.io/earth-building-watch/</link><description>全球生土建筑与材料资讯，每天一份，中文写给做生土材料的人。</description><language>zh-CN</language><item><title>法国夯土房开裂坍塌判例汇总：水泥抹面与保温板致损被判高额赔偿</title><link>https://kohenavocats.fr/2026/12/25/maison-en-pise-fissuree-humide-effondree-assurance-refuse-indemnisation/</link><guid isPermaLink="false">47787aafead8</guid><pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate><category>行业与市场</category><description>12月25日，巴黎律师Reda Kohen依据法国最高法院Judilibre与Légifrance公开判例库发文，梳理夯土住宅开裂、返潮或坍塌后向保险公司、施工方及卖家追责的司法规则。文中援引里昂司法法院2025年6月10日（RG 22/01358）司法鉴定称，夯土受潮到一定阶段会“不可逆转”地丧失承载力；保险公司若仅用模糊的“缺乏维护”条款拒赔，在司法实践中常被推翻。
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>生土观察</title><link>https://0xlauu.github.io/earth-building-watch/</link><description>全球生土建筑与材料资讯，每天一份，中文写给做生土材料的人。</description><language>zh-CN</language><item><title>论文：法国ENTPE建立超百种夯土与压制土砖湿热性能数据库</title><link>https://doi.org/10.1177/17442591261513368</link><guid isPermaLink="false">22afb00f02dc</guid><pubDate>Sun, 27 Dec 2026 08:00:00 +0800</pubDate><category>研究论文</category><description>法国国家公共工程学院（ENTPE）研究团队 Marie-Sarah Force、Antonin Fabbri 与 Fionn McGregor 在《Journal of Building Physics》在线发表论文，提出一套面向生土建筑材料的湿热性能数据库。该库纳入超过 100 种材料样本，覆盖夯土（rammed earth）和压制土砖（compressed earth blocks），同时区分稳定化与非稳定化体系。
+
+除导热系数、比热容、孔隙率与水蒸气渗透率四项核心物性外，数据库还记录试验条件、土体表征与制备流程，用于跨参数关联分析。团队评估了数据库的代表性与一致性，对比了湿杯法与干杯法测得的水蒸气阻力差异，并将实测结果与基于干密度、孔隙率和含水率的理论预测模型对照。结论指出，生土材料的热工性能可实现较好预测，但水蒸气阻力高度依赖测试所用的平均相对湿度。
+
+该论文为 SAGE 订阅制文章，非开放获取，目前仅核实摘要内容。数据库公开获取路径、具体拟合公式及样本分布细节需待全文确认。 对你：给客户和设计院提供夯土、土砖热工与透湿数据时，可据此解释为何湿杯/干杯法测出的透气性差异大。</description></item><item><title>法国夯土房开裂坍塌判例汇总：水泥抹面与保温板致损被判高额赔偿</title><link>https://kohenavocats.fr/2026/12/25/maison-en-pise-fissuree-humide-effondree-assurance-refuse-indemnisation/</link><guid isPermaLink="false">47787aafead8</guid><pubDate>Sat, 26 Dec 2026 08:00:00 +0800</pubDate><category>行业与市场</category><description>12月25日，巴黎律师Reda Kohen依据法国最高法院Judilibre与Légifrance公开判例库发文，梳理夯土住宅开裂、返潮或坍塌后向保险公司、施工方及卖家追责的司法规则。文中援引里昂司法法院2025年6月10日（RG 22/01358）司法鉴定称，夯土受潮到一定阶段会“不可逆转”地丧失承载力；保险公司若仅用模糊的“缺乏维护”条款拒赔，在司法实践中常被推翻。
 
 多起判例直接指向不透气做法。里昂上诉法院2024年9月4日（n° 22/01673）援引鉴定指出，含水泥抹面不适用于夯土墙，因其阻断墙体与空气的水汽交换。具体赔付包括：布雷斯地区布尔格司法法院2025年5月15日（RG 23/01686）对贴聚苯乙烯保温板阻断墙体呼吸案判赔14,818欧元返工费及6,000欧元不便费；里昂司法法院2025年6月10日对抹面覆盖石质勒脚阻断蒸发案判赔10,780欧元返工费；里昂上诉法院2023年9月20日对刷水泥抹面后凿除致坍塌案判赔117,703.83欧元工程费。另有里永上诉法院2024年5月14日（n° 22/01444）在黏土干旱沉降案中判保险赔付58万欧元。
 
@@ -198,8 +202,4 @@ Mackison认为，图纸无法完全预知材料和工艺的细微变化，需要
 
 素土平均抗压0.17兆帕，15%废石灰为1.60兆帕（约9.2倍），石灰加纤维1.31兆帕，8%水泥2.09兆帕。除佐格博多梅的石灰加纤维配方为0.81兆帕外，其余稳定配方都超过承重砌体常用的1兆帕门槛。加1%纤维后抗压普遍下降，佐格博多梅降幅达45.5%，达萨祖梅仅3.0%。抗折则相反：石灰加纤维四种土平均0.367兆帕，比单用石灰的0.320兆帕高14.7%；在达萨祖梅，石灰加纤维为0.444兆帕，与8%水泥的0.440兆帕在统计上无显著差别。
 
-作者写明：耐水性没有直接测试，文中保留系数只是文献中的参考值；稳定土未另做最优含水率；纤维阻裂机制也未做微观验证；经济性待确认。作者认为，承重砌体更适合单用废石灰，抗折要求更高的非承重构件可考虑加纤维，须按土种分别试验。 对你：废石灰15%、纤维1%的数据可作压土砖稳化参考，但耐水性未测，且四种土对纤维反应差别很大。</description></item><item><title>论文：干旱区生土遗址“结皮-疏松-本体”的水热机制</title><link>https://doi.org/10.1038/s40494-026-03134-x</link><guid isPermaLink="false">c10fab925147</guid><pubDate>Sun, 22 Nov 2026 08:00:00 +0800</pubDate><category>研究论文</category><description>这篇论文由兰州大学与敦煌研究院合作，2026年11月21日在 npj Heritage Science 开放获取发表，通讯作者是兰州大学的 Wentao Shi 和 Ping Liu，国家自然科学基金 42267023 资助。研究针对干旱区生土遗址表层风化形成的“结皮-疏松-本体”三层结构，做了水分吸附-脱附、热物性测量和显微结构分析。
-
-结果显示，三层的水分行为不同：疏松层促进液态水入渗并持水，本体层负责毛细重分布，结皮层限制液态水进入，但仍允许水汽交换。作者认为，控制这些差异的主要是孔隙结构，而不是矿物成分。
-
-在温度梯度、吸力变化和干湿循环下，水分重分布可能使水在疏松层积聚，并在表面形成结皮。摘要未写明取样遗址、孔隙尺寸和具体热物性数据。 对你：土墙若出现表层结皮、内层疏松，文中指疏松层会蓄水，结皮挡液态水但仍透汽，病害可能出在层间水分重分布。</description></item></channel></rss>
+作者写明：耐水性没有直接测试，文中保留系数只是文献中的参考值；稳定土未另做最优含水率；纤维阻裂机制也未做微观验证；经济性待确认。作者认为，承重砌体更适合单用废石灰，抗折要求更高的非承重构件可考虑加纤维，须按土种分别试验。 对你：废石灰15%、纤维1%的数据可作压土砖稳化参考，但耐水性未测，且四种土对纤维反应差别很大。</description></item></channel></rss>
