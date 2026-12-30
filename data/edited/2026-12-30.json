@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-30",
+  "editor": "Grok Bot",
+  "edited_at": "2026-12-30T09:18:00+08:00",
+  "lead": "今日精选1篇、简讯1篇。精选为《Computers and Geotechnics》夯土受压破坏研究，对比素夯土、10%水泥和2%黄原胶夯土，显示2%黄原胶可有效延缓开裂；简讯收录阿根廷门多萨土坯抗震加固模拟摘要。",
+  "actions": [
+    "跟踪2%黄原胶等生物聚合物稳定夯土的韧性配方，对比10%水泥夯土在成本、抗压与抗脆断上的取舍。"
+  ],
+  "items": [
+    {
+      "id": "b6be11ec46eb",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 7,
+        "nov": 8,
+        "cred": 9,
+        "reson": 9,
+        "act": 6
+      },
+      "score": 78,
+      "title_zh": "论文：夯土受压渐进破坏与黄原胶延缓开裂的三维声发射-DIC研究",
+      "summary_zh": "Daozhe Zheng等在《Computers and Geotechnics》发表论文，耦合三维声发射与DIC分析素夯土、10%水泥及2%黄原胶夯土受压破坏。DIC更新坐标将P95定位误差从4.394毫米降至0.998毫米；10%水泥峰值最高但突降，2%黄原胶延缓开裂。",
+      "for_you": "夯土加10%水泥虽提强但仍脆性突坏，2%黄原胶等生物聚合物能延缓开裂，可作低水泥韧性配方研究方向。",
+      "source_read": "abstract",
+      "body_zh": "Daozhe Zheng、Annan Zhou与Kai Sun在Elsevier旗下期刊《Computers and Geotechnics》（2027年5月期，CC-BY 4.0开放获取）发表研究。论文指出，现有夯土研究多集中在强度测试和破坏后观察，加载过程中内部损伤、表面应变局部化与裂缝扩展的耦合演变仍不清晰。团队将三维声发射（AE）与数字图像相关（DIC）耦合，在单轴压缩下对比素夯土（URE）、水泥稳定夯土（CSRE）和黄原胶稳定夯土（XGRE）的多尺度渐进破坏，考察宏观响应、波形演变、时频特征与声发射源定位。\n\n方法上，作者利用DIC测得的变形数据，在加载过程中实时更新现有声发射定位流程里的传感器坐标，并通过试验重定位与合成正反演测试验证。在第VI阶段使用完整12通道阵列进行100次合成实现时，采用DIC更新坐标的平均P95定位误差为0.998毫米，而固定坐标为4.394毫米。材料对比表明，素夯土早期即出现损伤集中并在峰后迅速退化；10%水泥稳定夯土获得最高峰值应力，但同样较早发生损伤局部化并突然软化；2%黄原胶稳定夯土有效延缓应变局部化与裂缝张开，声发射源分布更广且更持久。\n\n该文为开放获取，但脚本目前仅能读取ScienceDirect摘要页，正文中的土料配比、具体峰值应力与加载分期尚未提取，已标为需浏览器补读全文。",
+      "key_facts": [
+        {
+          "k": "期刊",
+          "v": "Computers and Geotechnics（2027年5月期）"
+        },
+        {
+          "k": "对比材料",
+          "v": "素夯土、10%水泥夯土、2%黄原胶夯土"
+        },
+        {
+          "k": "定位误差",
+          "v": "12通道第VI阶段平均P95由4.394降至0.998 mm"
+        },
+        {
+          "k": "主要发现",
+          "v": "10%水泥峰值最高但突降，2%黄原胶延缓开裂"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "The 10% CSRE condition reached the highest peak stress",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "a9ce7e544fc7",
+      "decision": "drop",
+      "drop_reason": "low_score",
+      "scores": {
+        "sig": 3,
+        "nov": 2,
+        "cred": 5,
+        "reson": 6,
+        "act": 2
+      },
+      "score": 33,
+      "note": "2021年保加利亚ArCivE会议综述旧文补登DOI，仅概述1998-2017年既有标准与常规参数，无新数据或可落地信息",
+      "category": "research"
+    },
+    {
+      "id": "0a5cccb50fb3",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 4,
+        "nov": 4,
+        "cred": 6,
+        "reson": 7,
+        "act": 4
+      },
+      "score": 47,
+      "title_zh": "论文：阿根廷门多萨土坯民居抗震加固非线性模拟",
+      "summary_zh": "阿根廷UTN门多萨团队在XLII MECOM发表开放获取摘要，参照秘鲁NTE E.080规范，用Robot软件对比素土坯与加固土坯民居非线性抗震响应，显示加固可显著降变形并增强整体性。",
+      "source_read": "full"
+    },
+    {
+      "id": "4190842f7cb8",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "YouTube频道2026年工作坊回顾及50美元线上课程年末促销广告，无实质技术或行业信息"
+    }
+  ]
+}
