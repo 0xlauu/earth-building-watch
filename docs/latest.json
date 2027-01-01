@@ -1,45 +1,49 @@
 {
- "date": "2026-12-31",
- "lead": "今日精选2篇、简讯1篇。精选分别给出玉米淀粉+大麻纤维压缩土砖（抗压3.21 MPa、导热降10%）的全文实测，以及互锁土砖干砌砌体仅发挥单砖20%–30%强度的试验结果；简讯收录海藻酸钠原位交联生土耐久性题录。",
+ "date": "2027-01-01",
+ "lead": "今日精选2篇、简讯2篇。精选分别给出羊毛纤维+回收木屑压缩稳定土砖（0.15%羊毛为热湿力学平衡点）的试验结果，以及福建永定土楼匠人3:2黄红土夯土配方的全文记录与复现；简讯收塔尔沙漠土纤维夯土论文及苏丹生土遗产保护项目。",
  "actions": [
-  "试做2.5%玉米淀粉凝胶+0.5%麻纤维压缩土砖小样，重点核验干燥收缩开裂与浸水耐久。",
-  "评估互锁压缩土砖方案时，按单砖强度的20%–30%保守折减并优先保证灌浆孔道连续。"
+  "生土砖或抹面试掺动物纤维时，先在0.15%干土重附近梯度试样，避免超0.25%团聚掉强。",
+  "参考永定土楼3:2黄红土复配与现场含水、干密度实测，整理无水泥夯土配比对照卡。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2026-12-31.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2027-01-01.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W53.html",
  "counts": {
   "pick": 2,
-  "brief": 1,
-  "drop": 2,
+  "brief": 2,
+  "drop": 9,
   "merged": 0
  },
  "picks": [
   {
-   "title": "论文：玉米淀粉与大麻纤维复合稳定压缩土砖的力学与热工性能",
+   "title": "论文：羊毛纤维与回收木屑复合稳定压缩土砖的热湿及力学性能",
    "category": "研究论文",
-   "score": 74,
-   "for_you": "做无水泥压缩土砖时，淀粉加少量麻纤维可兼顾强度与保温；但收缩会变大，投产前需先测干燥开裂和耐水性。",
-   "body_zh": "法国ESTP与科特迪瓦INP-HB研究团队在ICATH 2026会议及MDPI《Engineering Proceedings》报告，他们将法国Vairé采石场砂质土（70%）与Champs-sur-Marne高塑性黏土（30%）配成Mix70/30混合土，经120 bar静压成型，在20±2℃、相对湿度50%–60%下自然养护28天，对比五组压缩土砖。\n\n五组分别为素土砖UB、5%水泥砖BC5（CEM I 52.5N）、2.5%玉米淀粉凝胶砖BS2.5、2.5%淀粉加0.5%大麻纤维砖BS2.5F0.5及0.5%麻纤维砖BF0.5。按ASTM C67-07a测试半砖抗压强度：素砖为1.00 MPa，单掺淀粉升至2.10 MPa，淀粉加麻纤维达3.21 MPa，5%水泥组最高为7.58 MPa。BS2.5F0.5体积密度升至1970 kg/m³（较素砖增15%），孔隙率从36.85%降至26.91%。热工测试显示，素砖导热系数0.4 W/(m·K)；单掺麻纤维反而使导热升15%至0.46 W/(m·K)，而BS2.5F0.5降至0.36 W/(m·K)（降10%），比热容提高11.37%。\n\n该配方的短板是干燥体积收缩偏高：BS2.5F0.5达3.07%，高于素砖的2.13%和水泥组的1.79%。此外，论文未报告浸水或干湿循环等耐久试验，且文中第3.2节与第3.5节对水泥组收缩率分别写作1.79%与1.21%，存在轻微出入。",
-   "source_read": "full",
-   "url": "https://doi.org/10.3390/engproc2026168111",
-   "source": "Engineering Proceedings"
+   "score": 75,
+   "for_you": "做生土砖或抹面掺动物纤维时，0.15%左右是热工、抗渗与强度的平衡点；超0.25%易团聚，抗压会骤降。",
+   "body_zh": "2026年12月31日，Soukaina Karfaoui、Said Bouzit、Francesca Merli、Cinzia Buratti等十位作者在爱思唯尔期刊《Journal of Building Engineering》在线发表研究论文。文章以压缩稳定土砖（CSEB）为对象，在每组固定掺入6 wt.%水泥与1 wt.%回收木屑的基础上，设计了7组配方，测试干土质量0至1 wt.%羊毛纤维掺量对热工、湿工、力学与微观结构的影响。\n\n试验结果显示，羊毛掺量升高可显著改善隔热，1 wt.%时导热系数降至0.461 W/(m·K)，较无羊毛对照组降低39.1%，热扩散率总体亦呈下降趋势。毛细吸水呈非单调变化，0.25 wt.%组吸水系数最低，为4.83 g/(cm²·min^0.5)，较对照降幅达82.4%。但抗压强度在掺量超过0.15 wt.%后持续下滑，从对照组的6.8 MPa降至0.25 wt.%组的2.45 MPa，1 wt.%组进一步跌至1.22 MPa。扫描电镜与能谱（SEM/EDS）观测表明，0.15 wt.%试样局部纤维分散较好，而0.25 wt.%试样已出现纤维团聚和界面孔隙。\n\n作者在摘要中明确指出，0.15 wt.%这一推荐配比基于圆柱试样的有限实验室数据；研究未开展干湿循环、抗侵蚀及生物降解等长期耐久性测试。本文为非开放获取论文，以上内容仅据出版商页面摘要与亮点整理。",
+   "source_read": "abstract",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352710226029529",
+   "source": "Journal of Building Engineering"
   },
   {
-   "title": "论文：干砌互锁压缩土砖砌体的槽口几何与灌浆力学性能研究",
+   "title": "论文：福建永定土楼夯土匠人配方记录、室内复现与历史墙体残片比对",
    "category": "研究论文",
-   "score": 73,
-   "for_you": "推干砌互锁土砖时，不能直接按单砖强度估算墙体承载力；应控制砖面平整度，并优化灌浆孔道连续性。",
-   "body_zh": "S. Saari、B. H. Abu Bakar等十一位研究者在ASCE《Journal of Architectural Engineering》（2027年3月刊，2026年12月上线）测试了互锁压缩土砖（ICEB）干砌砌体的力学表现，评估材料强度、槽口几何形状与灌浆对砌体性能的影响。试验覆盖墙体、梁、柱和半砖四种砌体构型，分别进行轴向受压和四点弯曲试验，并通过应变测量求取弹性模量和泊松比。\n\n结果显示，砌体轴压强度介于2.7至4.6 MPa，仅为单块砖强度的20%–30%。作者指出，干砌接触不完全、应力分布不均以及砖与灌浆界面粘结有限，导致强度发挥率偏低，轴压破坏以竖向劈裂和界面脱粘为主。抗弯性能主要由灌浆体积和连续性决定，灌浆通道更大更连续的梁和半砖构型抗弯强度最高，约0.33 MPa。测得弹性模量在2417至6600 MPa之间，泊松比在0.08至0.26之间，增加灌浆约束可提高刚度并减小横向变形。\n\n相关性分析显示灌浆体积与砌体强度、刚度呈高度正相关（r = 0.90–0.95），但作者提醒数据集有限，仅能视作趋势参考。本篇非开放获取，以上内容仅据摘要整理，单砖配比、灌浆配方及养护细节未在摘要中披露。",
-   "source_read": "abstract",
-   "url": "https://doi.org/10.1061/jaeied.aeeng-2373",
-   "source": "Journal of Architectural Engineering"
+   "score": 74,
+   "for_you": "传统永定土楼夯土靠3:2黄红土复配与高含水手感控密，可作国内无水泥夯土配比参考，但仍缺耐久验证。",
+   "body_zh": "2026年12月31日，Ang Li与Qian Zheng在开放获取期刊《Journal of Design for Resilience in Architecture & Planning》第7卷特刊发表研究论文。作者跟踪调研福建永定土楼现役夯土匠人Jiang Shufan与Jiang Jiantuan父子的取土配料与夯筑工艺，并在土工实验室复现试样（CSTY），与Nanchang Lou一块历史夯土墙残片（NCL-FJ1）开展初步矿物与元素比对。\n\n现场记录显示，匠人将本地黏性黄土（YZBT-2）与黏质红土（YZHT-1）按3:2配比，不设固定水土比，凭手感加水闷料；现场使用7.5 kg木杵（3×3 cm铁夯头、约1 m落距）分3层各10 cm夯筑成30 cm高一皮。3个现场环刀试样实测含水率26.9%–27.8%，湿密度1.96–2.01 g/cm³，平均干密度1.56 g/cm³。室内采用0.5 kg夯锤（落距0.272 m）对直径5 cm、高10 cm试样单层夯击约210次，测得干密度1.64 g/cm³，比现场均值高约5.1%。XRD分析显示，按3:2推算的复现土石英占91.2%、总长石2.2%，历史残片实测石英94.0%、总长石3.0%；SEM-EDS微区分析测得复现样钾0.4–1.1 wt.%、钠0.0–0.1 wt.%，历史残片钾1.2–1.8 wt.%、钠0.1–0.2 wt.%。\n\n作者强调，本次仅比对一块历史墙片，未独立测试复现样XRD，且室内单层成型与现场分层夯筑边界不同；所得数据不能证明历史墙体原用该配方，也不能直接作为修缮验收指标，仅作后续多样本与暴露试验的候选监测指标。",
+   "source_read": "full",
+   "url": "https://drarch.org/index.php/drarch/article/view/824",
+   "source": "Journal of Design for Resilience in Architecture and Planning"
   }
  ],
  "briefs": [
   {
-   "title": "论文：原位交联提升海藻酸钠稳定富高岭土生土材料耐久性",
-   "url": "https://doi.org/10.1016/j.conbuildmat.2026.149357"
+   "title": "HERITΛGE启动苏丹希拉特栋古拉生土建筑遗产保护项目",
+   "url": "https://popular-archaeology.com/article/herit%ce%bbge-launches-project-to-safeguard-earthen-architecture-in-sudan/"
+  },
+  {
+   "title": "论文：塔尔沙漠土水泥稳定夯土掺聚丙烯纤维的抗压强度试验",
+   "url": "https://grsh.org/journal1/index.php/ijeet/article/view/254"
   }
  ]
 }

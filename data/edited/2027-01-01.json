@@ -1,0 +1,211 @@
+{
+  "date": "2027-01-01",
+  "editor": "Grok Bot",
+  "edited_at": "2027-01-01T09:18:00+08:00",
+  "lead": "今日精选2篇、简讯2篇。精选分别给出羊毛纤维+回收木屑压缩稳定土砖（0.15%羊毛为热湿力学平衡点）的试验结果，以及福建永定土楼匠人3:2黄红土夯土配方的全文记录与复现；简讯收塔尔沙漠土纤维夯土论文及苏丹生土遗产保护项目。",
+  "actions": [
+    "生土砖或抹面试掺动物纤维时，先在0.15%干土重附近梯度试样，避免超0.25%团聚掉强。",
+    "参考永定土楼3:2黄红土复配与现场含水、干密度实测，整理无水泥夯土配比对照卡。"
+  ],
+  "items": [
+    {
+      "id": "96adb1ff6738",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 7,
+        "nov": 7,
+        "cred": 9,
+        "reson": 8,
+        "act": 7
+      },
+      "score": 75,
+      "title_zh": "论文：羊毛纤维与回收木屑复合稳定压缩土砖的热湿及力学性能",
+      "summary_zh": "Soukaina Karfaoui等在《Journal of Building Engineering》发表试验（摘要）：在含6%水泥和1%木屑的压缩土砖中掺0–1%羊毛纤维，0.15%组综合最优，导热降13.3%、毛细吸水降52.9%，抗压保持5.2 MPa。",
+      "for_you": "做生土砖或抹面掺动物纤维时，0.15%左右是热工、抗渗与强度的平衡点；超0.25%易团聚，抗压会骤降。",
+      "url_override": "https://www.sciencedirect.com/science/article/abs/pii/S2352710226029529",
+      "source_read": "abstract",
+      "body_zh": "2026年12月31日，Soukaina Karfaoui、Said Bouzit、Francesca Merli、Cinzia Buratti等十位作者在爱思唯尔期刊《Journal of Building Engineering》在线发表研究论文。文章以压缩稳定土砖（CSEB）为对象，在每组固定掺入6 wt.%水泥与1 wt.%回收木屑的基础上，设计了7组配方，测试干土质量0至1 wt.%羊毛纤维掺量对热工、湿工、力学与微观结构的影响。\n\n试验结果显示，羊毛掺量升高可显著改善隔热，1 wt.%时导热系数降至0.461 W/(m·K)，较无羊毛对照组降低39.1%，热扩散率总体亦呈下降趋势。毛细吸水呈非单调变化，0.25 wt.%组吸水系数最低，为4.83 g/(cm²·min^0.5)，较对照降幅达82.4%。但抗压强度在掺量超过0.15 wt.%后持续下滑，从对照组的6.8 MPa降至0.25 wt.%组的2.45 MPa，1 wt.%组进一步跌至1.22 MPa。扫描电镜与能谱（SEM/EDS）观测表明，0.15 wt.%试样局部纤维分散较好，而0.25 wt.%试样已出现纤维团聚和界面孔隙。\n\n作者在摘要中明确指出，0.15 wt.%这一推荐配比基于圆柱试样的有限实验室数据；研究未开展干湿循环、抗侵蚀及生物降解等长期耐久性测试。本文为非开放获取论文，以上内容仅据出版商页面摘要与亮点整理。",
+      "key_facts": [
+        {
+          "k": "基准配比",
+          "v": "6 wt.%水泥 + 1 wt.%回收木屑 + 0–1 wt.%羊毛"
+        },
+        {
+          "k": "平衡配比",
+          "v": "0.15 wt.%羊毛：抗压5.2 MPa，导热-13.3%"
+        },
+        {
+          "k": "抗压变化",
+          "v": "对照6.8 → 0.25%组2.45 → 1%组1.22 MPa"
+        },
+        {
+          "k": "最低导热",
+          "v": "1 wt.%羊毛达0.461 W/(m·K)（-39.1%）"
+        },
+        {
+          "k": "最低吸水",
+          "v": "0.25 wt.%羊毛4.83 g/(cm²·min^0.5)（-82.4%）"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Sheep wool reduced thermal conductivity by up to 39.1% at 1 wt.%.",
+          "lang": "en"
+        },
+        {
+          "text": "Capillary water absorption decreased by up to 82.4% at 0.25 wt.% wool.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "c8b8ba362b15",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 7,
+        "nov": 7,
+        "cred": 8,
+        "reson": 9,
+        "act": 7
+      },
+      "score": 74,
+      "title_zh": "论文：福建永定土楼夯土匠人配方记录、室内复现与历史墙体残片比对",
+      "summary_zh": "Ang Li与Qian Zheng在《DRArch》发表开放获取全文：记录福建永定匠人3:2黄红土夯土配方，现场环刀含水率26.9%–27.8%、干密度1.56 g/cm³；室内复现样干密度1.64 g/cm³，与历史墙片均以石英为主。",
+      "for_you": "传统永定土楼夯土靠3:2黄红土复配与高含水手感控密，可作国内无水泥夯土配比参考，但仍缺耐久验证。",
+      "url_override": "https://drarch.org/index.php/drarch/article/view/824",
+      "source_read": "full",
+      "body_zh": "2026年12月31日，Ang Li与Qian Zheng在开放获取期刊《Journal of Design for Resilience in Architecture & Planning》第7卷特刊发表研究论文。作者跟踪调研福建永定土楼现役夯土匠人Jiang Shufan与Jiang Jiantuan父子的取土配料与夯筑工艺，并在土工实验室复现试样（CSTY），与Nanchang Lou一块历史夯土墙残片（NCL-FJ1）开展初步矿物与元素比对。\n\n现场记录显示，匠人将本地黏性黄土（YZBT-2）与黏质红土（YZHT-1）按3:2配比，不设固定水土比，凭手感加水闷料；现场使用7.5 kg木杵（3×3 cm铁夯头、约1 m落距）分3层各10 cm夯筑成30 cm高一皮。3个现场环刀试样实测含水率26.9%–27.8%，湿密度1.96–2.01 g/cm³，平均干密度1.56 g/cm³。室内采用0.5 kg夯锤（落距0.272 m）对直径5 cm、高10 cm试样单层夯击约210次，测得干密度1.64 g/cm³，比现场均值高约5.1%。XRD分析显示，按3:2推算的复现土石英占91.2%、总长石2.2%，历史残片实测石英94.0%、总长石3.0%；SEM-EDS微区分析测得复现样钾0.4–1.1 wt.%、钠0.0–0.1 wt.%，历史残片钾1.2–1.8 wt.%、钠0.1–0.2 wt.%。\n\n作者强调，本次仅比对一块历史墙片，未独立测试复现样XRD，且室内单层成型与现场分层夯筑边界不同；所得数据不能证明历史墙体原用该配方，也不能直接作为修缮验收指标，仅作后续多样本与暴露试验的候选监测指标。",
+      "key_facts": [
+        {
+          "k": "传统土料配比",
+          "v": "永定黄土(YZBT-2) : 红土(YZHT-1) = 3:2"
+        },
+        {
+          "k": "现场实测参数",
+          "v": "含水率26.9%–27.8%，平均干密度1.56 g/cm³"
+        },
+        {
+          "k": "室内复现参数",
+          "v": "φ5×10 cm单层夯约210次，干密度1.64 g/cm³"
+        },
+        {
+          "k": "现场夯具工艺",
+          "v": "7.5 kg木杵+3×3 cm铁头，3×10 cm分层夯"
+        },
+        {
+          "k": "主要矿物(XRD)",
+          "v": "推算复现样石英91.2%，历史残片实测94.0%"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "Dry density was measured directly rather than inferred from the mixing ratio.",
+          "lang": "en"
+        },
+        {
+          "text": "Both compositions are quartz-dominant.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "cd406339f99e",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 5,
+        "cred": 6,
+        "reson": 7,
+        "act": 6
+      },
+      "score": 58,
+      "title_zh": "论文：塔尔沙漠土水泥稳定夯土掺聚丙烯纤维的抗压强度试验",
+      "summary_zh": "Sahito等在《IJEET》发表全文：80%沙漠砂+20%高岭土+15%水泥夯土，28天抗压在0.5%聚丙烯纤维时达峰值19.56 MPa（+37.6%），1%时跌至12.57 MPa；未测耐久。",
+      "url_override": "https://grsh.org/journal1/index.php/ijeet/article/view/254",
+      "source_read": "full"
+    },
+    {
+      "id": "4ab6e287110d",
+      "decision": "brief",
+      "category": "heritage",
+      "scores": {
+        "sig": 7,
+        "nov": 6,
+        "cred": 7,
+        "reson": 5,
+        "act": 5
+      },
+      "score": 62,
+      "title_zh": "HERITΛGE启动苏丹希拉特栋古拉生土建筑遗产保护项目",
+      "summary_zh": "12月30日，遗产管理组织HERITΛGE联合苏丹国家文物与博物馆总署（NCAM）启动为期8个月的保护项目，获CORA基金会资助，涵盖危房应急加固、传统努比亚生土口述技艺记录与开放数字档案建设。",
+      "url_override": "https://popular-archaeology.com/article/herit%ce%bbge-launches-project-to-safeguard-earthen-architecture-in-sudan/",
+      "source_read": "full"
+    },
+    {
+      "id": "547111278115",
+      "decision": "drop",
+      "drop_reason": "low_score",
+      "scores": {
+        "sig": 3,
+        "nov": 2,
+        "cred": 5,
+        "reson": 3,
+        "act": 2
+      },
+      "score": 31,
+      "note": "乍得Festival Dary 2026展位简短文化介绍，仅提及Mousgoum生土穹顶屋高度与传统用途，无工艺、保护或行业实质信息。",
+      "category": "heritage"
+    },
+    {
+      "id": "9784ecdf038f",
+      "decision": "drop",
+      "drop_reason": "duplicate",
+      "note": "设计周报汇总；其中Tuckey Design Studio夯土宅获2026年RIBA年度住宅奖已在2026-12-24精选发布，无新增信息。"
+    },
+    {
+      "id": "c9dbc78a2b60",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "水产养殖论文（土池鲤鱼营养成分），与生土建筑无关。"
+    },
+    {
+      "id": "22bee91cdaa4",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "水产养殖论文（土池鲤鱼放养密度），与生土建筑无关。"
+    },
+    {
+      "id": "c4c23d7cbd64",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "法国灯具与服装手工作坊报道，与生土建筑材料无关。"
+    },
+    {
+      "id": "f3798a2b9839",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "撒丁岛瓦莱莫萨文旅寻根软文，生土只是背景，无实质信息。"
+    },
+    {
+      "id": "745b493929cc",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "美食生活帖，仅标题提及土坯房，与生土建筑无关。"
+    },
+    {
+      "id": "d6007fbf5c8d",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "面料与室内展陈设计报道，无生土建筑或材料实质信息。"
+    },
+    {
+      "id": "25678e2d96b5",
+      "decision": "drop",
+      "drop_reason": "irrelevant",
+      "note": "农耕民俗故居博物馆藏品介绍，生土只是背景，无实质信息。"
+    }
+  ]
+}
