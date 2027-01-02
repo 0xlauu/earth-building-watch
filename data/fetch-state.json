@@ -1,6 +1,6 @@
 {
  "isceah": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -11,10 +11,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 10,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "amaco": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -25,10 +25,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 12,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "proterra": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -39,10 +39,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 10,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "clayworks": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -53,10 +53,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 11,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "claytec": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -67,10 +67,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 16,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "lehmtonerde": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -81,10 +81,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 23,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "ebuki": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -95,10 +95,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 18,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "unesco-whc": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -109,22 +109,22 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 0,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "crossref": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "ever_ok": true,
   "entries": 240,
-  "matched": 46,
-  "new_pending": 5,
+  "matched": 52,
+  "new_pending": 4,
   "new_archived": 0,
-  "total_collected": 211,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "total_collected": 215,
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "cbm": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -135,10 +135,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 1,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "ijah": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -149,10 +149,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 14,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "dezeen": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 3,
@@ -163,10 +163,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 70,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "archdaily": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -177,10 +177,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 7,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "archdaily-cn": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -191,86 +191,56 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 7,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "gnews-en": {
-  "last_run": "2027-01-01T09:12:18+08:00",
-  "ok": true,
-  "http": 200,
-  "members_ok": 1,
-  "members_total": 1,
+  "last_run": "2027-01-02T09:14:52+08:00",
+  "ok": false,
+  "error": "RuntimeError: https://news.google.com/rss/search?q=%22rammed+earth%22+OR+%22earthen+architecture%22+OR+%22clay+plaster%22+OR+%22compressed+earth+block%22+when:7d&hl=en-US&gl=US&ceid=US:en: HTTPError HTTP Error 503:",
   "ever_ok": true,
-  "entries": 8,
-  "matched": 8,
-  "new_pending": 2,
-  "new_archived": 6,
   "total_collected": 174,
   "last_ok": "2027-01-01T09:12:18+08:00"
  },
  "gnews-zh": {
-  "last_run": "2027-01-01T09:12:18+08:00",
-  "ok": true,
-  "http": 200,
-  "members_ok": 1,
-  "members_total": 1,
+  "last_run": "2027-01-02T09:14:52+08:00",
+  "ok": false,
+  "error": "RuntimeError: https://news.google.com/rss/search?q=%E5%A4%AF%E5%9C%9F%E5%BB%BA%E7%AD%91+OR+%E7%94%9F%E5%9C%9F%E5%BB%BA%E7%AD%91+OR+%E5%9C%9F%E5%9D%AF%E6%88%BF+OR+%E7%94%9F%E5%9C%9F%E6%9D%90%E6%96%99+OR+%E5%A4%AF%E5",
   "ever_ok": true,
-  "entries": 9,
-  "matched": 9,
-  "new_pending": 2,
-  "new_archived": 5,
   "total_collected": 199,
   "last_ok": "2027-01-01T09:12:18+08:00"
  },
  "gnews-fr": {
-  "last_run": "2027-01-01T09:12:18+08:00",
-  "ok": true,
-  "http": 200,
-  "members_ok": 1,
-  "members_total": 1,
+  "last_run": "2027-01-02T09:14:52+08:00",
+  "ok": false,
+  "error": "RuntimeError: https://news.google.com/rss/search?q=%22pis%C3%A9%22+OR+%22terre+crue%22+when:7d&hl=fr&gl=FR&ceid=FR:fr: HTTPError HTTP Error 429: Too Many Requests",
   "ever_ok": true,
-  "entries": 6,
-  "matched": 6,
-  "new_pending": 2,
-  "new_archived": 3,
   "total_collected": 155,
   "last_ok": "2027-01-01T09:12:18+08:00"
  },
  "gnews-de": {
-  "last_run": "2027-01-01T09:12:18+08:00",
-  "ok": true,
-  "http": 200,
-  "members_ok": 1,
-  "members_total": 1,
+  "last_run": "2027-01-02T09:14:52+08:00",
+  "ok": false,
+  "error": "RuntimeError: https://news.google.com/rss/search?q=Lehmbau+OR+Stampflehm+OR+Lehmputz+when:7d&hl=de&gl=DE&ceid=DE:de: HTTPError HTTP Error 503: Service Unavailable",
   "ever_ok": true,
-  "entries": 2,
-  "matched": 2,
-  "new_pending": 0,
-  "new_archived": 2,
   "total_collected": 51,
   "last_ok": "2027-01-01T09:12:18+08:00"
  },
  "gnews-es": {
-  "last_run": "2027-01-01T09:12:18+08:00",
-  "ok": true,
-  "http": 200,
-  "members_ok": 1,
-  "members_total": 1,
+  "last_run": "2027-01-02T09:14:52+08:00",
+  "ok": false,
+  "error": "RuntimeError: https://news.google.com/rss/search?q=%22construcci%C3%B3n+con+tierra%22+OR+%22arquitectura+de+tierra%22+OR+%22tierra+apisonada%22+OR+%22casa+de+tapial%22+when:7d&hl=es-419&gl=MX&ceid=MX:es-419: HTTPEr",
   "ever_ok": true,
-  "entries": 1,
-  "matched": 1,
-  "new_pending": 1,
-  "new_archived": 0,
   "total_collected": 83,
   "last_ok": "2027-01-01T09:12:18+08:00"
  },
  "_last_fetch": {
-  "at": "2027-01-01T09:12:18+08:00",
+  "at": "2027-01-02T09:14:52+08:00",
   "bootstrap": false,
   "sources": 32,
-  "ok": 32,
-  "seen": 1615,
-  "new_pending": 13,
-  "new_archived": 20
+  "ok": 24,
+  "seen": 1449,
+  "new_pending": 5,
+  "new_archived": 0
  },
  "x": {
   "last_run": "2026-10-19T09:05:52+08:00",
@@ -305,7 +275,7 @@
   "total_collected": 73
  },
  "archdaily-tags": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 4,
@@ -316,10 +286,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 28,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "archdaily-cn-tags": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 3,
@@ -330,10 +300,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 22,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "plataforma-tags": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 5,
@@ -344,10 +314,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 40,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "designboom": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 4,
@@ -358,10 +328,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 24,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "intl-media": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 8,
@@ -372,52 +342,34 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 8,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "gnews-platforms-en": {
-  "last_run": "2027-01-01T09:12:18+08:00",
-  "ok": true,
-  "http": 200,
-  "members_ok": 1,
-  "members_total": 1,
+  "last_run": "2027-01-02T09:14:52+08:00",
+  "ok": false,
+  "error": "RuntimeError: https://news.google.com/rss/search?q=%28%22rammed+earth%22+OR+earthen+OR+adobe+OR+%22mud+brick%22+OR+%22clay+plaster%22+OR+%22compressed+earth%22%29+%28site%3Aworld-architects.com+OR+site%3Adivisare.c",
   "ever_ok": true,
-  "entries": 100,
-  "matched": 100,
-  "new_pending": 0,
-  "new_archived": 3,
   "total_collected": 339,
   "last_ok": "2027-01-01T09:12:18+08:00"
  },
  "gnews-platforms-zh": {
-  "last_run": "2027-01-01T09:12:18+08:00",
-  "ok": true,
-  "http": 200,
-  "members_ok": 1,
-  "members_total": 1,
+  "last_run": "2027-01-02T09:14:52+08:00",
+  "ok": false,
+  "error": "RuntimeError: https://news.google.com/rss/search?q=%28%E5%A4%AF%E5%9C%9F+OR+%E7%94%9F%E5%9C%9F+OR+%E5%9C%9F%E5%9D%AF%29+%28site%3Agooood.cn+OR+site%3Aarchiposition.com%29+when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
   "ever_ok": true,
-  "entries": 7,
-  "matched": 7,
-  "new_pending": 1,
-  "new_archived": 1,
   "total_collected": 41,
   "last_ok": "2027-01-01T09:12:18+08:00"
  },
  "gnews-awards": {
-  "last_run": "2027-01-01T09:12:18+08:00",
-  "ok": true,
-  "http": 200,
-  "members_ok": 1,
-  "members_total": 1,
+  "last_run": "2027-01-02T09:14:52+08:00",
+  "ok": false,
+  "error": "RuntimeError: https://news.google.com/rss/search?q=%28%22materia+award%22+OR+%22TERRA+Award%22+OR+%22Terra+Landscape%22+OR+%22Aga+Khan+Award+for+Architecture%22+OR+%22Obel+Award%22+OR+%22Holcim+Awards%22%29+when%3A",
   "ever_ok": true,
-  "entries": 3,
-  "matched": 3,
-  "new_pending": 0,
-  "new_archived": 0,
   "total_collected": 12,
   "last_ok": "2027-01-01T09:12:18+08:00"
  },
  "obel": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -428,24 +380,28 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 10,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "youtube-org": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
-  "members_ok": 12,
+  "members_ok": 10,
   "members_total": 12,
+  "member_errors": [
+   "conluto: HTTPError HTTP Error 429: Too Many Requests",
+   "Caravane Earth: HTTPError HTTP Error 429: Too Many Requests"
+  ],
   "ever_ok": true,
-  "entries": 159,
-  "matched": 159,
+  "entries": 129,
+  "matched": 129,
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 182,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "eartharchitecture-blog": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 1,
@@ -456,10 +412,10 @@
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 10,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "youtube-makers": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 5,
@@ -467,23 +423,23 @@
   "ever_ok": true,
   "entries": 75,
   "matched": 62,
-  "new_pending": 0,
+  "new_pending": 1,
   "new_archived": 0,
-  "total_collected": 95,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "total_collected": 96,
+  "last_ok": "2027-01-02T09:14:52+08:00"
  },
  "mastodon-tags": {
-  "last_run": "2027-01-01T09:12:18+08:00",
+  "last_run": "2027-01-02T09:14:52+08:00",
   "ok": true,
   "http": 200,
   "members_ok": 8,
   "members_total": 8,
   "ever_ok": true,
   "entries": 114,
-  "matched": 76,
+  "matched": 75,
   "new_pending": 0,
   "new_archived": 0,
   "total_collected": 76,
-  "last_ok": "2027-01-01T09:12:18+08:00"
+  "last_ok": "2027-01-02T09:14:52+08:00"
  }
 }

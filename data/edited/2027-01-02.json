@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-02",
+  "editor": "Grok Bot",
+  "edited_at": "2027-01-02T09:22:00+08:00",
+  "lead": "今日精选1篇、简讯2篇（均为SET会议论文集近期补登DOI）。精选为尼日利亚热湿气候传统土坯房热舒适实测与问卷研究；简讯收韩国传统生土民居分类综述与智利2010年震后生土重建反思。",
+  "actions": [
+    "湿热地区做土坯或泥抹面方案时，配大窗通风与隔热屋面设计，避免只靠墙体蓄热。",
+    "记下250mm土坯墙U值1.987与300mm水泥抹面1.635 W/(m²·K)，作湿热区参考。"
+  ],
+  "items": [
+    {
+      "id": "23e352a8aaac",
+      "decision": "pick",
+      "category": "research",
+      "scores": {
+        "sig": 6,
+        "nov": 5,
+        "cred": 7,
+        "reson": 7,
+        "act": 6
+      },
+      "score": 60,
+      "title_zh": "论文：尼日利亚热湿气候传统土坯民居热舒适实测与住户评估",
+      "summary_zh": "Olutola F. Adekeye等在SET 2023会议（近期补登DOI，全文）调研尼日利亚伊洛林传统土坯房：收回213份问卷并每30分钟记录室内温湿度，热季满意度79.3%、总体满意度92%；250mm土坯墙U值1.987 W/(m²·K)。",
+      "for_you": "湿热区传统土坯墙本身热舒适度高，但窗小通风差与屋面隔热弱是短板，做南方项目需同步配通风与屋面方案。",
+      "url_override": "https://caravelpress.com/proceedings/set/papers/2023.071",
+      "source_read": "full",
+      "body_zh": "英国诺丁汉大学与尼日利亚夸拉州立大学的Olutola F. Adekeye、Lorna Kiamba和Lucelia Rodrigues在2023年第20届可持续能源技术国际会议（SET 2023，近期补登DOI）发表全文研究，评估尼日利亚中北部伊洛林（Ilorin，年均温27.4°C、相对湿度75%）传统晒干土坯民居在热湿气候下的室内热舒适表现。\n\n研究团队在伊洛林三个地方政府辖区发放225份ASHRAE七级热感觉问卷，收回213份有效答卷（性别统计N=212，男109人、女103人），同时按ASHRAE II级现场监测规范，在最热季（1至4月）每隔30分钟记录室内气温与相对湿度。围护结构调研显示，当地常见墙体有两类：300mm厚晒干土坯砖内外各抹15mm水泥砂浆，传热系数U值为1.635 W/(m²·K)；250mm厚晒干土坯砖裸墙或涂牛粪泥抹面，U值为1.987 W/(m²·K)。基于自适应模型推算，当地最热月3月的舒适温度上限分别为27°C（Tn）与30.1°C（Tc）。问卷显示，热季79.3%受访者感到满意、18.4%呈中性，接近ASHRAE-55标准80%–90%的可接受区间；当前总体热舒适评价中，60%满意、30%非常满意、2%极度满意，仅2%不满意、7%未表态。\n\n作者指出，传统土坯房虽能靠热惰性被动调温，但受隐私需求影响开窗偏小，自然风利用率不足；同时瓦楞锌皮或茅草屋面隔热有待改善。论文建议结合现代被动降温手法，在关键位置加大窗洞、引入捕风器并优化屋面保温材料。需注意，文中年龄频数表合计数存在统计笔误，且为2023年会议论文补登。",
+      "key_facts": [
+        {
+          "k": "研究地点",
+          "v": "尼日利亚伊洛林（年均27.4°C，湿度75%）"
+        },
+        {
+          "k": "调研样本",
+          "v": "发225份收回213份问卷，每30分钟记录温湿度"
+        },
+        {
+          "k": "墙体U值",
+          "v": "300mm水泥抹面1.635；250mm牛粪抹面1.987 W/(m²·K)"
+        },
+        {
+          "k": "热季满意度",
+          "v": "79.3%满意、18.4%中性（接近ASHRAE-55的80%）"
+        },
+        {
+          "k": "总体满意度",
+          "v": "92%满意（60%+30%+2%），仅2%不满意"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "79.3 % votes of the total respondents expressed satisfaction in the hot season",
+          "lang": "en"
+        },
+        {
+          "text": "Ilorin traditional adobe buildings provide thermal comfort to their occupants.",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "id": "68b153fe959e",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 4,
+        "nov": 4,
+        "cred": 6,
+        "reson": 5,
+        "act": 3
+      },
+      "score": 44,
+      "title_zh": "论文：韩国传统生土建筑材料与营造类型综述",
+      "summary_zh": "Sang-Hoon Lim等在SET 2017会议（补登DOI，全文）梳理韩国生土民居：分砌筑、抹面、模块化三类，介绍良洞村可拆模板夯土房（Damteul）与礼山稻田土稻草土坯房（Todam）。",
+      "url_override": "https://caravelpress.com/proceedings/set/papers/2017.062",
+      "source_read": "full"
+    },
+    {
+      "id": "9f53bb75c220",
+      "decision": "brief",
+      "category": "research",
+      "scores": {
+        "sig": 4,
+        "nov": 3,
+        "cred": 6,
+        "reson": 4,
+        "act": 3
+      },
+      "score": 40,
+      "title_zh": "论文：2010年智利大地震后中部生土重建潜力与抗震反思",
+      "summary_zh": "Macarena Gaete Cruz在SET 2010会议（补登DOI，全文）回顾智利2010年强震（重建费估200亿美元）中土坯倒塌，指出墙薄与旧裂未修致损，建议结构加固并以生土作填充墙。",
+      "url_override": "https://caravelpress.com/proceedings/set/papers/2010.180",
+      "source_read": "full"
+    },
+    {
+      "id": "72f1211b82a5",
+      "decision": "drop",
+      "drop_reason": "low_score",
+      "category": "research",
+      "scores": {
+        "sig": 3,
+        "nov": 2,
+        "cred": 5,
+        "reson": 5,
+        "act": 2
+      },
+      "score": 32,
+      "note": "2013年会议综述性倡议文，无原创试验数据，仅转引1991-2011年文献"
+    },
+    {
+      "id": "bdb5ddd1ad3b",
+      "decision": "drop",
+      "drop_reason": "noise",
+      "note": "YouTube #shorts短视频，无实质生土资讯内容"
+    }
+  ]
+}

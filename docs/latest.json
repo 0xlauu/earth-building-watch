@@ -1,49 +1,39 @@
 {
- "date": "2027-01-01",
- "lead": "今日精选2篇、简讯2篇。精选分别给出羊毛纤维+回收木屑压缩稳定土砖（0.15%羊毛为热湿力学平衡点）的试验结果，以及福建永定土楼匠人3:2黄红土夯土配方的全文记录与复现；简讯收塔尔沙漠土纤维夯土论文及苏丹生土遗产保护项目。",
+ "date": "2027-01-02",
+ "lead": "今日精选1篇、简讯2篇（均为SET会议论文集近期补登DOI）。精选为尼日利亚热湿气候传统土坯房热舒适实测与问卷研究；简讯收韩国传统生土民居分类综述与智利2010年震后生土重建反思。",
  "actions": [
-  "生土砖或抹面试掺动物纤维时，先在0.15%干土重附近梯度试样，避免超0.25%团聚掉强。",
-  "参考永定土楼3:2黄红土复配与现场含水、干密度实测，整理无水泥夯土配比对照卡。"
+  "湿热地区做土坯或泥抹面方案时，配大窗通风与隔热屋面设计，避免只靠墙体蓄热。",
+  "记下250mm土坯墙U值1.987与300mm水泥抹面1.635 W/(m²·K)，作湿热区参考。"
  ],
  "site": "https://0xlauu.github.io/earth-building-watch/",
- "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2027-01-01.html",
+ "daily_url": "https://0xlauu.github.io/earth-building-watch/daily/2027-01-02.html",
  "weekly_url": "https://0xlauu.github.io/earth-building-watch/weekly/2026-W53.html",
  "counts": {
-  "pick": 2,
+  "pick": 1,
   "brief": 2,
-  "drop": 9,
+  "drop": 2,
   "merged": 0
  },
  "picks": [
   {
-   "title": "论文：羊毛纤维与回收木屑复合稳定压缩土砖的热湿及力学性能",
+   "title": "论文：尼日利亚热湿气候传统土坯民居热舒适实测与住户评估",
    "category": "研究论文",
-   "score": 75,
-   "for_you": "做生土砖或抹面掺动物纤维时，0.15%左右是热工、抗渗与强度的平衡点；超0.25%易团聚，抗压会骤降。",
-   "body_zh": "2026年12月31日，Soukaina Karfaoui、Said Bouzit、Francesca Merli、Cinzia Buratti等十位作者在爱思唯尔期刊《Journal of Building Engineering》在线发表研究论文。文章以压缩稳定土砖（CSEB）为对象，在每组固定掺入6 wt.%水泥与1 wt.%回收木屑的基础上，设计了7组配方，测试干土质量0至1 wt.%羊毛纤维掺量对热工、湿工、力学与微观结构的影响。\n\n试验结果显示，羊毛掺量升高可显著改善隔热，1 wt.%时导热系数降至0.461 W/(m·K)，较无羊毛对照组降低39.1%，热扩散率总体亦呈下降趋势。毛细吸水呈非单调变化，0.25 wt.%组吸水系数最低，为4.83 g/(cm²·min^0.5)，较对照降幅达82.4%。但抗压强度在掺量超过0.15 wt.%后持续下滑，从对照组的6.8 MPa降至0.25 wt.%组的2.45 MPa，1 wt.%组进一步跌至1.22 MPa。扫描电镜与能谱（SEM/EDS）观测表明，0.15 wt.%试样局部纤维分散较好，而0.25 wt.%试样已出现纤维团聚和界面孔隙。\n\n作者在摘要中明确指出，0.15 wt.%这一推荐配比基于圆柱试样的有限实验室数据；研究未开展干湿循环、抗侵蚀及生物降解等长期耐久性测试。本文为非开放获取论文，以上内容仅据出版商页面摘要与亮点整理。",
-   "source_read": "abstract",
-   "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352710226029529",
-   "source": "Journal of Building Engineering"
-  },
-  {
-   "title": "论文：福建永定土楼夯土匠人配方记录、室内复现与历史墙体残片比对",
-   "category": "研究论文",
-   "score": 74,
-   "for_you": "传统永定土楼夯土靠3:2黄红土复配与高含水手感控密，可作国内无水泥夯土配比参考，但仍缺耐久验证。",
-   "body_zh": "2026年12月31日，Ang Li与Qian Zheng在开放获取期刊《Journal of Design for Resilience in Architecture & Planning》第7卷特刊发表研究论文。作者跟踪调研福建永定土楼现役夯土匠人Jiang Shufan与Jiang Jiantuan父子的取土配料与夯筑工艺，并在土工实验室复现试样（CSTY），与Nanchang Lou一块历史夯土墙残片（NCL-FJ1）开展初步矿物与元素比对。\n\n现场记录显示，匠人将本地黏性黄土（YZBT-2）与黏质红土（YZHT-1）按3:2配比，不设固定水土比，凭手感加水闷料；现场使用7.5 kg木杵（3×3 cm铁夯头、约1 m落距）分3层各10 cm夯筑成30 cm高一皮。3个现场环刀试样实测含水率26.9%–27.8%，湿密度1.96–2.01 g/cm³，平均干密度1.56 g/cm³。室内采用0.5 kg夯锤（落距0.272 m）对直径5 cm、高10 cm试样单层夯击约210次，测得干密度1.64 g/cm³，比现场均值高约5.1%。XRD分析显示，按3:2推算的复现土石英占91.2%、总长石2.2%，历史残片实测石英94.0%、总长石3.0%；SEM-EDS微区分析测得复现样钾0.4–1.1 wt.%、钠0.0–0.1 wt.%，历史残片钾1.2–1.8 wt.%、钠0.1–0.2 wt.%。\n\n作者强调，本次仅比对一块历史墙片，未独立测试复现样XRD，且室内单层成型与现场分层夯筑边界不同；所得数据不能证明历史墙体原用该配方，也不能直接作为修缮验收指标，仅作后续多样本与暴露试验的候选监测指标。",
+   "score": 60,
+   "for_you": "湿热区传统土坯墙本身热舒适度高，但窗小通风差与屋面隔热弱是短板，做南方项目需同步配通风与屋面方案。",
+   "body_zh": "英国诺丁汉大学与尼日利亚夸拉州立大学的Olutola F. Adekeye、Lorna Kiamba和Lucelia Rodrigues在2023年第20届可持续能源技术国际会议（SET 2023，近期补登DOI）发表全文研究，评估尼日利亚中北部伊洛林（Ilorin，年均温27.4°C、相对湿度75%）传统晒干土坯民居在热湿气候下的室内热舒适表现。\n\n研究团队在伊洛林三个地方政府辖区发放225份ASHRAE七级热感觉问卷，收回213份有效答卷（性别统计N=212，男109人、女103人），同时按ASHRAE II级现场监测规范，在最热季（1至4月）每隔30分钟记录室内气温与相对湿度。围护结构调研显示，当地常见墙体有两类：300mm厚晒干土坯砖内外各抹15mm水泥砂浆，传热系数U值为1.635 W/(m²·K)；250mm厚晒干土坯砖裸墙或涂牛粪泥抹面，U值为1.987 W/(m²·K)。基于自适应模型推算，当地最热月3月的舒适温度上限分别为27°C（Tn）与30.1°C（Tc）。问卷显示，热季79.3%受访者感到满意、18.4%呈中性，接近ASHRAE-55标准80%–90%的可接受区间；当前总体热舒适评价中，60%满意、30%非常满意、2%极度满意，仅2%不满意、7%未表态。\n\n作者指出，传统土坯房虽能靠热惰性被动调温，但受隐私需求影响开窗偏小，自然风利用率不足；同时瓦楞锌皮或茅草屋面隔热有待改善。论文建议结合现代被动降温手法，在关键位置加大窗洞、引入捕风器并优化屋面保温材料。需注意，文中年龄频数表合计数存在统计笔误，且为2023年会议论文补登。",
    "source_read": "full",
-   "url": "https://drarch.org/index.php/drarch/article/view/824",
-   "source": "Journal of Design for Resilience in Architecture and Planning"
+   "url": "https://caravelpress.com/proceedings/set/papers/2023.071",
+   "source": "SET Proceedings; Proceedings of the 20th International Conference on Sustainable Energy Technologies"
   }
  ],
  "briefs": [
   {
-   "title": "HERITΛGE启动苏丹希拉特栋古拉生土建筑遗产保护项目",
-   "url": "https://popular-archaeology.com/article/herit%ce%bbge-launches-project-to-safeguard-earthen-architecture-in-sudan/"
+   "title": "论文：韩国传统生土建筑材料与营造类型综述",
+   "url": "https://caravelpress.com/proceedings/set/papers/2017.062"
   },
   {
-   "title": "论文：塔尔沙漠土水泥稳定夯土掺聚丙烯纤维的抗压强度试验",
-   "url": "https://grsh.org/journal1/index.php/ijeet/article/view/254"
+   "title": "论文：2010年智利大地震后中部生土重建潜力与抗震反思",
+   "url": "https://caravelpress.com/proceedings/set/papers/2010.180"
   }
  ]
 }
